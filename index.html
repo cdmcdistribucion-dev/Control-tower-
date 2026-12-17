@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control Tower de viajes</title>
+<meta charset="utf-8">
+<style>
+  :root{--bg:#000;--panel:#0b1324;--line:#1c2b4a;--fg:#eef3ff;--muted:#93a3c3;--blue:#1f5fff;--blue2:#6aa5ff;--ok:#4fd1a1;--warn:#4d94ff;--bad:#ff6b6b;--gray:#34425f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:14px}
+  .wrap{max-width:1280px;margin:0 auto;padding:16px;display:flex;flex-direction:column;gap:16px}
+  header{background:linear-gradient(120deg,#002a8f 0%,#0047d6 55%,#000 100%);border-radius:10px;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  h1{margin:0;font-size:26px;font-weight:700;letter-spacing:.06em;color:#fff}
+  .sub{margin:6px 0 0;color:#c9d8ff;font-size:15px}
+  .sub b{color:#fff}
+  .stamp{margin:6px 0 0;color:#c9d8ff;font-size:12px}
+  .logo{height:88px;width:auto;max-width:100%}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .kpi{cursor:pointer;transition:border-color .15s}
+  .kpi:hover{border-color:var(--blue)}
+  .kpi.sel{border-color:var(--blue2);box-shadow:inset 0 0 0 1px var(--blue2)}
+  .label{margin:0;font-size:12px;color:var(--muted)}
+  .num{display:block;font-size:44px;line-height:1.1;margin:6px 0;color:#fff;font-variant-numeric:tabular-nums}
+  .hint{margin:0;font-size:12px;color:var(--muted)}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+  h2{margin:0 0 8px;font-size:17px;font-weight:600}
+  .bar{display:flex;height:28px;border-radius:4px;overflow:hidden;background:var(--gray)}
+  .bar div{height:100%}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--muted)}
+  .search{width:100%;padding:10px 12px;font:inherit;color:var(--fg);background:#05070d;border:1px solid var(--line);border-radius:8px;margin-bottom:8px}
+  .search:focus,select:focus{outline:none;border-color:var(--blue2)}
+  select{padding:8px 10px;font:inherit;color:var(--fg);background:#05070d;border:1px solid var(--line);border-radius:8px}
+  .dethead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px}
+  .scroll{overflow:auto;max-height:460px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel)}
+  td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:hover td{background:#0f1c36}
+  .r{text-align:right}
+  .pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;border:1px solid var(--line);white-space:nowrap}
+  .p-curso{color:var(--warn);border-color:var(--warn)} .p-pend{color:var(--bad);border-color:var(--bad)} .p-reg{color:var(--ok);border-color:var(--ok)}
+  .empty{color:var(--muted);font-size:12px}
+  .err{color:var(--bad)}
+  .sec{margin-top:12px} .sec h3{margin:0 0 4px;font-size:12px;color:var(--muted);font-weight:600}
+  details summary{color:var(--muted);cursor:pointer}
+  [hidden]{display:none!important}
+  @media(max-width:520px){.logo{height:60px}h1{font-size:20px}.num{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>CONTROL TOWER DE VIAJES</h1>
+      <p class="sub">Salieron <b id="t-sal">—</b> viajes hoy; <b id="t-cur">—</b> siguen en la calle y quedan <b id="t-pen">—</b> por salir, con <b id="t-cli">—</b> clientes esperando.</p>
+      <p class="stamp">Datos leídos el <span id="stamp">—</span> · los datos se renuevan cada 10 minutos</p>
+    </div>
+    <img class="logo" src="logo.png" alt="Cervecería y Maltería Quilmes">
+  </header>
+
+  <section class="kpis">
+    <div class="card kpi" data-sel="salidos" tabindex="0" role="button">
+      <p class="label"><span class="dot" style="background:#6aa5ff"></span>Viajes que salieron</p>
+      <span class="num" id="k-sal">—</span><p class="hint">Status CARGA = OK en Salida</p>
+    </div>
+    <div class="card kpi" data-sel="curso" tabindex="0" role="button">
+      <p class="label"><span class="dot" style="background:#1f5fff"></span>Viajes en curso</p>
+      <span class="num" id="k-cur">—</span><p class="hint">Salieron y no tienen hora de regreso</p>
+    </div>
+    <div class="card kpi sel" data-sel="pend" tabindex="0" role="button">
+      <p class="label"><span class="dot" style="background:#34425f"></span>Viajes pendientes de salir</p>
+      <span class="num" id="k-pen">—</span><p class="hint">Repartos de hoy sin OK en Salida · tocá una tarjeta para ver el detalle ↓</p>
+    </div>
+    <div class="card kpi" data-sel="pend" data-alias="cli" tabindex="0" role="button">
+      <p class="label">Clientes pendientes</p>
+      <span class="num" id="k-cli">—</span><p class="hint">Clientes de las planillas que no salieron</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Buscador</h2>
+    <input id="q" class="search" type="search" placeholder="Buscar reparto, planilla, operador logístico o patente…" autocomplete="off">
+    <p class="hint" id="q-res">Escribí un reparto, planilla, operador logístico o patente.</p>
+    <div class="sec" id="qv" hidden><h3>Viajes</h3><div class="scroll"><table><thead><tr><th>Reparto</th><th>Planilla</th><th>Estado</th><th>Operador logístico</th><th>Patente</th><th>Vuelta</th><th>Salió</th><th>Volvió</th></tr></thead><tbody id="qv-b"></tbody></table></div></div>
+    
+  </section>
+
+  <section class="card">
+    <h2>Avance del día por estado</h2>
+    <div class="bar" id="bar"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <section class="card" id="detalle">
+    <div class="dethead">
+      <div><h2 id="det-title">Viajes pendientes de salir</h2><p class="hint" id="det-res"></p></div>
+      <select id="ol"><option value="">Todos los operadores</option></select>
+    </div>
+    <div class="scroll"><table><thead id="det-h"></thead><tbody id="det-b"></tbody></table></div>
+  </section>
+
+  <details class="card">
+    <summary>Cómo se calcula cada número</summary>
+    <p class="hint">Viajes: renglones de la pestaña Salida con Fecha Reparto de hoy. Salió = Status CARGA "OK". En curso = salió y Hora REGRESO vacía. Pendientes = repartos de hoy sin OK. Cada reparto tiene una planilla (pestaña 4-50) y con esa planilla se cuentan sus clientes en el 3-30-8. Clientes pendientes = clientes distintos de las planillas cuyo reparto todavía no salió. Esta página no muestra nombres de clientes ni importes.</p>
+  </details>
+</div>
+
+<script>
+var D = null, SEL = 'pend', OL = '', Q = '';
+var COLS = {
+  pend:    {title: 'Viajes pendientes de salir', h: ['Reparto','Planilla','Operador logístico','Camión','Patente','Vuelta','Clientes'], f: ['reparto','planilla','ol','cam','patente','vuelta','n_clientes']},
+  salidos: {title: 'Viajes que salieron', h: ['Reparto','Planilla','Estado','Operador logístico','Patente','Vuelta','Salió','Volvió','Clientes'], f: ['reparto','planilla','estado','ol','patente','vuelta','hora_salida','hora_regreso','n_clientes']},
+  curso:   {title: 'Viajes en curso', h: ['Reparto','Planilla','Operador logístico','Patente','Vuelta','Salió','Clientes'], f: ['reparto','planilla','ol','patente','vuelta','hora_salida','n_clientes']}
+};
+function $(id){ return document.getElementById(id); }
+function fmt(n){ return (n === null || n === undefined || n === '') ? '—' : Number(n).toLocaleString('es-AR'); }
+function norm(s){ return String(s == null ? '' : s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); }
+function setText(id, v){ var e = $(id); if (e) e.textContent = v; }
+
+function load(){
+  fetch('data.json?t=' + Date.now(), {cache: 'no-store'})
+    .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){ D = d; render(); })
+    .catch(function(e){ setText('stamp', 'no se pudieron leer los datos (' + e.message + ')'); });
+}
+function render(){
+  if (!D) return;
+  var k = D.kpis;
+  setText('stamp', D.leido);
+  [['t-sal','salidos'],['t-cur','en_curso'],['t-pen','pendientes'],['t-cli','clientes_pendientes'],['k-sal','salidos'],['k-cur','en_curso'],['k-pen','pendientes'],['k-cli','clientes_pendientes']]
+    .forEach(function(p){ setText(p[0], fmt(k[p[1]])); });
+  var tot = k.salidos + k.pendientes || 1, segs = [['Regresaron', k.regresaron, '#6aa5ff'], ['En curso', k.en_curso, '#1f5fff'], ['Pendientes de salir', k.pendientes, '#34425f']];
+  $('bar').innerHTML = ''; $('legend').innerHTML = '';
+  segs.forEach(function(s){
+    var d = document.createElement('div'); d.style.width = (s[1] / tot * 100) + '%'; d.style.background = s[2];
+    d.title = s[0] + ': ' + s[1] + ' (' + Math.round(s[1] / tot * 100) + '%)'; $('bar').appendChild(d);
+    var l = document.createElement('span'); var dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = s[2];
+    l.appendChild(dot); l.appendChild(document.createTextNode(s[0] + ' ' + s[1])); $('legend').appendChild(l);
+  });
+  var sel = $('ol'), ols = {};
+  D.viajes.forEach(function(v){ if (v.ol) ols[v.ol] = 1; });
+  sel.innerHTML = ''; sel.appendChild(new Option('Todos los operadores', ''));
+  Object.keys(ols).sort().forEach(function(o){ sel.appendChild(new Option(o, o)); });
+  sel.value = OL;
+  renderDetail(); renderSearch();
+}
+function rowsFor(s){
+  var byOL = function(r){ return !OL || r.ol === OL; }, bySal = function(a, b){ return String(a.hora_salida).localeCompare(String(b.hora_salida)); };
+  if (s === 'salidos') return D.viajes.filter(function(v){ return v.ok; }).filter(byOL).sort(bySal);
+  if (s === 'curso') return D.viajes.filter(function(v){ return v.estado === 'En curso'; }).filter(byOL).sort(bySal);
+  return D.viajes.filter(function(v){ return v.estado === 'Pendiente'; }).filter(byOL);
+}
+function fill(tbody, rows, fields){
+  tbody.innerHTML = '';
+  if (!rows.length){ var tr = document.createElement('tr'), td = document.createElement('td'); td.colSpan = fields.length; td.className = 'empty'; td.textContent = 'Nada para mostrar.'; tr.appendChild(td); tbody.appendChild(tr); return; }
+  var cls = {'En curso': 'p-curso', 'Pendiente': 'p-pend', 'Regresó': 'p-reg'};
+  rows.forEach(function(r){
+    var tr = document.createElement('tr');
+    fields.forEach(function(f){
+      var td = document.createElement('td'), v = r[f];
+      if (f === 'estado'){ var s = document.createElement('span'); s.className = 'pill ' + (cls[v] || ''); s.textContent = v; td.appendChild(s); }
+      else if (f === 'n_clientes'){ td.className = 'r'; td.textContent = fmt(v); }
+      else td.textContent = (v === '' || v == null) ? '—' : v;
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+}
+function renderDetail(){
+  var c = COLS[SEL], rows = rowsFor(SEL);
+  setText('det-title', c.title);
+  $('det-h').innerHTML = '<tr>' + c.h.map(function(h, i){ return '<th' + (c.f[i] === 'n_clientes' ? ' class="r"' : '') + '>' + h + '</th>'; }).join('') + '</tr>';
+  fill($('det-b'), rows, c.f);
+  setText('det-res', rows.length + (rows.length === 1 ? ' viaje' : ' viajes') + (OL ? ' de ' + OL : '') + '.');
+  document.querySelectorAll('.kpi').forEach(function(e){ e.classList.toggle('sel', e.dataset.sel === SEL); });
+}
+function renderSearch(){
+  var q = norm(Q).trim();
+  if (!q || !D){ $('qv').hidden = true; setText('q-res', 'Escribí un reparto, planilla, operador logístico o patente.'); return; }
+  var terms = q.split(/\s+/);
+  var mv = D.viajes.filter(function(r){ var h = norm([r.reparto, r.planilla, r.patente, r.ol, r.vuelta, r.estado].join(' ')); return terms.every(function(t){ return h.indexOf(t) >= 0; }); });
+  fill($('qv-b'), mv, ['reparto','planilla','estado','ol','patente','vuelta','hora_salida','hora_regreso']);
+  $('qv').hidden = !mv.length;
+  setText('q-res', mv.length ? (mv.length + (mv.length === 1 ? ' viaje coincide.' : ' viajes coinciden.')) : 'No hay viajes de hoy que coincidan con la búsqueda.');
+}
+document.querySelectorAll('.kpi').forEach(function(card){
+  var go = function(){ SEL = card.dataset.sel; renderDetail(); $('detalle').scrollIntoView({behavior: 'smooth', block: 'start'}); };
+  card.addEventListener('click', go);
+  card.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); go(); } });
+});
+$('ol').addEventListener('change', function(){ OL = this.value; renderDetail(); });
+$('q').addEventListener('input', function(){ Q = this.value; renderSearch(); });
+load();
+setInterval(load, 2 * 60 * 1000);
+</script>
+</body>
+</html>
