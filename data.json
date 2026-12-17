@@ -1,12 +1,12 @@
 {
-"leido": "17/12/2026 17:01",
+"leido": "17/12/2026 17:25",
 "dia": "2026-12-17",
 "kpis": {
-"salidos": 139,
-"en_curso": 35,
-"regresaron": 104,
-"pendientes": 7,
-"clientes_pendientes": 57
+"salidos": 142,
+"en_curso": 26,
+"regresaron": 116,
+"pendientes": 4,
+"clientes_pendientes": 53
 },
 "viajes": [
 {
@@ -122,8 +122,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:01",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "17:17",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -239,8 +239,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "11:29",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:30",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -265,8 +265,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "10:57",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:25",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -369,8 +369,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "12:17",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:44",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -655,8 +655,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:17",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "17:07",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -824,8 +824,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:12",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:29",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -980,8 +980,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:39",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "17:20",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -993,8 +993,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:44",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "17:08",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1110,21 +1110,21 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:39",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:48",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
 "reparto": "49704",
 "planilla": "607264371",
 "cam": "890",
-"patente": "VAC019",
+"patente": "AB636QC",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "17:25",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1162,21 +1162,21 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "15:25",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:25",
+"estado": "Regresó",
 "n_clientes": 3
 },
 {
 "reparto": "49708",
 "planilla": "607264375",
 "cam": "890",
-"patente": "VAC019",
+"patente": "AF924ND",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "16:20",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 2
 },
 {
@@ -1209,13 +1209,13 @@
 "reparto": "49714",
 "planilla": "607264378",
 "cam": "890",
-"patente": "VAC019",
+"patente": "PEZ030",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "16:27",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1591,8 +1591,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:02",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "17:19",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1890,8 +1890,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "15:05",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "17:00",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
