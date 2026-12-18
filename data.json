@@ -1,12 +1,12 @@
 {
-"leido": "18/12/2026 08:52",
+"leido": "18/12/2026 10:17",
 "dia": "2026-12-18",
 "kpis": {
-"salidos": 93,
-"en_curso": 83,
-"regresaron": 10,
-"pendientes": 69,
-"clientes_pendientes": 0
+"salidos": 100,
+"en_curso": 85,
+"regresaron": 15,
+"pendientes": 62,
+"clientes_pendientes": 320
 },
 "viajes": [
 {
@@ -20,7 +20,7 @@
 "hora_salida": "04:13",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51362",
@@ -33,7 +33,7 @@
 "hora_salida": "08:17",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51363",
@@ -46,7 +46,7 @@
 "hora_salida": "04:58",
 "hora_regreso": "08:36",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51364",
@@ -59,7 +59,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51365",
@@ -72,20 +72,20 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51366",
 "planilla": "607264798",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AB951JP",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:13",
 "hora_regreso": "",
-"estado": "Pendiente",
-"n_clientes": 0
+"estado": "En curso",
+"n_clientes": 1
 },
 {
 "reparto": "51367",
@@ -98,7 +98,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51368",
@@ -111,7 +111,7 @@
 "hora_salida": "08:32",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51369",
@@ -124,7 +124,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51370",
@@ -137,7 +137,7 @@
 "hora_salida": "05:33",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51371",
@@ -150,7 +150,7 @@
 "hora_salida": "04:45",
 "hora_regreso": "08:38",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51372",
@@ -163,7 +163,7 @@
 "hora_salida": "04:40",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51373",
@@ -176,7 +176,7 @@
 "hora_salida": "04:46",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51374",
@@ -189,7 +189,7 @@
 "hora_salida": "08:26",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51375",
@@ -202,7 +202,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51376",
@@ -215,7 +215,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51377",
@@ -228,7 +228,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51378",
@@ -241,7 +241,7 @@
 "hora_salida": "03:47",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51379",
@@ -254,7 +254,7 @@
 "hora_salida": "05:14",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51380",
@@ -267,7 +267,7 @@
 "hora_salida": "06:33",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51381",
@@ -280,20 +280,20 @@
 "hora_salida": "08:06",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51382",
 "planilla": "607264805",
 "cam": "155",
-"patente": "HRC319",
+"patente": "OYV768",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:05",
 "hora_regreso": "",
-"estado": "Pendiente",
-"n_clientes": 0
+"estado": "En curso",
+"n_clientes": 1
 },
 {
 "reparto": "51383",
@@ -306,7 +306,7 @@
 "hora_salida": "05:37",
 "hora_regreso": "08:13",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51384",
@@ -319,7 +319,7 @@
 "hora_salida": "03:50",
 "hora_regreso": "08:11",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51385",
@@ -332,7 +332,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51386",
@@ -345,7 +345,7 @@
 "hora_salida": "03:43",
 "hora_regreso": "07:24",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51387",
@@ -358,7 +358,7 @@
 "hora_salida": "05:03",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51388",
@@ -367,11 +367,11 @@
 "patente": "AF047UL",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "08:55",
 "hora_regreso": "",
-"estado": "Pendiente",
-"n_clientes": 0
+"estado": "En curso",
+"n_clientes": 1
 },
 {
 "reparto": "51389",
@@ -382,9 +382,9 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:51",
-"hora_regreso": "",
-"estado": "En curso",
-"n_clientes": 0
+"hora_regreso": "09:05",
+"estado": "Regresó",
+"n_clientes": 1
 },
 {
 "reparto": "51390",
@@ -397,7 +397,7 @@
 "hora_salida": "03:42",
 "hora_regreso": "08:24",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51391",
@@ -410,7 +410,7 @@
 "hora_salida": "04:19",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51392",
@@ -423,7 +423,7 @@
 "hora_salida": "04:08",
 "hora_regreso": "07:38",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51393",
@@ -436,7 +436,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51394",
@@ -449,7 +449,7 @@
 "hora_salida": "03:27",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51395",
@@ -460,9 +460,9 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:50",
-"hora_regreso": "",
-"estado": "En curso",
-"n_clientes": 0
+"hora_regreso": "08:56",
+"estado": "Regresó",
+"n_clientes": 1
 },
 {
 "reparto": "51396",
@@ -475,7 +475,7 @@
 "hora_salida": "03:54",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51397",
@@ -488,7 +488,7 @@
 "hora_salida": "04:15",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51398",
@@ -501,7 +501,7 @@
 "hora_salida": "04:49",
 "hora_regreso": "07:37",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51399",
@@ -512,9 +512,9 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:35",
-"hora_regreso": "",
-"estado": "En curso",
-"n_clientes": 0
+"hora_regreso": "10:05",
+"estado": "Regresó",
+"n_clientes": 1
 },
 {
 "reparto": "51400",
@@ -523,11 +523,11 @@
 "patente": "HLW409",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:56",
 "hora_regreso": "",
-"estado": "Pendiente",
-"n_clientes": 0
+"estado": "En curso",
+"n_clientes": 1
 },
 {
 "reparto": "51401",
@@ -540,7 +540,7 @@
 "hora_salida": "03:46",
 "hora_regreso": "07:39",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51402",
@@ -549,11 +549,11 @@
 "patente": "IJY162",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:06",
 "hora_regreso": "",
-"estado": "Pendiente",
-"n_clientes": 0
+"estado": "En curso",
+"n_clientes": 1
 },
 {
 "reparto": "51403",
@@ -566,7 +566,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51404",
@@ -577,9 +577,9 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:12",
-"hora_regreso": "",
-"estado": "En curso",
-"n_clientes": 0
+"hora_regreso": "08:56",
+"estado": "Regresó",
+"n_clientes": 1
 },
 {
 "reparto": "51405",
@@ -592,7 +592,7 @@
 "hora_salida": "04:49",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51406",
@@ -603,9 +603,9 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:51",
-"hora_regreso": "",
-"estado": "En curso",
-"n_clientes": 0
+"hora_regreso": "10:04",
+"estado": "Regresó",
+"n_clientes": 2
 },
 {
 "reparto": "51407",
@@ -618,7 +618,7 @@
 "hora_salida": "08:47",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51408",
@@ -631,7 +631,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51409",
@@ -644,7 +644,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51410",
@@ -657,7 +657,7 @@
 "hora_salida": "04:17",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51411",
@@ -670,7 +670,7 @@
 "hora_salida": "03:44",
 "hora_regreso": "08:15",
 "estado": "Regresó",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51412",
@@ -683,7 +683,7 @@
 "hora_salida": "05:22",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51413",
@@ -696,7 +696,7 @@
 "hora_salida": "05:01",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51414",
@@ -709,7 +709,7 @@
 "hora_salida": "05:32",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51415",
@@ -722,7 +722,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51611",
@@ -761,7 +761,7 @@
 "hora_salida": "05:09",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 9
 },
 {
 "reparto": "51783",
@@ -774,7 +774,7 @@
 "hora_salida": "04:07",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51784",
@@ -787,7 +787,7 @@
 "hora_salida": "04:31",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51785",
@@ -800,7 +800,7 @@
 "hora_salida": "04:32",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51786",
@@ -813,7 +813,7 @@
 "hora_salida": "05:21",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51787",
@@ -826,7 +826,7 @@
 "hora_salida": "06:19",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51788",
@@ -839,7 +839,7 @@
 "hora_salida": "05:18",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51789",
@@ -852,7 +852,7 @@
 "hora_salida": "05:34",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51791",
@@ -865,7 +865,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51792",
@@ -878,7 +878,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 10
 },
 {
 "reparto": "51793",
@@ -891,7 +891,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51794",
@@ -904,33 +904,33 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51795",
 "planilla": "607264924",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AH155AJ",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:48",
 "hora_regreso": "",
-"estado": "Pendiente",
-"n_clientes": 0
+"estado": "En curso",
+"n_clientes": 1
 },
 {
 "reparto": "51797",
 "planilla": "607264925",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AF047UM",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:44",
 "hora_regreso": "",
-"estado": "Pendiente",
-"n_clientes": 0
+"estado": "En curso",
+"n_clientes": 1
 },
 {
 "reparto": "51798",
@@ -943,7 +943,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51799",
@@ -956,7 +956,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51800",
@@ -969,7 +969,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51803",
@@ -982,7 +982,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51805",
@@ -995,7 +995,7 @@
 "hora_salida": "05:52",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51806",
@@ -1008,7 +1008,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51807",
@@ -1021,7 +1021,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51808",
@@ -1034,7 +1034,7 @@
 "hora_salida": "06:10",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51809",
@@ -1047,7 +1047,7 @@
 "hora_salida": "06:42",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51810",
@@ -1060,7 +1060,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51811",
@@ -1073,7 +1073,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51812",
@@ -1086,7 +1086,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51813",
@@ -1099,7 +1099,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51814",
@@ -1112,7 +1112,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51815",
@@ -1125,7 +1125,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51816",
@@ -1138,7 +1138,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51817",
@@ -1151,7 +1151,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51818",
@@ -1164,7 +1164,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51819",
@@ -1177,7 +1177,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51820",
@@ -1190,7 +1190,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51821",
@@ -1203,7 +1203,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51822",
@@ -1216,7 +1216,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51823",
@@ -1229,7 +1229,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51824",
@@ -1242,7 +1242,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 3
 },
 {
 "reparto": "51825",
@@ -1255,7 +1255,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51826",
@@ -1268,7 +1268,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51827",
@@ -1281,7 +1281,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51828",
@@ -1294,7 +1294,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51829",
@@ -1307,7 +1307,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51830",
@@ -1320,7 +1320,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51831",
@@ -1333,7 +1333,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 4
 },
 {
 "reparto": "51832",
@@ -1346,7 +1346,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51833",
@@ -1359,7 +1359,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 2
 },
 {
 "reparto": "51836",
@@ -1372,7 +1372,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 10
 },
 {
 "reparto": "51844",
@@ -1385,7 +1385,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 11
 },
 {
 "reparto": "51845",
@@ -1398,7 +1398,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51855",
@@ -1411,7 +1411,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51862",
@@ -1424,7 +1424,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51863",
@@ -1437,7 +1437,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51864",
@@ -1450,7 +1450,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 11
 },
 {
 "reparto": "51865",
@@ -1463,7 +1463,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51866",
@@ -1476,7 +1476,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51867",
@@ -1489,7 +1489,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 1
 },
 {
 "reparto": "51868",
@@ -1502,7 +1502,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51870",
@@ -1515,7 +1515,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 15
 },
 {
 "reparto": "51871",
@@ -1528,7 +1528,7 @@
 "hora_salida": "05:46",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51872",
@@ -1541,7 +1541,7 @@
 "hora_salida": "05:45",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51873",
@@ -1554,7 +1554,7 @@
 "hora_salida": "06:25",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51874",
@@ -1567,7 +1567,7 @@
 "hora_salida": "06:27",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 24
 },
 {
 "reparto": "51875",
@@ -1580,7 +1580,7 @@
 "hora_salida": "04:42",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51876",
@@ -1593,7 +1593,7 @@
 "hora_salida": "05:44",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51877",
@@ -1606,7 +1606,7 @@
 "hora_salida": "06:11",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51878",
@@ -1619,7 +1619,7 @@
 "hora_salida": "05:20",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51879",
@@ -1632,7 +1632,7 @@
 "hora_salida": "05:45",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51881",
@@ -1645,7 +1645,7 @@
 "hora_salida": "06:21",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51882",
@@ -1658,7 +1658,7 @@
 "hora_salida": "05:36",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 19
 },
 {
 "reparto": "51883",
@@ -1671,7 +1671,7 @@
 "hora_salida": "06:23",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51884",
@@ -1684,7 +1684,7 @@
 "hora_salida": "03:57",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 8
 },
 {
 "reparto": "51885",
@@ -1697,7 +1697,7 @@
 "hora_salida": "05:37",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51886",
@@ -1710,7 +1710,7 @@
 "hora_salida": "05:11",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51887",
@@ -1723,7 +1723,7 @@
 "hora_salida": "07:22",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 18
 },
 {
 "reparto": "51888",
@@ -1736,7 +1736,7 @@
 "hora_salida": "05:23",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51889",
@@ -1749,7 +1749,7 @@
 "hora_salida": "05:31",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51890",
@@ -1762,7 +1762,7 @@
 "hora_salida": "06:13",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51891",
@@ -1775,7 +1775,7 @@
 "hora_salida": "05:08",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51892",
@@ -1788,7 +1788,7 @@
 "hora_salida": "07:13",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51893",
@@ -1801,7 +1801,7 @@
 "hora_salida": "04:55",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51894",
@@ -1814,7 +1814,7 @@
 "hora_salida": "06:20",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 21
 },
 {
 "reparto": "51895",
@@ -1827,7 +1827,7 @@
 "hora_salida": "06:36",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 23
 },
 {
 "reparto": "51898",
@@ -1840,7 +1840,7 @@
 "hora_salida": "07:21",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51910",
@@ -1853,7 +1853,7 @@
 "hora_salida": "",
 "hora_regreso": "",
 "estado": "Pendiente",
-"n_clientes": 0
+"n_clientes": 21
 },
 {
 "reparto": "51913",
@@ -1866,7 +1866,7 @@
 "hora_salida": "06:46",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51919",
@@ -1879,7 +1879,7 @@
 "hora_salida": "04:53",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51920",
@@ -1892,7 +1892,7 @@
 "hora_salida": "05:13",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 22
 },
 {
 "reparto": "51921",
@@ -1905,7 +1905,7 @@
 "hora_salida": "04:20",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 23
 },
 {
 "reparto": "51922",
@@ -1918,7 +1918,7 @@
 "hora_salida": "05:19",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 9
 },
 {
 "reparto": "51927",
@@ -1931,7 +1931,7 @@
 "hora_salida": "05:24",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51928",
@@ -1944,7 +1944,7 @@
 "hora_salida": "05:15",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 22
 },
 {
 "reparto": "51929",
@@ -1957,7 +1957,7 @@
 "hora_salida": "05:30",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51931",
@@ -1970,7 +1970,7 @@
 "hora_salida": "05:02",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51932",
@@ -1983,7 +1983,7 @@
 "hora_salida": "05:42",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51933",
@@ -1996,7 +1996,7 @@
 "hora_salida": "05:55",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51936",
@@ -2009,7 +2009,7 @@
 "hora_salida": "06:45",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51964",
@@ -2022,7 +2022,7 @@
 "hora_salida": "05:53",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51970",
@@ -2035,7 +2035,7 @@
 "hora_salida": "06:08",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51971",
@@ -2048,7 +2048,7 @@
 "hora_salida": "06:59",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 16
 },
 {
 "reparto": "51974",
@@ -2061,7 +2061,7 @@
 "hora_salida": "06:14",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 20
 },
 {
 "reparto": "51975",
@@ -2074,7 +2074,7 @@
 "hora_salida": "07:01",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 19
 },
 {
 "reparto": "51976",
@@ -2087,7 +2087,7 @@
 "hora_salida": "06:22",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 19
 },
 {
 "reparto": "51977",
@@ -2100,7 +2100,7 @@
 "hora_salida": "06:39",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 25
 },
 {
 "reparto": "51978",
@@ -2113,7 +2113,7 @@
 "hora_salida": "07:21",
 "hora_regreso": "",
 "estado": "En curso",
-"n_clientes": 0
+"n_clientes": 14
 }
 ]
 }
