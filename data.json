@@ -1,12 +1,12 @@
 {
-"leido": "18/12/2026 14:46",
+"leido": "18/12/2026 15:02",
 "dia": "2026-12-18",
 "kpis": {
-"salidos": 145,
-"en_curso": 50,
-"regresaron": 95,
-"pendientes": 19,
-"clientes_pendientes": 144
+"salidos": 147,
+"en_curso": 48,
+"regresaron": 99,
+"pendientes": 17,
+"clientes_pendientes": 133
 },
 "viajes": [
 {
@@ -96,8 +96,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:59",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:59",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -967,8 +967,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:04",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:57",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -1266,8 +1266,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:41",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:46",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -1378,13 +1378,13 @@
 "reparto": "51844",
 "planilla": "607264968",
 "cam": "890",
-"patente": "VAC019",
+"patente": "PEZ031",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:58",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 11
 },
 {
@@ -2111,8 +2111,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:21",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "15:00",
+"estado": "Regresó",
 "n_clientes": 14
 },
 {
@@ -2122,10 +2122,10 @@
 "patente": "AI409ZL",
 "ol": "TRANSP LEVON",
 "vuelta": "Vta En Deposito",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:56",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
