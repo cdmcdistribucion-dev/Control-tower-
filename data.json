@@ -1,10 +1,10 @@
 {
-"leido": "18/12/2026 16:41",
+"leido": "18/12/2026 17:09",
 "dia": "2026-12-18",
 "kpis": {
 "salidos": 155,
-"en_curso": 38,
-"regresaron": 117,
+"en_curso": 37,
+"regresaron": 118,
 "pendientes": 9,
 "clientes_pendientes": 93
 },
@@ -1162,8 +1162,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:23",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:46",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1409,7 +1409,7 @@
 "vuelta": "Segunda Vuelta",
 "ok": false,
 "hora_salida": "",
-"hora_regreso": "",
+"hora_regreso": "17:02",
 "estado": "Pendiente",
 "n_clientes": 15
 },
