@@ -1,12 +1,12 @@
 {
-"leido": "18/12/2026 14:00",
+"leido": "18/12/2026 14:15",
 "dia": "2026-12-18",
 "kpis": {
-"salidos": 129,
+"salidos": 134,
 "en_curso": 45,
-"regresaron": 84,
-"pendientes": 35,
-"clientes_pendientes": 201
+"regresaron": 89,
+"pendientes": 30,
+"clientes_pendientes": 183
 },
 "viajes": [
 {
@@ -208,26 +208,26 @@
 "reparto": "51376",
 "planilla": "607264788",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "IJY163",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:08",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "51377",
 "planilla": "607264789",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "IJY161",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:00",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -525,8 +525,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "09:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:09",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -798,8 +798,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:32",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:08",
+"estado": "Regresó",
 "n_clientes": 16
 },
 {
@@ -1131,13 +1131,13 @@
 "reparto": "51816",
 "planilla": "607264941",
 "cam": "ST6",
-"patente": "VAC555",
+"patente": "AC904DY",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:04",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1209,13 +1209,13 @@
 "reparto": "51822",
 "planilla": "607264947",
 "cam": "ST6",
-"patente": "VAC555",
+"patente": "AC932BA",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:14",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 15
 },
 {
@@ -1326,13 +1326,13 @@
 "reparto": "51831",
 "planilla": "607264964",
 "cam": "890",
-"patente": "VAC019",
+"patente": "PGS013",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:06",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 4
 },
 {
@@ -1695,8 +1695,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:37",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:11",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1942,8 +1942,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:15",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:05",
+"estado": "Regresó",
 "n_clientes": 22
 },
 {
@@ -2072,8 +2072,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:01",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:07",
+"estado": "Regresó",
 "n_clientes": 19
 },
 {
