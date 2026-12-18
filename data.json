@@ -1,12 +1,12 @@
 {
-"leido": "18/12/2026 15:22",
+"leido": "18/12/2026 15:58",
 "dia": "2026-12-18",
 "kpis": {
-"salidos": 152,
-"en_curso": 49,
-"regresaron": 103,
-"pendientes": 12,
-"clientes_pendientes": 116
+"salidos": 155,
+"en_curso": 48,
+"regresaron": 107,
+"pendientes": 9,
+"clientes_pendientes": 93
 },
 "viajes": [
 {
@@ -200,8 +200,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:06",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "15:34",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -226,8 +226,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:00",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "15:52",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -564,8 +564,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "11:13",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "15:51",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -720,8 +720,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "10:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "15:28",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1079,26 +1079,26 @@
 "reparto": "51812",
 "planilla": "607264937",
 "cam": "ST6",
-"patente": "VAC555",
+"patente": "AC932BB",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "15:48",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "51813",
 "planilla": "607264938",
 "cam": "ST6",
-"patente": "VAC555",
+"patente": "PMB328",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "15:25",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1849,10 +1849,10 @@
 "patente": "AC986UB",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "15:37",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 21
 },
 {
