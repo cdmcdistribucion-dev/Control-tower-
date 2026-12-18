@@ -1,10 +1,10 @@
 {
-"leido": "18/12/2026 16:08",
+"leido": "18/12/2026 16:41",
 "dia": "2026-12-18",
 "kpis": {
 "salidos": 155,
-"en_curso": 46,
-"regresaron": 109,
+"en_curso": 38,
+"regresaron": 117,
 "pendientes": 9,
 "clientes_pendientes": 93
 },
@@ -70,8 +70,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:26",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -213,8 +213,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:08",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:34",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -889,8 +889,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:35",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -902,8 +902,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:28",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:15",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1110,8 +1110,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:38",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:27",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1136,8 +1136,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:04",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:10",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1188,8 +1188,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "11:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:14",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -2059,8 +2059,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:14",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "16:16",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
