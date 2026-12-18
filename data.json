@@ -1,12 +1,12 @@
 {
-"leido": "18/12/2026 14:15",
+"leido": "18/12/2026 14:46",
 "dia": "2026-12-18",
 "kpis": {
-"salidos": 134,
-"en_curso": 45,
-"regresaron": 89,
-"pendientes": 30,
-"clientes_pendientes": 183
+"salidos": 145,
+"en_curso": 50,
+"regresaron": 95,
+"pendientes": 19,
+"clientes_pendientes": 144
 },
 "viajes": [
 {
@@ -642,8 +642,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "11:14",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:44",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -871,13 +871,13 @@
 "reparto": "51792",
 "planilla": "607264951",
 "cam": "106",
-"patente": "AB951JY",
+"patente": "AE321PE",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:16",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 10
 },
 {
@@ -897,13 +897,13 @@
 "reparto": "51794",
 "planilla": "607264923",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "NKJ159",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:28",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -975,13 +975,13 @@
 "reparto": "51803",
 "planilla": "607264929",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "NWV101",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:25",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 15
 },
 {
@@ -1123,8 +1123,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:03",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:38",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1144,26 +1144,26 @@
 "reparto": "51817",
 "planilla": "607264942",
 "cam": "ST6",
-"patente": "VAC555",
+"patente": "PMB326",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:19",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "51818",
 "planilla": "607264943",
 "cam": "ST6",
-"patente": "VAC555",
+"patente": "AF451ES",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:23",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1274,52 +1274,52 @@
 "reparto": "51827",
 "planilla": "607264960",
 "cam": "890",
-"patente": "VAC019",
+"patente": "AG625WH",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:39",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "51828",
 "planilla": "607264961",
 "cam": "890",
-"patente": "VAC019",
+"patente": "PBW637",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:33",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "51829",
 "planilla": "607264962",
 "cam": "890",
-"patente": "VAC019",
+"patente": "AD054JI",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:21",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "51830",
 "planilla": "607264963",
 "cam": "890",
-"patente": "VAC019",
+"patente": "AF924NE",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:32",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1357,8 +1357,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:33",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:21",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -1443,13 +1443,13 @@
 "reparto": "51864",
 "planilla": "607264952",
 "cam": "667",
-"patente": "VAC020",
+"patente": "AE627ET",
 "ol": "ON LINE",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:27",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 11
 },
 {
@@ -1708,8 +1708,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:11",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:38",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1786,8 +1786,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:13",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:27",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1864,8 +1864,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:46",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:44",
+"estado": "Regresó",
 "n_clientes": 25
 },
 {
@@ -2132,13 +2132,13 @@
 "reparto": "52403",
 "planilla": "607265025",
 "cam": "ST1",
-"patente": "GZB742",
+"patente": "AF182KG",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:43",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 }
 ]
