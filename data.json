@@ -1,12 +1,12 @@
 {
-"leido": "19/12/2026 08:17",
+"leido": "19/12/2026 08:23",
 "dia": "2026-12-19",
 "kpis": {
-"salidos": 81,
-"en_curso": 72,
-"regresaron": 9,
-"pendientes": 20,
-"clientes_pendientes": 61
+"salidos": 82,
+"en_curso": 71,
+"regresaron": 11,
+"pendientes": 19,
+"clientes_pendientes": 60
 },
 "viajes": [
 {
@@ -169,13 +169,13 @@
 "reparto": "52957",
 "planilla": "607265364",
 "cam": "155",
-"patente": "HRC319",
+"patente": "OTT419",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "08:20",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -395,8 +395,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:21",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:18",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -720,8 +720,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "06:33",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:21",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
