@@ -1,12 +1,12 @@
 {
-"leido": "19/12/2026 07:43",
+"leido": "19/12/2026 08:17",
 "dia": "2026-12-19",
 "kpis": {
-"salidos": 80,
-"en_curso": 75,
-"regresaron": 5,
-"pendientes": 21,
-"clientes_pendientes": 62
+"salidos": 81,
+"en_curso": 72,
+"regresaron": 9,
+"pendientes": 20,
+"clientes_pendientes": 61
 },
 "viajes": [
 {
@@ -83,8 +83,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "03:52",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:06",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -156,13 +156,13 @@
 "reparto": "52945",
 "planilla": "607265363",
 "cam": "155",
-"patente": "HRC319",
+"patente": "MGA879",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "08:03",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -200,8 +200,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:06",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -460,8 +460,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:54",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "07:54",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -473,8 +473,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "07:48",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
