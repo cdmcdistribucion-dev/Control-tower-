@@ -1,12 +1,12 @@
 {
-"leido": "19/12/2026 07:12",
+"leido": "19/12/2026 07:43",
 "dia": "2026-12-19",
 "kpis": {
-"salidos": 76,
+"salidos": 80,
 "en_curso": 75,
-"regresaron": 1,
-"pendientes": 25,
-"clientes_pendientes": 101
+"regresaron": 5,
+"pendientes": 21,
+"clientes_pendientes": 62
 },
 "viajes": [
 {
@@ -239,8 +239,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:17",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "07:39",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -291,8 +291,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:15",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "07:41",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -447,8 +447,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "07:13",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -486,8 +486,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:12",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "07:20",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -611,13 +611,13 @@
 "reparto": "55931",
 "planilla": "607265427",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AF047VD",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:34",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1030,10 +1030,10 @@
 "patente": "AC986UB",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:23",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 13
 },
 {
@@ -1043,10 +1043,10 @@
 "patente": "PMB326",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:20",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 13
 },
 {
@@ -1082,10 +1082,10 @@
 "patente": "AE003KX",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:22",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 13
 },
 {
