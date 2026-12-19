@@ -1,12 +1,12 @@
 {
-"leido": "19/12/2026 08:23",
+"leido": "19/12/2026 08:28",
 "dia": "2026-12-19",
 "kpis": {
-"salidos": 82,
-"en_curso": 71,
+"salidos": 83,
+"en_curso": 72,
 "regresaron": 11,
-"pendientes": 19,
-"clientes_pendientes": 60
+"pendientes": 18,
+"clientes_pendientes": 59
 },
 "viajes": [
 {
@@ -419,10 +419,10 @@
 "patente": "FUU676",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "08:24",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
