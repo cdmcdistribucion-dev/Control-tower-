@@ -1,10 +1,10 @@
 {
-"leido": "18/12/2026 18:11",
+"leido": "18/12/2026 21:36",
 "dia": "2026-12-18",
 "kpis": {
 "salidos": 155,
-"en_curso": 26,
-"regresaron": 129,
+"en_curso": 12,
+"regresaron": 143,
 "pendientes": 9,
 "clientes_pendientes": 93
 },
@@ -863,8 +863,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:55",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:50",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -876,8 +876,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "19:46",
+"estado": "Regresó",
 "n_clientes": 10
 },
 {
@@ -980,8 +980,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:25",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:18",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1006,8 +1006,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:30",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1019,8 +1019,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:15",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1201,8 +1201,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:39",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "19:29",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1214,8 +1214,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:14",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "19:07",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1253,8 +1253,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:33",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1370,8 +1370,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:48",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:53",
+"estado": "Regresó",
 "n_clientes": 10
 },
 {
@@ -1383,8 +1383,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "20:46",
+"estado": "Regresó",
 "n_clientes": 11
 },
 {
@@ -1448,8 +1448,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:27",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:49",
+"estado": "Regresó",
 "n_clientes": 11
 },
 {
@@ -1851,8 +1851,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "15:37",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "21:35",
+"estado": "Regresó",
 "n_clientes": 21
 },
 {
@@ -2124,8 +2124,8 @@
 "vuelta": "Vta En Deposito",
 "ok": true,
 "hora_salida": "14:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "19:26",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -2137,8 +2137,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "14:43",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "18:50",
+"estado": "Regresó",
 "n_clientes": 0
 }
 ]
