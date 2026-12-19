@@ -45,6 +45,11 @@
   .sec{margin-top:12px} .sec h3{margin:0 0 4px;font-size:12px;color:var(--muted);font-weight:600}
   details summary{color:var(--muted);cursor:pointer}
   [hidden]{display:none!important}
+  .btn{padding:8px 12px;font:inherit;color:#fff;background:var(--blue);border:1px solid var(--blue);border-radius:8px;cursor:pointer}
+  .btn:hover{background:#1a4fd6}
+  .btn.sec2{background:transparent;color:var(--blue2);border-color:var(--line)}
+  .btn.sec2:hover{border-color:var(--blue2)}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
   @media(max-width:520px){.logo{height:60px}h1{font-size:20px}.num{font-size:36px}}
 </style>
 </head>
@@ -80,8 +85,9 @@
 
   <section class="card">
     <h2>Buscador</h2>
-    <input id="q" class="search" type="search" placeholder="Buscar reparto, planilla, operador logístico o patente…" autocomplete="off">
+    <input id="q" class="search" type="search" placeholder="Buscar reparto, planilla, operador logístico, patente, n° de cliente o razón social…" autocomplete="off">
     <p class="hint" id="q-res">Escribí un reparto, planilla, operador logístico o patente.</p>
+    <div class="sec" id="qc" hidden><h3>Clientes</h3><div class="scroll"><table><thead><tr><th>N° cliente</th><th>Razón social</th><th>Localidad</th><th>Reparto</th><th>Planilla</th><th>Estado</th></tr></thead><tbody id="qc-b"></tbody></table></div></div>
     <div class="sec" id="qv" hidden><h3>Viajes</h3><div class="scroll"><table><thead><tr><th>Reparto</th><th>Planilla</th><th>Estado</th><th>Operador logístico</th><th>Patente</th><th>Vuelta</th><th>Salió</th><th>Volvió</th></tr></thead><tbody id="qv-b"></tbody></table></div></div>
     
   </section>
@@ -100,14 +106,34 @@
     <div class="scroll"><table><thead id="det-h"></thead><tbody id="det-b"></tbody></table></div>
   </section>
 
+  <section class="card" id="clientes">
+    <div class="dethead">
+      <div><h2>Clientes para Ventas</h2><p class="hint" id="cli-res"></p></div>
+      <div class="tools">
+        <select id="cli-est">
+          <option value="Pendiente">Clientes de viajes pendientes</option>
+          <option value="En curso">Clientes de viajes en curso</option>
+          <option value="Regresó">Clientes de viajes que regresaron</option>
+          <option value="">Todos los clientes de hoy</option>
+        </select>
+        <button class="btn" id="cli-csv" type="button">Descargar Excel</button>
+        <button class="btn sec2" id="cli-copy" type="button">Copiar para mail</button>
+      </div>
+    </div>
+    <p class="hint" id="cli-msg" hidden></p>
+    <div class="scroll"><table><thead><tr><th>N° cliente</th><th>Razón social</th><th>Localidad</th><th>Reparto</th><th>Planilla</th><th>Operador logístico</th><th>Estado</th></tr></thead><tbody id="cli-b"></tbody></table></div>
+  </section>
+
   <details class="card">
     <summary>Cómo se calcula cada número</summary>
-    <p class="hint">Viajes: renglones de la pestaña Salida con Fecha Reparto de hoy. Salió = Status CARGA "OK". En curso = salió y Hora REGRESO vacía. Pendientes = repartos de hoy sin OK. Cada reparto tiene una planilla (pestaña 4-50) y con esa planilla se cuentan sus clientes en el 3-30-8. Clientes pendientes = clientes distintos de las planillas cuyo reparto todavía no salió. Esta página no muestra nombres de clientes ni importes.</p>
+    <p class="hint">Viajes: renglones de la pestaña Salida con Fecha Reparto de hoy. Salió = Status CARGA "OK". En curso = salió y Hora REGRESO vacía. Pendientes = repartos de hoy sin OK. Cada reparto tiene una planilla (pestaña 4-50) y con esa planilla se cuentan sus clientes en el 3-30-8. Clientes pendientes = clientes distintos de las planillas cuyo reparto todavía no salió. La sección Clientes para Ventas lista número de cliente y razón social de cada reparto de hoy, filtrada también por el operador elegido arriba; "Descargar Excel" baja esa lista y "Copiar para mail" la deja lista para pegar en el correo. Esta página no muestra importes.</p>
   </details>
 </div>
 
 <script>
-var D = null, SEL = 'pend', OL = '', Q = '';
+var D = null, SEL = 'pend', OL = '', Q = '', CEST = 'Pendiente';
+var CLI_F = ['cliente_cod','razon_social','localidad','reparto','planilla','ol','estado'];
+var CLI_H = ['N° cliente','Razón social','Localidad','Reparto','Planilla','Operador logístico','Estado'];
 var COLS = {
   pend:    {title: 'Viajes pendientes de salir', h: ['Reparto','Planilla','Operador logístico','Camión','Patente','Vuelta','Clientes'], f: ['reparto','planilla','ol','cam','patente','vuelta','n_clientes']},
   salidos: {title: 'Viajes que salieron', h: ['Reparto','Planilla','Estado','Operador logístico','Patente','Vuelta','Salió','Volvió','Clientes'], f: ['reparto','planilla','estado','ol','patente','vuelta','hora_salida','hora_regreso','n_clientes']},
@@ -143,7 +169,40 @@ function render(){
   sel.innerHTML = ''; sel.appendChild(new Option('Todos los operadores', ''));
   Object.keys(ols).sort().forEach(function(o){ sel.appendChild(new Option(o, o)); });
   sel.value = OL;
-  renderDetail(); renderSearch();
+  renderDetail(); renderSearch(); renderClientes();
+}
+function cliRows(){
+  return (D && D.clientes || []).filter(function(c){ return (!CEST || c.estado === CEST) && (!OL || c.ol === OL); });
+}
+function renderClientes(){
+  if (!D) return;
+  var rows = cliRows();
+  fill($('cli-b'), rows, CLI_F);
+  var reps = {}; rows.forEach(function(c){ reps[c.reparto] = 1; });
+  setText('cli-res', fmt(rows.length) + (rows.length === 1 ? ' cliente' : ' clientes') + ' en ' + Object.keys(reps).length + ' repartos' + (OL ? ' de ' + OL : '') + '.');
+}
+function msg(t){ var e = $('cli-msg'); e.textContent = t; e.hidden = false; clearTimeout(msg.t); msg.t = setTimeout(function(){ e.hidden = true; }, 4000); }
+function descargar(){
+  var rows = cliRows();
+  if (!rows.length){ msg('No hay clientes para descargar con este filtro.'); return; }
+  var esc = function(v){ v = String(v == null ? '' : v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  var lines = [CLI_H.join(';')].concat(rows.map(function(c){ return CLI_F.map(function(f){ return esc(c[f]); }).join(';'); }));
+  var blob = new Blob(['\ufeff' + lines.join('\r\n')], {type: 'text/csv;charset=utf-8'});
+  var a = document.createElement('a'), et = CEST ? CEST.toLowerCase().replace(/ /g, '_').replace('ó', 'o') : 'todos';
+  a.href = URL.createObjectURL(blob); a.download = 'clientes_' + et + '_' + (D.dia || '') + '.csv';
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+}
+function copiar(){
+  var rows = cliRows();
+  if (!rows.length){ msg('No hay clientes para copiar con este filtro.'); return; }
+  var t = [CLI_H.join('\t')].concat(rows.map(function(c){ return CLI_F.map(function(f){ return c[f] || ''; }).join('\t'); })).join('\n');
+  var ok = function(){ msg(rows.length + ' clientes copiados. Pegalos en el mail con Ctrl+V.'); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, function(){ fallback(t) ? ok() : msg('No se pudo copiar; usá "Descargar Excel".'); });
+  else fallback(t) ? ok() : msg('No se pudo copiar; usá "Descargar Excel".');
+}
+function fallback(t){
+  var ta = document.createElement('textarea'); ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+  var r = false; try { r = document.execCommand('copy'); } catch (e) {} ta.remove(); return r;
 }
 function rowsFor(s){
   var byOL = function(r){ return !OL || r.ol === OL; }, bySal = function(a, b){ return String(a.hora_salida).localeCompare(String(b.hora_salida)); };
@@ -177,19 +236,28 @@ function renderDetail(){
 }
 function renderSearch(){
   var q = norm(Q).trim();
-  if (!q || !D){ $('qv').hidden = true; setText('q-res', 'Escribí un reparto, planilla, operador logístico o patente.'); return; }
+  if (!q || !D){ $('qv').hidden = true; $('qc').hidden = true; setText('q-res', 'Escribí un reparto, planilla, operador logístico o patente.'); return; }
   var terms = q.split(/\s+/);
   var mv = D.viajes.filter(function(r){ var h = norm([r.reparto, r.planilla, r.patente, r.ol, r.vuelta, r.estado].join(' ')); return terms.every(function(t){ return h.indexOf(t) >= 0; }); });
   fill($('qv-b'), mv, ['reparto','planilla','estado','ol','patente','vuelta','hora_salida','hora_regreso']);
   $('qv').hidden = !mv.length;
-  setText('q-res', mv.length ? (mv.length + (mv.length === 1 ? ' viaje coincide.' : ' viajes coinciden.')) : 'No hay viajes de hoy que coincidan con la búsqueda.');
+  var mc = (D.clientes || []).filter(function(c){ var h = norm([c.cliente_cod, c.razon_social, c.localidad, c.reparto, c.planilla].join(' ')); return terms.every(function(t){ return h.indexOf(t) >= 0; }); });
+  fill($('qc-b'), mc.slice(0, 200), ['cliente_cod','razon_social','localidad','reparto','planilla','estado']);
+  $('qc').hidden = !mc.length;
+  var parts = [];
+  if (mv.length) parts.push(mv.length + (mv.length === 1 ? ' viaje' : ' viajes'));
+  if (mc.length) parts.push(mc.length + (mc.length === 1 ? ' cliente' : ' clientes') + (mc.length > 200 ? ' (se muestran 200)' : ''));
+  setText('q-res', parts.length ? ('Coinciden ' + parts.join(' y ') + '.') : 'No hay viajes ni clientes de hoy que coincidan con la búsqueda.');
 }
 document.querySelectorAll('.kpi').forEach(function(card){
   var go = function(){ SEL = card.dataset.sel; renderDetail(); $('detalle').scrollIntoView({behavior: 'smooth', block: 'start'}); };
   card.addEventListener('click', go);
   card.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); go(); } });
 });
-$('ol').addEventListener('change', function(){ OL = this.value; renderDetail(); });
+$('ol').addEventListener('change', function(){ OL = this.value; renderDetail(); renderClientes(); });
+$('cli-est').addEventListener('change', function(){ CEST = this.value; renderClientes(); });
+$('cli-csv').addEventListener('click', descargar);
+$('cli-copy').addEventListener('click', copiar);
 $('q').addEventListener('input', function(){ Q = this.value; renderSearch(); });
 load();
 setInterval(load, 2 * 60 * 1000);
