@@ -1,7 +1,8 @@
 """Genera data.json para el Control Tower a partir de la planilla "SIC Liberación CDM".
 
-No publica datos sensibles: ni nombres de clientes, ni importes, ni comentarios.
-Cruce: Salida (reparto, Status CARGA, Hora REGRESO) -> 4-50 (reparto -> planilla) -> 3-30-8 (planilla -> clientes, solo se cuentan).
+Publica número de cliente, razón social y localidad de los clientes de los viajes de hoy (para la descarga a Ventas).
+No publica importes ni comentarios.
+Cruce: Salida (reparto, Status CARGA, Hora REGRESO) -> 4-50 (reparto -> planilla) -> 3-30-8 (planilla -> clientes).
 Uso: python build.py [archivo.xlsx]   (sin archivo, descarga la planilla de Google)
 """
 import datetime as dt, io, json, sys, urllib.request, warnings
@@ -56,18 +57,25 @@ for r in list(wb['3-30-8'].iter_rows(values_only=True))[1:]:
     if not r or not any(r): continue
     if isinstance(r[21], dt.datetime) and r[21].strftime('%Y-%m-%d') != hoy: continue
     v = por_pl.get(norm(r[17]))
-    if v: cli_por_viaje.setdefault(v['reparto'], set()).add(norm(r[1]))
+    if not v or not norm(r[1]): continue
+    d = cli_por_viaje.setdefault(v['reparto'], {})
+    if norm(r[1]) not in d:
+        d[norm(r[1])] = {'cliente_cod': norm(r[1]), 'razon_social': txt(r[2]), 'localidad': txt(r[5])}
 pend_cli = set()
+clientes = []
 for v in viajes:
-    s = cli_por_viaje.get(v['reparto'], set())
-    v['n_clientes'] = len(s)
-    if v['estado'] == 'Pendiente': pend_cli |= s
+    d = cli_por_viaje.get(v['reparto'], {})
+    v['n_clientes'] = len(d)
+    if v['estado'] == 'Pendiente': pend_cli |= set(d)
+    for c in d.values():
+        clientes.append(dict(c, reparto=v['reparto'], planilla=v['planilla'], ol=v['ol'], estado=v['estado']))
+clientes.sort(key=lambda c: (c['estado'] != 'Pendiente', c['reparto'], c['razon_social']))
 
 ok = [v for v in viajes if v['ok']]
 data = {'leido': now.strftime('%d/%m/%Y %H:%M'), 'dia': hoy,
         'kpis': {'salidos': len(ok), 'en_curso': sum(v['estado'] == 'En curso' for v in ok),
                  'regresaron': sum(v['estado'] == 'Regresó' for v in ok),
                  'pendientes': sum(v['estado'] == 'Pendiente' for v in viajes), 'clientes_pendientes': len(pend_cli)},
-        'viajes': viajes}
+        'viajes': viajes, 'clientes': clientes}
 json.dump(data, open('data.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(data['leido'], data['kpis'])
