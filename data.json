@@ -1,11 +1,11 @@
 {
-"leido": "21/12/2026 10:59",
+"leido": "21/12/2026 14:22",
 "dia": "2026-12-21",
 "kpis": {
-"salidos": 94,
-"en_curso": 68,
-"regresaron": 26,
-"pendientes": 46,
+"salidos": 97,
+"en_curso": 10,
+"regresaron": 87,
+"pendientes": 43,
 "clientes_pendientes": 191
 },
 "viajes": [
@@ -109,8 +109,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "06:04",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:20",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -135,8 +135,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "09:34",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:50",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -161,8 +161,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "09:43",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:48",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -200,8 +200,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "04:33",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:03",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -213,8 +213,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "09:18",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:30",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -234,13 +234,13 @@
 "reparto": "56578",
 "planilla": "607265705",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "MRH350",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
-"hora_regreso": "",
-"estado": "Pendiente",
+"ok": true,
+"hora_salida": "10:59",
+"hora_regreso": "13:23",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -252,8 +252,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "05:46",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:21",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -278,8 +278,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "08:15",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:02",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -291,8 +291,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "08:25",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:54",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -304,8 +304,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "07:44",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:35",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -330,8 +330,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "08:26",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:27",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -382,8 +382,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:20",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:27",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -408,8 +408,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:23",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:09",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -512,8 +512,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "09:03",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:02",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -733,8 +733,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:54",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:48",
+"estado": "Regresó",
 "n_clientes": 8
 },
 {
@@ -746,8 +746,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:08",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:33",
+"estado": "Regresó",
 "n_clientes": 5
 },
 {
@@ -772,8 +772,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:35",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:45",
+"estado": "Regresó",
 "n_clientes": 13
 },
 {
@@ -785,8 +785,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:37",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:38",
+"estado": "Regresó",
 "n_clientes": 8
 },
 {
@@ -798,8 +798,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:34",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:38",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -811,8 +811,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:44",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:20",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -824,8 +824,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:31",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:00",
+"estado": "Regresó",
 "n_clientes": 14
 },
 {
@@ -837,21 +837,21 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:01",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:20",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
 "reparto": "57052",
 "planilla": "607265832",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AE321PH",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
-"hora_regreso": "",
-"estado": "Pendiente",
+"ok": true,
+"hora_salida": "11:10",
+"hora_regreso": "12:48",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -863,8 +863,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "10:52",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:16",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -902,7 +902,7 @@
 "vuelta": "Segunda Vuelta",
 "ok": false,
 "hora_salida": "",
-"hora_regreso": "",
+"hora_regreso": "12:33",
 "estado": "Pendiente",
 "n_clientes": 2
 },
@@ -910,13 +910,13 @@
 "reparto": "57057",
 "planilla": "607265837",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AH350PO",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "11:01",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -941,7 +941,7 @@
 "vuelta": "Segunda Vuelta",
 "ok": false,
 "hora_salida": "",
-"hora_regreso": "",
+"hora_regreso": "13:42",
 "estado": "Pendiente",
 "n_clientes": 1
 },
@@ -954,8 +954,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "10:31",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:40",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1058,8 +1058,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "05:15",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:36",
+"estado": "Regresó",
 "n_clientes": 6
 },
 {
@@ -1201,8 +1201,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:18",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:37",
+"estado": "Regresó",
 "n_clientes": 13
 },
 {
@@ -1214,8 +1214,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:46",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:18",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1227,8 +1227,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:51",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:20",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1240,8 +1240,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:53",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:21",
+"estado": "Regresó",
 "n_clientes": 18
 },
 {
@@ -1253,8 +1253,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:44",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:26",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1266,8 +1266,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:45",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:45",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1279,8 +1279,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:18",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:32",
+"estado": "Regresó",
 "n_clientes": 17
 },
 {
@@ -1292,8 +1292,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:18",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:03",
+"estado": "Regresó",
 "n_clientes": 17
 },
 {
@@ -1305,8 +1305,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:11",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:50",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1331,8 +1331,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:58",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1357,8 +1357,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:22",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:36",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1370,8 +1370,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:49",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:40",
+"estado": "Regresó",
 "n_clientes": 16
 },
 {
@@ -1383,8 +1383,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:41",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:54",
+"estado": "Regresó",
 "n_clientes": 21
 },
 {
@@ -1422,8 +1422,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:05",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:40",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1435,8 +1435,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:52",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:00",
+"estado": "Regresó",
 "n_clientes": 17
 },
 {
@@ -1448,8 +1448,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:25",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:08",
+"estado": "Regresó",
 "n_clientes": 18
 },
 {
@@ -1461,8 +1461,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:50",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:22",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1474,8 +1474,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:03",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:47",
+"estado": "Regresó",
 "n_clientes": 17
 },
 {
@@ -1487,8 +1487,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:23",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:28",
+"estado": "Regresó",
 "n_clientes": 18
 },
 {
@@ -1526,8 +1526,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:07",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1552,8 +1552,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:20",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:04",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1565,8 +1565,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:26",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:59",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1578,8 +1578,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:25",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:37",
+"estado": "Regresó",
 "n_clientes": 17
 },
 {
@@ -1591,8 +1591,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:12",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:52",
+"estado": "Regresó",
 "n_clientes": 18
 },
 {
@@ -1604,8 +1604,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:49",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:48",
+"estado": "Regresó",
 "n_clientes": 18
 },
 {
@@ -1617,8 +1617,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:22",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:15",
+"estado": "Regresó",
 "n_clientes": 17
 },
 {
@@ -1630,8 +1630,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:15",
+"estado": "Regresó",
 "n_clientes": 18
 },
 {
@@ -1643,8 +1643,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:43",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:06",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1656,8 +1656,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:26",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:50",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1669,8 +1669,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:47",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:40",
+"estado": "Regresó",
 "n_clientes": 17
 },
 {
@@ -1708,8 +1708,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:36",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:07",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1747,8 +1747,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:05",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:48",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1760,8 +1760,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:13",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:43",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1786,8 +1786,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:12",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:10",
+"estado": "Regresó",
 "n_clientes": 20
 },
 {
@@ -1812,8 +1812,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:24",
+"estado": "Regresó",
 "n_clientes": 15
 },
 {
@@ -1922,15 +1922,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "376647",
-"razon_social": "INC",
-"localidad": "LOMAS DE ZAMO",
-"reparto": "56578",
-"planilla": "607265705",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "901556",
 "razon_social": "COTO",
 "localidad": "MONTE GRANDE",
@@ -1994,15 +1985,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "566330",
-"razon_social": "ILPIPO",
-"localidad": "CAPITAL FEDER",
-"reparto": "57052",
-"planilla": "607265832",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "528179",
 "razon_social": "CHEN SONG",
 "localidad": "CAPITAL FEDER",
@@ -2062,15 +2044,6 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "57056",
 "planilla": "607265836",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "424685",
-"razon_social": "LAZCANO VISCARR",
-"localidad": "CAPITAL FEDER",
-"reparto": "57057",
-"planilla": "607265837",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -3647,7 +3620,7 @@
 "reparto": "56549",
 "planilla": "607265708",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "376647",
@@ -3656,7 +3629,7 @@
 "reparto": "56551",
 "planilla": "607265710",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "376647",
@@ -3665,7 +3638,7 @@
 "reparto": "56553",
 "planilla": "607265712",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147083",
@@ -3683,7 +3656,7 @@
 "reparto": "56566",
 "planilla": "607265702",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "376647",
@@ -3692,7 +3665,7 @@
 "reparto": "56576",
 "planilla": "607265703",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "376647",
@@ -3704,13 +3677,22 @@
 "estado": "Regresó"
 },
 {
+"cliente_cod": "376647",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "56578",
+"planilla": "607265705",
+"ol": "S TRUCK SRL",
+"estado": "Regresó"
+},
+{
 "cliente_cod": "901556",
 "razon_social": "COTO",
 "localidad": "MONTE GRANDE",
 "reparto": "56579",
 "planilla": "607265706",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "324525",
@@ -3719,7 +3701,7 @@
 "reparto": "56581",
 "planilla": "607265713",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901519",
@@ -3728,7 +3710,7 @@
 "reparto": "56582",
 "planilla": "607265714",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901337",
@@ -3737,7 +3719,7 @@
 "reparto": "56583",
 "planilla": "607265715",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "416359",
@@ -3755,7 +3737,7 @@
 "reparto": "56585",
 "planilla": "607265717",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568286",
@@ -3791,7 +3773,7 @@
 "reparto": "56590",
 "planilla": "607265649",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147080",
@@ -3809,7 +3791,7 @@
 "reparto": "56592",
 "planilla": "607265651",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147080",
@@ -3881,7 +3863,7 @@
 "reparto": "56600",
 "planilla": "607265659",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "328583",
@@ -3998,7 +3980,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "429719",
@@ -4007,7 +3989,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "108505",
@@ -4016,7 +3998,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "469111",
@@ -4025,7 +4007,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567285",
@@ -4034,7 +4016,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462679",
@@ -4043,7 +4025,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474656",
@@ -4052,7 +4034,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567922",
@@ -4061,7 +4043,7 @@
 "reparto": "56897",
 "planilla": "607265777",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569074",
@@ -4070,7 +4052,7 @@
 "reparto": "56898",
 "planilla": "607265779",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568947",
@@ -4079,7 +4061,7 @@
 "reparto": "56898",
 "planilla": "607265779",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571428",
@@ -4088,7 +4070,7 @@
 "reparto": "56898",
 "planilla": "607265779",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "307359",
@@ -4097,7 +4079,7 @@
 "reparto": "56898",
 "planilla": "607265779",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "463765",
@@ -4106,7 +4088,7 @@
 "reparto": "56898",
 "planilla": "607265779",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "527856",
@@ -4250,7 +4232,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553350",
@@ -4259,7 +4241,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "442801",
@@ -4268,7 +4250,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "180932",
@@ -4277,7 +4259,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "457725",
@@ -4286,7 +4268,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "502758",
@@ -4295,7 +4277,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "457526",
@@ -4304,7 +4286,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569442",
@@ -4313,7 +4295,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569790",
@@ -4322,7 +4304,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "593112",
@@ -4331,7 +4313,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466100",
@@ -4340,7 +4322,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568400",
@@ -4349,7 +4331,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "445236",
@@ -4358,7 +4340,7 @@
 "reparto": "56900",
 "planilla": "607265783",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "138321",
@@ -4367,7 +4349,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "72086",
@@ -4376,7 +4358,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "313252",
@@ -4385,7 +4367,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "332711",
@@ -4394,7 +4376,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "358143",
@@ -4403,7 +4385,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474217",
@@ -4412,7 +4394,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "464560",
@@ -4421,7 +4403,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567578",
@@ -4430,7 +4412,7 @@
 "reparto": "56901",
 "planilla": "607265745",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "89664",
@@ -4439,7 +4421,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471545",
@@ -4448,7 +4430,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458505",
@@ -4457,7 +4439,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "417797",
@@ -4466,7 +4448,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460504",
@@ -4475,7 +4457,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568562",
@@ -4484,7 +4466,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "438953",
@@ -4493,7 +4475,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "170452",
@@ -4502,7 +4484,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "463847",
@@ -4511,7 +4493,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553336",
@@ -4520,7 +4502,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "71341",
@@ -4529,7 +4511,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "79937",
@@ -4538,7 +4520,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "467573",
@@ -4547,7 +4529,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "404090",
@@ -4556,7 +4538,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "550529",
@@ -4565,7 +4547,7 @@
 "reparto": "56902",
 "planilla": "607265810",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "545883",
@@ -4574,7 +4556,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "434247",
@@ -4583,7 +4565,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "546269",
@@ -4592,7 +4574,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "120142",
@@ -4601,7 +4583,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "330229",
@@ -4610,7 +4592,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "72988",
@@ -4619,7 +4601,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "164118",
@@ -4628,7 +4610,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "318775",
@@ -4637,7 +4619,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "149316",
@@ -4646,7 +4628,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "388713",
@@ -4655,7 +4637,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567318",
@@ -4664,7 +4646,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "461084",
@@ -4673,7 +4655,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471040",
@@ -4682,7 +4664,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "386296",
@@ -4691,7 +4673,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407451",
@@ -4700,7 +4682,7 @@
 "reparto": "56903",
 "planilla": "607265811",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473913",
@@ -4709,7 +4691,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "167561",
@@ -4718,7 +4700,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "56388",
@@ -4727,7 +4709,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "426504",
@@ -4736,7 +4718,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "516307",
@@ -4745,7 +4727,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458883",
@@ -4754,7 +4736,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458933",
@@ -4763,7 +4745,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474192",
@@ -4772,7 +4754,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458765",
@@ -4781,7 +4763,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "445226",
@@ -4790,7 +4772,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "546013",
@@ -4799,7 +4781,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570228",
@@ -4808,7 +4790,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "447682",
@@ -4817,7 +4799,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "432383",
@@ -4826,7 +4808,7 @@
 "reparto": "56904",
 "planilla": "607265808",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "467991",
@@ -4835,7 +4817,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "79662",
@@ -4844,7 +4826,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "411401",
@@ -4853,7 +4835,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569156",
@@ -4862,7 +4844,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "177607",
@@ -4871,7 +4853,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "451064",
@@ -4880,7 +4862,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "505787",
@@ -4889,7 +4871,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "74837",
@@ -4898,7 +4880,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568362",
@@ -4907,7 +4889,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569330",
@@ -4916,7 +4898,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "542250",
@@ -4925,7 +4907,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "555057",
@@ -4934,7 +4916,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "143206",
@@ -4943,7 +4925,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "410356",
@@ -4952,7 +4934,7 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "433096",
@@ -4961,7 +4943,16 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
+},
+{
+"cliente_cod": "566330",
+"razon_social": "ILPIPO",
+"localidad": "CAPITAL FEDER",
+"reparto": "57052",
+"planilla": "607265832",
+"ol": "RIO DL VUELTAS",
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468733",
@@ -4969,6 +4960,15 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "57053",
 "planilla": "607265833",
+"ol": "RIO DL VUELTAS",
+"estado": "Regresó"
+},
+{
+"cliente_cod": "424685",
+"razon_social": "LAZCANO VISCARR",
+"localidad": "CAPITAL FEDER",
+"reparto": "57057",
+"planilla": "607265837",
 "ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
@@ -4979,7 +4979,7 @@
 "reparto": "57060",
 "planilla": "607265840",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "525911",
@@ -4988,7 +4988,7 @@
 "reparto": "57068",
 "planilla": "607265848",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462281",
@@ -4997,7 +4997,7 @@
 "reparto": "57068",
 "planilla": "607265848",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "436368",
@@ -5006,7 +5006,7 @@
 "reparto": "57068",
 "planilla": "607265848",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "110013",
@@ -5015,7 +5015,7 @@
 "reparto": "57068",
 "planilla": "607265848",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "322000",
@@ -5024,7 +5024,7 @@
 "reparto": "57068",
 "planilla": "607265848",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "433786",
@@ -5033,7 +5033,7 @@
 "reparto": "57068",
 "planilla": "607265848",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "547182",
@@ -5042,7 +5042,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "386985",
@@ -5051,7 +5051,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "448775",
@@ -5060,7 +5060,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "438547",
@@ -5069,7 +5069,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "425731",
@@ -5078,7 +5078,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "370847",
@@ -5087,7 +5087,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460683",
@@ -5096,7 +5096,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "405848",
@@ -5105,7 +5105,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "525335",
@@ -5114,7 +5114,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568587",
@@ -5123,7 +5123,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567523",
@@ -5132,7 +5132,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553019",
@@ -5141,7 +5141,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471218",
@@ -5150,7 +5150,7 @@
 "reparto": "57129",
 "planilla": "607265772",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "125545",
@@ -5159,7 +5159,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "142679",
@@ -5168,7 +5168,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "421729",
@@ -5177,7 +5177,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "373088",
@@ -5186,7 +5186,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "516870",
@@ -5195,7 +5195,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460618",
@@ -5204,7 +5204,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "446896",
@@ -5213,7 +5213,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "410471",
@@ -5222,7 +5222,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "456495",
@@ -5231,7 +5231,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "515094",
@@ -5240,7 +5240,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "453827",
@@ -5249,7 +5249,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471806",
@@ -5258,7 +5258,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "472266",
@@ -5267,7 +5267,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "472270",
@@ -5276,7 +5276,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "428304",
@@ -5285,7 +5285,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "391121",
@@ -5294,7 +5294,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473332",
@@ -5303,7 +5303,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "405190",
@@ -5312,7 +5312,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569055",
@@ -5321,7 +5321,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468572",
@@ -5330,7 +5330,7 @@
 "reparto": "57130",
 "planilla": "607265773",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "377537",
@@ -5339,7 +5339,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "383643",
@@ -5348,7 +5348,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "72387",
@@ -5357,7 +5357,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "457944",
@@ -5366,7 +5366,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "461424",
@@ -5375,7 +5375,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "453089",
@@ -5384,7 +5384,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "424779",
@@ -5393,7 +5393,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "545702",
@@ -5402,7 +5402,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "73103",
@@ -5411,7 +5411,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "562906",
@@ -5420,7 +5420,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "350253",
@@ -5429,7 +5429,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "385051",
@@ -5438,7 +5438,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "62655",
@@ -5447,7 +5447,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "424483",
@@ -5456,7 +5456,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "516612",
@@ -5465,7 +5465,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466479",
@@ -5474,7 +5474,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "337780",
@@ -5483,7 +5483,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "432024",
@@ -5492,7 +5492,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "56310",
@@ -5501,7 +5501,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "513629",
@@ -5510,7 +5510,7 @@
 "reparto": "57131",
 "planilla": "607265774",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "405912",
@@ -5519,7 +5519,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569679",
@@ -5528,7 +5528,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474717",
@@ -5537,7 +5537,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "452004",
@@ -5546,7 +5546,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "385680",
@@ -5555,7 +5555,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "409326",
@@ -5564,7 +5564,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568849",
@@ -5573,7 +5573,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "429635",
@@ -5582,7 +5582,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "311149",
@@ -5591,7 +5591,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "395176",
@@ -5600,7 +5600,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "423219",
@@ -5609,7 +5609,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "305529",
@@ -5618,7 +5618,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "750844",
@@ -5627,7 +5627,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "531298",
@@ -5636,7 +5636,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "413783",
@@ -5645,7 +5645,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "385816",
@@ -5654,7 +5654,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "424878",
@@ -5663,7 +5663,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407568",
@@ -5672,7 +5672,7 @@
 "reparto": "57132",
 "planilla": "607265775",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568498",
@@ -5681,7 +5681,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "415195",
@@ -5690,7 +5690,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568464",
@@ -5699,7 +5699,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "546135",
@@ -5708,7 +5708,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "446741",
@@ -5717,7 +5717,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "408691",
@@ -5726,7 +5726,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "136812",
@@ -5735,7 +5735,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "529579",
@@ -5744,7 +5744,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "372700",
@@ -5753,7 +5753,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460855",
@@ -5762,7 +5762,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "314489",
@@ -5771,7 +5771,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568652",
@@ -5780,7 +5780,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "143107",
@@ -5789,7 +5789,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "470389",
@@ -5798,7 +5798,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "564778",
@@ -5807,7 +5807,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "112121",
@@ -5816,7 +5816,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "331086",
@@ -5825,7 +5825,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458563",
@@ -5834,7 +5834,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553695",
@@ -5843,7 +5843,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "564368",
@@ -5852,7 +5852,7 @@
 "reparto": "57133",
 "planilla": "607265776",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "451265",
@@ -5861,7 +5861,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "323996",
@@ -5870,7 +5870,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "530980",
@@ -5879,7 +5879,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "465690",
@@ -5888,7 +5888,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "371488",
@@ -5897,7 +5897,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "433175",
@@ -5906,7 +5906,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568820",
@@ -5915,7 +5915,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458280",
@@ -5924,7 +5924,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "382742",
@@ -5933,7 +5933,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "445683",
@@ -5942,7 +5942,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "514304",
@@ -5951,7 +5951,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "360490",
@@ -5960,7 +5960,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "452763",
@@ -5969,7 +5969,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468134",
@@ -5978,7 +5978,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "470854",
@@ -5987,7 +5987,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "417788",
@@ -5996,7 +5996,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "548340",
@@ -6005,7 +6005,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "463980",
@@ -6014,7 +6014,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "156386",
@@ -6023,7 +6023,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468930",
@@ -6032,7 +6032,7 @@
 "reparto": "57134",
 "planilla": "607265778",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "563825",
@@ -6041,7 +6041,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "544988",
@@ -6050,7 +6050,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568171",
@@ -6059,7 +6059,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "355247",
@@ -6068,7 +6068,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "375630",
@@ -6077,7 +6077,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "456185",
@@ -6086,7 +6086,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "314395",
@@ -6095,7 +6095,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "350451",
@@ -6104,7 +6104,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "168228",
@@ -6113,7 +6113,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "470652",
@@ -6122,7 +6122,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "453182",
@@ -6131,7 +6131,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "313070",
@@ -6140,7 +6140,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "447556",
@@ -6149,7 +6149,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "514294",
@@ -6158,7 +6158,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468761",
@@ -6167,7 +6167,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "185382",
@@ -6176,7 +6176,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "433625",
@@ -6185,7 +6185,7 @@
 "reparto": "57135",
 "planilla": "607265781",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "388795",
@@ -6194,7 +6194,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "423251",
@@ -6203,7 +6203,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "558228",
@@ -6212,7 +6212,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "528198",
@@ -6221,7 +6221,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "527465",
@@ -6230,7 +6230,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468591",
@@ -6239,7 +6239,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "555075",
@@ -6248,7 +6248,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473167",
@@ -6257,7 +6257,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458344",
@@ -6266,7 +6266,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407749",
@@ -6275,7 +6275,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "374998",
@@ -6284,7 +6284,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "384552",
@@ -6293,7 +6293,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "184342",
@@ -6302,7 +6302,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474149",
@@ -6311,7 +6311,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568680",
@@ -6320,7 +6320,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568228",
@@ -6329,7 +6329,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "561464",
@@ -6338,7 +6338,7 @@
 "reparto": "57136",
 "planilla": "607265782",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "24659",
@@ -6347,7 +6347,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571427",
@@ -6356,7 +6356,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "377224",
@@ -6365,7 +6365,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "509275",
@@ -6374,7 +6374,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "528030",
@@ -6383,7 +6383,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "536718",
@@ -6392,7 +6392,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "366383",
@@ -6401,7 +6401,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "419771",
@@ -6410,7 +6410,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "451912",
@@ -6419,7 +6419,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "413929",
@@ -6428,7 +6428,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "434510",
@@ -6437,7 +6437,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "457179",
@@ -6446,7 +6446,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "61703",
@@ -6455,7 +6455,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "179188",
@@ -6464,7 +6464,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "463144",
@@ -6473,7 +6473,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "558352",
@@ -6482,7 +6482,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569268",
@@ -6491,7 +6491,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "545276",
@@ -6500,7 +6500,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "404939",
@@ -6509,7 +6509,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "367048",
@@ -6518,7 +6518,7 @@
 "reparto": "57137",
 "planilla": "607265784",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553902",
@@ -6707,7 +6707,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "448828",
@@ -6716,7 +6716,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "459926",
@@ -6725,7 +6725,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "552931",
@@ -6734,7 +6734,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "427616",
@@ -6743,7 +6743,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553718",
@@ -6752,7 +6752,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "464091",
@@ -6761,7 +6761,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "454068",
@@ -6770,7 +6770,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "475278",
@@ -6779,7 +6779,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568150",
@@ -6788,7 +6788,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "469615",
@@ -6797,7 +6797,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "331556",
@@ -6806,7 +6806,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "422999",
@@ -6815,7 +6815,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "177927",
@@ -6824,7 +6824,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "517508",
@@ -6833,7 +6833,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "378734",
@@ -6842,7 +6842,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "443394",
@@ -6851,7 +6851,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "457204",
@@ -6860,7 +6860,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "381004",
@@ -6869,7 +6869,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466200",
@@ -6878,7 +6878,7 @@
 "reparto": "57139",
 "planilla": "607265786",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "410586",
@@ -7067,7 +7067,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "469496",
@@ -7076,7 +7076,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "178004",
@@ -7085,7 +7085,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "465571",
@@ -7094,7 +7094,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473407",
@@ -7103,7 +7103,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "319808",
@@ -7112,7 +7112,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "432604",
@@ -7121,7 +7121,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "432337",
@@ -7130,7 +7130,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570892",
@@ -7139,7 +7139,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "301042",
@@ -7148,7 +7148,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570921",
@@ -7157,7 +7157,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "300466",
@@ -7166,7 +7166,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "375254",
@@ -7175,7 +7175,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "430047",
@@ -7184,7 +7184,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568715",
@@ -7193,7 +7193,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "338459",
@@ -7202,7 +7202,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474770",
@@ -7211,7 +7211,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "408882",
@@ -7220,7 +7220,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "392593",
@@ -7229,7 +7229,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "477231",
@@ -7238,7 +7238,7 @@
 "reparto": "57141",
 "planilla": "607265770",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "425058",
@@ -7247,7 +7247,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "530024",
@@ -7256,7 +7256,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466239",
@@ -7265,7 +7265,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "502765",
@@ -7274,7 +7274,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "470261",
@@ -7283,7 +7283,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "562416",
@@ -7292,7 +7292,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "395298",
@@ -7301,7 +7301,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473008",
@@ -7310,7 +7310,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "405775",
@@ -7319,7 +7319,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "342498",
@@ -7328,7 +7328,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568964",
@@ -7337,7 +7337,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568413",
@@ -7346,7 +7346,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569065",
@@ -7355,7 +7355,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471960",
@@ -7364,7 +7364,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "427339",
@@ -7373,7 +7373,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569255",
@@ -7382,7 +7382,7 @@
 "reparto": "57142",
 "planilla": "607265771",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "371587",
@@ -7391,7 +7391,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460249",
@@ -7400,7 +7400,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "430640",
@@ -7409,7 +7409,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "459913",
@@ -7418,7 +7418,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "358154",
@@ -7427,7 +7427,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "93990",
@@ -7436,7 +7436,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "444245",
@@ -7445,7 +7445,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "566336",
@@ -7454,7 +7454,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "339765",
@@ -7463,7 +7463,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "497926",
@@ -7472,7 +7472,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "452453",
@@ -7481,7 +7481,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "159061",
@@ -7490,7 +7490,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "426390",
@@ -7499,7 +7499,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "450155",
@@ -7508,7 +7508,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567472",
@@ -7517,7 +7517,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "6725",
@@ -7526,7 +7526,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "506873",
@@ -7535,7 +7535,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "368446",
@@ -7544,7 +7544,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "457933",
@@ -7553,7 +7553,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474182",
@@ -7562,7 +7562,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "432330",
@@ -7571,7 +7571,7 @@
 "reparto": "57143",
 "planilla": "607265789",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "549168",
@@ -7760,7 +7760,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "438128",
@@ -7769,7 +7769,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "411658",
@@ -7778,7 +7778,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "542543",
@@ -7787,7 +7787,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466950",
@@ -7796,7 +7796,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "455713",
@@ -7805,7 +7805,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570079",
@@ -7814,7 +7814,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "378198",
@@ -7823,7 +7823,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "398098",
@@ -7832,7 +7832,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553466",
@@ -7841,7 +7841,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "411002",
@@ -7850,7 +7850,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567708",
@@ -7859,7 +7859,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "461230",
@@ -7868,7 +7868,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474057",
@@ -7877,7 +7877,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466961",
@@ -7886,7 +7886,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "550527",
@@ -7895,7 +7895,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "419541",
@@ -7904,7 +7904,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "397169",
@@ -7913,7 +7913,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "116508",
@@ -7922,7 +7922,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553079",
@@ -7931,7 +7931,7 @@
 "reparto": "57147",
 "planilla": "607265792",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462394",
@@ -7940,7 +7940,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "456427",
@@ -7949,7 +7949,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "548654",
@@ -7958,7 +7958,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "843804",
@@ -7967,7 +7967,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "409282",
@@ -7976,7 +7976,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "477438",
@@ -7985,7 +7985,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "441072",
@@ -7994,7 +7994,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "536122",
@@ -8003,7 +8003,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460138",
@@ -8012,7 +8012,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "557725",
@@ -8021,7 +8021,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "421255",
@@ -8030,7 +8030,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "419333",
@@ -8039,7 +8039,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "490796",
@@ -8048,7 +8048,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "542262",
@@ -8057,7 +8057,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "413197",
@@ -8066,7 +8066,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "63279",
@@ -8075,7 +8075,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571284",
@@ -8084,7 +8084,7 @@
 "reparto": "57148",
 "planilla": "607265793",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "465992",
@@ -8093,7 +8093,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "444765",
@@ -8102,7 +8102,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569056",
@@ -8111,7 +8111,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "512289",
@@ -8120,7 +8120,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "182244",
@@ -8129,7 +8129,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "359575",
@@ -8138,7 +8138,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "417888",
@@ -8147,7 +8147,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "413804",
@@ -8156,7 +8156,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "381289",
@@ -8165,7 +8165,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570514",
@@ -8174,7 +8174,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "183229",
@@ -8183,7 +8183,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "564640",
@@ -8192,7 +8192,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553990",
@@ -8201,7 +8201,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "342810",
@@ -8210,7 +8210,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "385162",
@@ -8219,7 +8219,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "419727",
@@ -8228,7 +8228,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "559011",
@@ -8237,7 +8237,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "379823",
@@ -8246,7 +8246,7 @@
 "reparto": "57149",
 "planilla": "607265794",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460993",
@@ -8255,7 +8255,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "429856",
@@ -8264,7 +8264,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "356736",
@@ -8273,7 +8273,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "416654",
@@ -8282,7 +8282,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "472011",
@@ -8291,7 +8291,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "38078",
@@ -8300,7 +8300,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458323",
@@ -8309,7 +8309,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "422512",
@@ -8318,7 +8318,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "428721",
@@ -8327,7 +8327,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "391875",
@@ -8336,7 +8336,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "526217",
@@ -8345,7 +8345,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "416140",
@@ -8354,7 +8354,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "502731",
@@ -8363,7 +8363,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "377824",
@@ -8372,7 +8372,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "375589",
@@ -8381,7 +8381,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "525345",
@@ -8390,7 +8390,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "536966",
@@ -8399,7 +8399,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "436399",
@@ -8408,7 +8408,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "390069",
@@ -8417,7 +8417,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468819",
@@ -8426,7 +8426,7 @@
 "reparto": "57150",
 "planilla": "607265795",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "451530",
@@ -8435,7 +8435,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "336523",
@@ -8444,7 +8444,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "557731",
@@ -8453,7 +8453,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "414605",
@@ -8462,7 +8462,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471509",
@@ -8471,7 +8471,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "382559",
@@ -8480,7 +8480,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460151",
@@ -8489,7 +8489,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "561595",
@@ -8498,7 +8498,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "467149",
@@ -8507,7 +8507,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "554916",
@@ -8516,7 +8516,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "396930",
@@ -8525,7 +8525,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "517858",
@@ -8534,7 +8534,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "445483",
@@ -8543,7 +8543,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "396633",
@@ -8552,7 +8552,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "439272",
@@ -8561,7 +8561,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "438373",
@@ -8570,7 +8570,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "336004",
@@ -8579,7 +8579,7 @@
 "reparto": "57151",
 "planilla": "607265803",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "405956",
@@ -8588,7 +8588,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "437174",
@@ -8597,7 +8597,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "418358",
@@ -8606,7 +8606,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569021",
@@ -8615,7 +8615,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407149",
@@ -8624,7 +8624,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "554914",
@@ -8633,7 +8633,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567904",
@@ -8642,7 +8642,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "511368",
@@ -8651,7 +8651,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "516324",
@@ -8660,7 +8660,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "445336",
@@ -8669,7 +8669,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "433778",
@@ -8678,7 +8678,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "453359",
@@ -8687,7 +8687,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "449958",
@@ -8696,7 +8696,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407116",
@@ -8705,7 +8705,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "371949",
@@ -8714,7 +8714,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "527116",
@@ -8723,7 +8723,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460796",
@@ -8732,7 +8732,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473784",
@@ -8741,7 +8741,7 @@
 "reparto": "57152",
 "planilla": "607265804",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "432336",
@@ -9083,7 +9083,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "560498",
@@ -9092,7 +9092,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "470675",
@@ -9101,7 +9101,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "406083",
@@ -9110,7 +9110,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "479007",
@@ -9119,7 +9119,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "456575",
@@ -9128,7 +9128,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "384370",
@@ -9137,7 +9137,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "417151",
@@ -9146,7 +9146,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "527000",
@@ -9155,7 +9155,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "547745",
@@ -9164,7 +9164,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "406971",
@@ -9173,7 +9173,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "184310",
@@ -9182,7 +9182,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "364030",
@@ -9191,7 +9191,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "398923",
@@ -9200,7 +9200,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568242",
@@ -9209,7 +9209,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567505",
@@ -9218,7 +9218,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "330515",
@@ -9227,7 +9227,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "467134",
@@ -9236,7 +9236,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "424515",
@@ -9245,7 +9245,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "396035",
@@ -9254,7 +9254,7 @@
 "reparto": "57155",
 "planilla": "607265812",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "416011",
@@ -9263,7 +9263,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "562428",
@@ -9272,7 +9272,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "431357",
@@ -9281,7 +9281,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571391",
@@ -9290,7 +9290,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "532135",
@@ -9299,7 +9299,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471390",
@@ -9308,7 +9308,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570796",
@@ -9317,7 +9317,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "471694",
@@ -9326,7 +9326,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "310548",
@@ -9335,7 +9335,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "315428",
@@ -9344,7 +9344,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407434",
@@ -9353,7 +9353,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "373133",
@@ -9362,7 +9362,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "422957",
@@ -9371,7 +9371,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568608",
@@ -9380,7 +9380,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "532539",
@@ -9389,7 +9389,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "555756",
@@ -9398,7 +9398,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "370488",
@@ -9407,7 +9407,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "359206",
@@ -9416,7 +9416,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568837",
@@ -9425,7 +9425,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569762",
@@ -9434,7 +9434,7 @@
 "reparto": "57157",
 "planilla": "607265787",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "558231",
@@ -9443,7 +9443,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "441883",
@@ -9452,7 +9452,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "433425",
@@ -9461,7 +9461,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "333285",
@@ -9470,7 +9470,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "546121",
@@ -9479,7 +9479,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "398556",
@@ -9488,7 +9488,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "358866",
@@ -9497,7 +9497,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "505776",
@@ -9506,7 +9506,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "417397",
@@ -9515,7 +9515,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "182279",
@@ -9524,7 +9524,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "370958",
@@ -9533,7 +9533,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "142032",
@@ -9542,7 +9542,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "563202",
@@ -9551,7 +9551,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468845",
@@ -9560,7 +9560,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473663",
@@ -9569,7 +9569,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473602",
@@ -9578,7 +9578,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569739",
@@ -9587,7 +9587,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407037",
@@ -9596,7 +9596,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "456823",
@@ -9605,7 +9605,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "557785",
@@ -9614,7 +9614,7 @@
 "reparto": "57158",
 "planilla": "607265788",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "488437",
@@ -9623,7 +9623,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "369355",
@@ -9632,7 +9632,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "72327",
@@ -9641,7 +9641,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "413442",
@@ -9650,7 +9650,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "453800",
@@ -9659,7 +9659,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466179",
@@ -9668,7 +9668,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "330819",
@@ -9677,7 +9677,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568368",
@@ -9686,7 +9686,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "516868",
@@ -9695,7 +9695,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "582000",
@@ -9704,7 +9704,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "425063",
@@ -9713,7 +9713,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "564773",
@@ -9722,7 +9722,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "384335",
@@ -9731,7 +9731,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "376298",
@@ -9740,7 +9740,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "427002",
@@ -9749,7 +9749,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "433679",
@@ -9758,7 +9758,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570102",
@@ -9767,7 +9767,7 @@
 "reparto": "57159",
 "planilla": "607265796",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553413",
@@ -9776,7 +9776,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "475111",
@@ -9785,7 +9785,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468306",
@@ -9794,7 +9794,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "451817",
@@ -9803,7 +9803,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "408543",
@@ -9812,7 +9812,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462605",
@@ -9821,7 +9821,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "424517",
@@ -9830,7 +9830,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "558135",
@@ -9839,7 +9839,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407226",
@@ -9848,7 +9848,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "469934",
@@ -9857,7 +9857,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "561784",
@@ -9866,7 +9866,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "516862",
@@ -9875,7 +9875,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "484501",
@@ -9884,7 +9884,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460639",
@@ -9893,7 +9893,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "67149",
@@ -9902,7 +9902,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "410188",
@@ -9911,7 +9911,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "418326",
@@ -9920,7 +9920,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "447148",
@@ -9929,7 +9929,7 @@
 "reparto": "57160",
 "planilla": "607265806",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "335570",
@@ -9938,7 +9938,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "88696",
@@ -9947,7 +9947,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "174604",
@@ -9956,7 +9956,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "566552",
@@ -9965,7 +9965,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "552650",
@@ -9974,7 +9974,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "565709",
@@ -9983,7 +9983,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "177842",
@@ -9992,7 +9992,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "426140",
@@ -10001,7 +10001,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "521016",
@@ -10010,7 +10010,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "470975",
@@ -10019,7 +10019,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "339648",
@@ -10028,7 +10028,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "380291",
@@ -10037,7 +10037,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "141908",
@@ -10046,7 +10046,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "420842",
@@ -10055,7 +10055,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571383",
@@ -10064,7 +10064,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "418485",
@@ -10073,7 +10073,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570090",
@@ -10082,7 +10082,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468769",
@@ -10091,7 +10091,7 @@
 "reparto": "57161",
 "planilla": "607265813",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458824",
@@ -10100,7 +10100,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "555108",
@@ -10109,7 +10109,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "461787",
@@ -10118,7 +10118,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "514298",
@@ -10127,7 +10127,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466300",
@@ -10136,7 +10136,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "411469",
@@ -10145,7 +10145,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "565387",
@@ -10154,7 +10154,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "542107",
@@ -10163,7 +10163,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "551679",
@@ -10172,7 +10172,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "544698",
@@ -10181,7 +10181,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "4783",
@@ -10190,7 +10190,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "532967",
@@ -10199,7 +10199,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "547909",
@@ -10208,7 +10208,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "305661",
@@ -10217,7 +10217,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "340859",
@@ -10226,7 +10226,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "388735",
@@ -10235,7 +10235,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "416837",
@@ -10244,7 +10244,7 @@
 "reparto": "57163",
 "planilla": "607265756",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "332818",
@@ -10253,7 +10253,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "472585",
@@ -10262,7 +10262,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "51499",
@@ -10271,7 +10271,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "337339",
@@ -10280,7 +10280,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "560810",
@@ -10289,7 +10289,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "526222",
@@ -10298,7 +10298,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568959",
@@ -10307,7 +10307,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "409465",
@@ -10316,7 +10316,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "346326",
@@ -10325,7 +10325,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462480",
@@ -10334,7 +10334,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "378412",
@@ -10343,7 +10343,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "367745",
@@ -10352,7 +10352,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "461096",
@@ -10361,7 +10361,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "461095",
@@ -10370,7 +10370,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "450399",
@@ -10379,7 +10379,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "115777",
@@ -10388,7 +10388,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "459345",
@@ -10397,7 +10397,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "472348",
@@ -10406,7 +10406,7 @@
 "reparto": "57164",
 "planilla": "607265821",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "563833",
@@ -10415,7 +10415,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "405404",
@@ -10424,7 +10424,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "454988",
@@ -10433,7 +10433,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "315023",
@@ -10442,7 +10442,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "440927",
@@ -10451,7 +10451,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "566560",
@@ -10460,7 +10460,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "182878",
@@ -10469,7 +10469,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571044",
@@ -10478,7 +10478,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "554808",
@@ -10487,7 +10487,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "459174",
@@ -10496,7 +10496,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "561707",
@@ -10505,7 +10505,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "418758",
@@ -10514,7 +10514,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "427306",
@@ -10523,7 +10523,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "541870",
@@ -10532,7 +10532,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "553089",
@@ -10541,7 +10541,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458203",
@@ -10550,7 +10550,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474261",
@@ -10559,7 +10559,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "449058",
@@ -10568,7 +10568,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568615",
@@ -10577,7 +10577,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568605",
@@ -10586,7 +10586,7 @@
 "reparto": "57165",
 "planilla": "607265822",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "550138",
@@ -10595,7 +10595,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "181829",
@@ -10604,7 +10604,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "385362",
@@ -10613,7 +10613,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "395566",
@@ -10622,7 +10622,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "505773",
@@ -10631,7 +10631,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "52660",
@@ -10640,7 +10640,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "561705",
@@ -10649,7 +10649,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "459113",
@@ -10658,7 +10658,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "447764",
@@ -10667,7 +10667,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "563827",
@@ -10676,7 +10676,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570523",
@@ -10685,7 +10685,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567430",
@@ -10694,7 +10694,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473129",
@@ -10703,7 +10703,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "304206",
@@ -10712,7 +10712,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "456600",
@@ -10721,7 +10721,7 @@
 "reparto": "57166",
 "planilla": "607265823",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "406089",
@@ -10730,7 +10730,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "311295",
@@ -10739,7 +10739,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "514315",
@@ -10748,7 +10748,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "554223",
@@ -10757,7 +10757,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "408682",
@@ -10766,7 +10766,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "448493",
@@ -10775,7 +10775,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "447092",
@@ -10784,7 +10784,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "459182",
@@ -10793,7 +10793,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "459089",
@@ -10802,7 +10802,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "302066",
@@ -10811,7 +10811,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "463537",
@@ -10820,7 +10820,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "117061",
@@ -10829,7 +10829,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "449635",
@@ -10838,7 +10838,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "555835",
@@ -10847,7 +10847,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "477239",
@@ -10856,7 +10856,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "702237",
@@ -10865,7 +10865,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569914",
@@ -10874,7 +10874,7 @@
 "reparto": "57167",
 "planilla": "607265824",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "550136",
@@ -11063,7 +11063,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "558034",
@@ -11072,7 +11072,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "376035",
@@ -11081,7 +11081,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "427914",
@@ -11090,7 +11090,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "387160",
@@ -11099,7 +11099,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "529446",
@@ -11108,7 +11108,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "366336",
@@ -11117,7 +11117,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "382544",
@@ -11126,7 +11126,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473748",
@@ -11135,7 +11135,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "534971",
@@ -11144,7 +11144,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "86733",
@@ -11153,7 +11153,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "164524",
@@ -11162,7 +11162,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570637",
@@ -11171,7 +11171,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568271",
@@ -11180,7 +11180,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "417121",
@@ -11189,7 +11189,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "544880",
@@ -11198,7 +11198,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "526878",
@@ -11207,7 +11207,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567677",
@@ -11216,7 +11216,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567684",
@@ -11225,7 +11225,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466647",
@@ -11234,7 +11234,7 @@
 "reparto": "57170",
 "planilla": "607265827",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "412288",
@@ -11423,7 +11423,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "344505",
@@ -11432,7 +11432,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "80563",
@@ -11441,7 +11441,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "426700",
@@ -11450,7 +11450,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "342745",
@@ -11459,7 +11459,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "426590",
@@ -11468,7 +11468,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "428436",
@@ -11477,7 +11477,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "186351",
@@ -11486,7 +11486,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "344481",
@@ -11495,7 +11495,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "323026",
@@ -11504,7 +11504,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "344661",
@@ -11513,7 +11513,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "114009",
@@ -11522,7 +11522,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474097",
@@ -11531,7 +11531,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "305740",
@@ -11540,7 +11540,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462103",
@@ -11549,7 +11549,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "413931",
@@ -11558,7 +11558,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "384942",
@@ -11567,7 +11567,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "751424",
@@ -11576,7 +11576,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "470887",
@@ -11585,7 +11585,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "558424",
@@ -11594,7 +11594,7 @@
 "reparto": "57173",
 "planilla": "607265830",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "441515",
@@ -11603,7 +11603,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "546010",
@@ -11612,7 +11612,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462286",
@@ -11621,7 +11621,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "136572",
@@ -11630,7 +11630,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "527468",
@@ -11639,7 +11639,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "424018",
@@ -11648,7 +11648,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "413781",
@@ -11657,7 +11657,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "447814",
@@ -11666,7 +11666,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458769",
@@ -11675,7 +11675,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "373031",
@@ -11684,7 +11684,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "384645",
@@ -11693,7 +11693,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "547186",
@@ -11702,7 +11702,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "145215",
@@ -11711,7 +11711,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "554766",
@@ -11720,7 +11720,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "124225",
@@ -11729,7 +11729,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "536948",
@@ -11738,7 +11738,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "456859",
@@ -11747,7 +11747,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567500",
@@ -11756,7 +11756,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "407156",
@@ -11765,7 +11765,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "183232",
@@ -11774,7 +11774,7 @@
 "reparto": "57174",
 "planilla": "607265760",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "304313",
@@ -11963,7 +11963,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "104003",
@@ -11972,7 +11972,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "366824",
@@ -11981,7 +11981,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "310801",
@@ -11990,7 +11990,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458686",
@@ -11999,7 +11999,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "498048",
@@ -12008,7 +12008,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "375743",
@@ -12017,7 +12017,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "430044",
@@ -12026,7 +12026,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "415756",
@@ -12035,7 +12035,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "473886",
@@ -12044,7 +12044,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "448569",
@@ -12053,7 +12053,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "428513",
@@ -12062,7 +12062,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569328",
@@ -12071,7 +12071,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "327243",
@@ -12080,7 +12080,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567510",
@@ -12089,7 +12089,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "146989",
@@ -12098,7 +12098,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "474153",
@@ -12107,7 +12107,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "405740",
@@ -12116,7 +12116,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "510436",
@@ -12125,7 +12125,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "373426",
@@ -12134,7 +12134,7 @@
 "reparto": "57176",
 "planilla": "607265800",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "545704",
@@ -12143,7 +12143,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "567437",
@@ -12152,7 +12152,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568434",
@@ -12161,7 +12161,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "122301",
@@ -12170,7 +12170,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "97844",
@@ -12179,7 +12179,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "449763",
@@ -12188,7 +12188,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "410747",
@@ -12197,7 +12197,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "171438",
@@ -12206,7 +12206,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "454833",
@@ -12215,7 +12215,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "357845",
@@ -12224,7 +12224,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "418384",
@@ -12233,7 +12233,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "306518",
@@ -12242,7 +12242,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "415275",
@@ -12251,7 +12251,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "359550",
@@ -12260,7 +12260,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "328814",
@@ -12269,7 +12269,7 @@
 "reparto": "57179",
 "planilla": "607265802",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 }
 ]
 }
