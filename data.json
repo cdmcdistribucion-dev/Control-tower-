@@ -1,12 +1,12 @@
 {
-"leido": "21/12/2026 08:35",
+"leido": "21/12/2026 09:09",
 "dia": "2026-12-21",
 "kpis": {
-"salidos": 88,
-"en_curso": 79,
-"regresaron": 9,
-"pendientes": 52,
-"clientes_pendientes": 193
+"salidos": 89,
+"en_curso": 77,
+"regresaron": 12,
+"pendientes": 51,
+"clientes_pendientes": 192
 },
 "viajes": [
 {
@@ -369,8 +369,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:04",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:49",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -434,8 +434,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:50",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:48",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -447,8 +447,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:20",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:58",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -510,10 +510,10 @@
 "patente": "AH155AH",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:03",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1964,15 +1964,6 @@
 "reparto": "56580",
 "planilla": "607265707",
 "ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "56600",
-"planilla": "607265659",
-"ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
 {
@@ -3809,7 +3800,7 @@
 "reparto": "56589",
 "planilla": "607265683",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147080",
@@ -3854,7 +3845,7 @@
 "reparto": "56594",
 "planilla": "607265653",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "704155",
@@ -3863,7 +3854,7 @@
 "reparto": "56595",
 "planilla": "607265654",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147080",
@@ -3898,6 +3889,15 @@
 "localidad": "LA PLATA",
 "reparto": "56599",
 "planilla": "607265658",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "56600",
+"planilla": "607265659",
 "ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
