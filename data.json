@@ -1,11 +1,11 @@
 {
-"leido": "21/12/2026 10:40",
+"leido": "21/12/2026 10:59",
 "dia": "2026-12-21",
 "kpis": {
-"salidos": 93,
-"en_curso": 70,
-"regresaron": 23,
-"pendientes": 47,
+"salidos": 94,
+"en_curso": 68,
+"regresaron": 26,
+"pendientes": 46,
 "clientes_pendientes": 191
 },
 "viajes": [
@@ -499,8 +499,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:53",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -525,8 +525,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:46",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:56",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -694,8 +694,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:02",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:44",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -858,13 +858,13 @@
 "reparto": "57053",
 "planilla": "607265833",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AF047VE",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:52",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1999,15 +1999,6 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "57052",
 "planilla": "607265832",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "468733",
-"razon_social": "FOODTECNO S.R.L",
-"localidad": "CAPITAL FEDER",
-"reparto": "57053",
-"planilla": "607265833",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -3881,7 +3872,7 @@
 "reparto": "56599",
 "planilla": "607265658",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568286",
@@ -3899,7 +3890,7 @@
 "reparto": "56601",
 "planilla": "607265692",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "328583",
@@ -3998,7 +3989,7 @@
 "reparto": "56617",
 "planilla": "607265665",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "313250",
@@ -4970,6 +4961,15 @@
 "reparto": "56905",
 "planilla": "607265757",
 "ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "468733",
+"razon_social": "FOODTECNO S.R.L",
+"localidad": "CAPITAL FEDER",
+"reparto": "57053",
+"planilla": "607265833",
+"ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
 {
