@@ -1,11 +1,11 @@
 {
-"leido": "22/12/2026 09:46",
+"leido": "22/12/2026 09:57",
 "dia": "2026-12-22",
 "kpis": {
-"salidos": 83,
-"en_curso": 71,
-"regresaron": 12,
-"pendientes": 54,
+"salidos": 84,
+"en_curso": 70,
+"regresaron": 14,
+"pendientes": 53,
 "clientes_pendientes": 324
 },
 "viajes": [
@@ -302,10 +302,10 @@
 "patente": "AF047UM",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:52",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -330,8 +330,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:17",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:50",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -460,8 +460,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:53",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1844,15 +1844,6 @@
 "reparto": "59013",
 "planilla": "607266157",
 "ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "901556",
-"razon_social": "COTO",
-"localidad": "MONTE GRANDE",
-"reparto": "59017",
-"planilla": "607266111",
-"ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
 {
@@ -4970,13 +4961,22 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "901556",
+"razon_social": "COTO",
+"localidad": "MONTE GRANDE",
+"reparto": "59017",
+"planilla": "607266111",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
 "cliente_cod": "328583",
 "razon_social": "INC",
 "localidad": "LUIS GUILLON",
 "reparto": "59019",
 "planilla": "607266113",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "125003",
@@ -5084,7 +5084,7 @@
 "reparto": "59030",
 "planilla": "607266155",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "328583",
