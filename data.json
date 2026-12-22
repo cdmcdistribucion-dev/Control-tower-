@@ -1,12 +1,12 @@
 {
-"leido": "22/12/2026 09:29",
+"leido": "22/12/2026 09:46",
 "dia": "2026-12-22",
 "kpis": {
-"salidos": 81,
+"salidos": 83,
 "en_curso": 71,
-"regresaron": 10,
-"pendientes": 55,
-"clientes_pendientes": 325
+"regresaron": 12,
+"pendientes": 54,
+"clientes_pendientes": 324
 },
 "viajes": [
 {
@@ -221,13 +221,13 @@
 "reparto": "59010",
 "planilla": "607266174",
 "cam": "155",
-"patente": "HRC319",
+"patente": "OTT419",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:29",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -252,8 +252,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "05:39",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:44",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -395,8 +395,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:01",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:31",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -923,13 +923,13 @@
 "reparto": "60704",
 "planilla": "607266275",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AF047VD",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:39",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1776,6 +1776,19 @@
 "hora_regreso": "",
 "estado": "En curso",
 "n_clientes": 21
+},
+{
+"reparto": "60883",
+"planilla": "607266320",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 0
 }
 ],
 "clientes": [
@@ -1822,15 +1835,6 @@
 "reparto": "59003",
 "planilla": "607266163",
 "ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "311932",
-"razon_social": "INC",
-"localidad": "LOMAS DE ZAMO",
-"reparto": "59010",
-"planilla": "607266174",
-"ol": "TRANSP LEVON",
 "estado": "Pendiente"
 },
 {
@@ -2118,15 +2122,6 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "60703",
 "planilla": "607266274",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "434098",
-"razon_social": "CERODOSONCE S.R",
-"localidad": "VILLA LUGANO",
-"reparto": "60704",
-"planilla": "607266275",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -4921,6 +4916,15 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "311932",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "59010",
+"planilla": "607266174",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
 "cliente_cod": "116961",
 "razon_social": "MAXICONSUMO",
 "localidad": "BERAZATEGUI",
@@ -4936,7 +4940,7 @@
 "reparto": "59012",
 "planilla": "607266158",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "704155",
@@ -5044,7 +5048,7 @@
 "reparto": "59025",
 "planilla": "607266118",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901556",
@@ -6312,6 +6316,15 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "60701",
 "planilla": "607266272",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "434098",
+"razon_social": "CERODOSONCE S.R",
+"localidad": "VILLA LUGANO",
+"reparto": "60704",
+"planilla": "607266275",
 "ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
