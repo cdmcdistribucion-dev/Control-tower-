@@ -1,11 +1,11 @@
 {
-"leido": "22/12/2026 14:26",
+"leido": "22/12/2026 14:43",
 "dia": "2026-12-22",
 "kpis": {
-"salidos": 108,
-"en_curso": 44,
-"regresaron": 64,
-"pendientes": 29,
+"salidos": 109,
+"en_curso": 43,
+"regresaron": 66,
+"pendientes": 28,
 "clientes_pendientes": 270
 },
 "viajes": [
@@ -143,13 +143,13 @@
 "reparto": "59003",
 "planilla": "607266163",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "IJY161",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "14:27",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -642,8 +642,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "12:31",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:38",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -863,8 +863,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "10:42",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "14:26",
+"estado": "Regresó",
 "n_clientes": 4
 },
 {
@@ -1798,15 +1798,6 @@
 "localidad": "EZEIZA",
 "reparto": "58999",
 "planilla": "607266160",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "59003",
-"planilla": "607266163",
 "ol": "S TRUCK SRL",
 "estado": "Pendiente"
 },
@@ -4331,6 +4322,15 @@
 "estado": "Regresó"
 },
 {
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "59003",
+"planilla": "607266163",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
 "cliente_cod": "416454",
 "razon_social": "CENCOSUD",
 "localidad": "CANNING",
@@ -4724,7 +4724,7 @@
 "reparto": "60263",
 "planilla": "607266214",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "146053",
@@ -4733,7 +4733,7 @@
 "reparto": "60263",
 "planilla": "607266214",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "552071",
@@ -5831,7 +5831,7 @@
 "reparto": "60699",
 "planilla": "607266270",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "382317",
@@ -5840,7 +5840,7 @@
 "reparto": "60699",
 "planilla": "607266270",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "393136",
@@ -5849,7 +5849,7 @@
 "reparto": "60699",
 "planilla": "607266270",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "70446",
@@ -5858,7 +5858,7 @@
 "reparto": "60699",
 "planilla": "607266270",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "125545",
