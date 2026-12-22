@@ -1,12 +1,12 @@
 {
-"leido": "22/12/2026 10:20",
+"leido": "22/12/2026 10:32",
 "dia": "2026-12-22",
 "kpis": {
-"salidos": 84,
-"en_curso": 70,
+"salidos": 86,
+"en_curso": 72,
 "regresaron": 14,
-"pendientes": 53,
-"clientes_pendientes": 324
+"pendientes": 51,
+"clientes_pendientes": 316
 },
 "viajes": [
 {
@@ -936,13 +936,13 @@
 "reparto": "60705",
 "planilla": "607266283",
 "cam": "72",
-"patente": "AC904DW",
+"patente": "AF182KG",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:22",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 8
 },
 {
@@ -1781,13 +1781,13 @@
 "reparto": "60883",
 "planilla": "607266320",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AH350PO",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:28",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 }
 ],
@@ -2114,78 +2114,6 @@
 "reparto": "60703",
 "planilla": "607266274",
 "ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "565699",
-"razon_social": "BASSUS MARIA BE",
-"localidad": "CAPITAL FEDER",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "513025",
-"razon_social": "CALDERON GONZAL",
-"localidad": "CAPITAL FEDER",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "526221",
-"razon_social": "DARKSKY HOOKAH",
-"localidad": "CAPITAL FEDER",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "554769",
-"razon_social": "LA MUSICA ES SA",
-"localidad": "CAPITAL FEDER",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "462043",
-"razon_social": "MON QUARTIER S",
-"localidad": "CAPITAL FEDER",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "567523",
-"razon_social": "QHI SOCIEDAD PO",
-"localidad": "CAPITAL FEDER",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "558108",
-"razon_social": "RUFA CLUB",
-"localidad": "CAPITAL FEDER",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "171240",
-"razon_social": "SILDIAL SA",
-"localidad": "PALERMO",
-"reparto": "60705",
-"planilla": "607266283",
-"ol": "S TRUCK SRL",
 "estado": "Pendiente"
 },
 {
@@ -6326,6 +6254,78 @@
 "reparto": "60704",
 "planilla": "607266275",
 "ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "565699",
+"razon_social": "BASSUS MARIA BE",
+"localidad": "CAPITAL FEDER",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "513025",
+"razon_social": "CALDERON GONZAL",
+"localidad": "CAPITAL FEDER",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "526221",
+"razon_social": "DARKSKY HOOKAH",
+"localidad": "CAPITAL FEDER",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "554769",
+"razon_social": "LA MUSICA ES SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "462043",
+"razon_social": "MON QUARTIER S",
+"localidad": "CAPITAL FEDER",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "567523",
+"razon_social": "QHI SOCIEDAD PO",
+"localidad": "CAPITAL FEDER",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "558108",
+"razon_social": "RUFA CLUB",
+"localidad": "CAPITAL FEDER",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "171240",
+"razon_social": "SILDIAL SA",
+"localidad": "PALERMO",
+"reparto": "60705",
+"planilla": "607266283",
+"ol": "S TRUCK SRL",
 "estado": "En curso"
 },
 {
