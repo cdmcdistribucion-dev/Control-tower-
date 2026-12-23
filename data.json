@@ -1,12 +1,12 @@
 {
-"leido": "23/12/2026 17:04",
+"leido": "23/12/2026 17:17",
 "dia": "2026-12-23",
 "kpis": {
-"salidos": 147,
+"salidos": 148,
 "en_curso": 51,
-"regresaron": 96,
-"pendientes": 18,
-"clientes_pendientes": 44
+"regresaron": 97,
+"pendientes": 17,
+"clientes_pendientes": 38
 },
 "viajes": [
 {
@@ -923,11 +923,11 @@
 "reparto": "64098",
 "planilla": "607266810",
 "cam": "853",
-"patente": "PGS013",
+"patente": "AC986UB",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
 "ok": true,
-"hora_salida": "13:52",
+"hora_salida": "17:10",
 "hora_regreso": "",
 "estado": "En curso",
 "n_clientes": 1
@@ -1720,7 +1720,7 @@
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
 "ok": true,
-"hora_salida": "14:10",
+"hora_salida": "17:11",
 "hora_regreso": "",
 "estado": "En curso",
 "n_clientes": 8
@@ -1729,13 +1729,13 @@
 "reparto": "64178",
 "planilla": "607266819",
 "cam": "890",
-"patente": "VAC019",
+"patente": "PGS013",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "13:52",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 6
 },
 {
@@ -2059,8 +2059,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "13:36",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "17:11",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -2460,60 +2460,6 @@
 "reparto": "64162",
 "planilla": "607266805",
 "ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "417934",
-"razon_social": "BALDELOMAR JORG",
-"localidad": "CAPITAL FEDER",
-"reparto": "64178",
-"planilla": "607266819",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "554449",
-"razon_social": "GAO HUI",
-"localidad": "CAPITAL FEDER",
-"reparto": "64178",
-"planilla": "607266819",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "561855",
-"razon_social": "GUTIERREZ VILLA",
-"localidad": "CAPITAL FEDER",
-"reparto": "64178",
-"planilla": "607266819",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "560503",
-"razon_social": "JIANG JOHANNA",
-"localidad": "CAPITAL FEDER",
-"reparto": "64178",
-"planilla": "607266819",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "460079",
-"razon_social": "PRADAL TORRES A",
-"localidad": "CAPITAL FEDER",
-"reparto": "64178",
-"planilla": "607266819",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "424482",
-"razon_social": "QUISPE ROCHA",
-"localidad": "CAPITAL FEDER",
-"reparto": "64178",
-"planilla": "607266819",
-"ol": "TRANSP LEVON",
 "estado": "Pendiente"
 },
 {
@@ -9951,6 +9897,60 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "417934",
+"razon_social": "BALDELOMAR JORG",
+"localidad": "CAPITAL FEDER",
+"reparto": "64178",
+"planilla": "607266819",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "554449",
+"razon_social": "GAO HUI",
+"localidad": "CAPITAL FEDER",
+"reparto": "64178",
+"planilla": "607266819",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "561855",
+"razon_social": "GUTIERREZ VILLA",
+"localidad": "CAPITAL FEDER",
+"reparto": "64178",
+"planilla": "607266819",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "560503",
+"razon_social": "JIANG JOHANNA",
+"localidad": "CAPITAL FEDER",
+"reparto": "64178",
+"planilla": "607266819",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "460079",
+"razon_social": "PRADAL TORRES A",
+"localidad": "CAPITAL FEDER",
+"reparto": "64178",
+"planilla": "607266819",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "424482",
+"razon_social": "QUISPE ROCHA",
+"localidad": "CAPITAL FEDER",
+"reparto": "64178",
+"planilla": "607266819",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
 "cliente_cod": "568592",
 "razon_social": "ALVAREZ MONICA",
 "localidad": "CAPITAL FEDER",
@@ -11892,7 +11892,7 @@
 "reparto": "64206",
 "planilla": "607266780",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "566330",
@@ -11901,7 +11901,7 @@
 "reparto": "64206",
 "planilla": "607266780",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 }
 ]
 }
