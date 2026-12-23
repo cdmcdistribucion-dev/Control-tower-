@@ -1,12 +1,12 @@
 {
-"leido": "23/12/2026 12:23",
+"leido": "23/12/2026 12:47",
 "dia": "2026-12-23",
 "kpis": {
-"salidos": 102,
+"salidos": 107,
 "en_curso": 71,
-"regresaron": 31,
-"pendientes": 59,
-"clientes_pendientes": 255
+"regresaron": 36,
+"pendientes": 54,
+"clientes_pendientes": 243
 },
 "viajes": [
 {
@@ -117,13 +117,13 @@
 "reparto": "63256",
 "planilla": "607266650",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF047UT",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "12:33",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -195,13 +195,13 @@
 "reparto": "63262",
 "planilla": "607266636",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "AF451ES",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "12:33",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -213,8 +213,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "07:07",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:36",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -278,8 +278,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "09:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:30",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -629,8 +629,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:40",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:26",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -655,8 +655,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:55",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:26",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -1170,13 +1170,13 @@
 "reparto": "64128",
 "planilla": "607266779",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AE321PG",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "12:40",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1417,13 +1417,13 @@
 "reparto": "64153",
 "planilla": "607266796",
 "cam": "844",
-"patente": "AE003KX",
+"patente": "PMB328",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "12:29",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1755,13 +1755,13 @@
 "reparto": "64180",
 "planilla": "607266821",
 "cam": "890",
-"patente": "VAC019",
+"patente": "AG625WH",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "12:43",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 8
 },
 {
@@ -1916,8 +1916,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:10",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:31",
+"estado": "Regresó",
 "n_clientes": 13
 },
 {
@@ -2105,24 +2105,6 @@
 ],
 "clientes": [
 {
-"cliente_cod": "567798",
-"razon_social": "JOSIMAR SA",
-"localidad": "VILLA DOMINIC",
-"reparto": "63256",
-"planilla": "607266650",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "416232",
-"razon_social": "CENCOSUD",
-"localidad": "CAPITAL FEDER",
-"reparto": "63262",
-"planilla": "607266636",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "416274",
 "razon_social": "CENCOSUD",
 "localidad": "LLAVALLOL",
@@ -2272,15 +2254,6 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "64125",
 "planilla": "607266777",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "423214",
-"razon_social": "LA BOCA",
-"localidad": "MONSERRAT",
-"reparto": "64128",
-"planilla": "607266779",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -2776,15 +2749,6 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "64152",
 "planilla": "607266795",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "434098",
-"razon_social": "CERODOSONCE S.R",
-"localidad": "VILLA LUGANO",
-"reparto": "64153",
-"planilla": "607266796",
 "ol": "S TRUCK SRL",
 "estado": "Pendiente"
 },
@@ -3680,78 +3644,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "423728",
-"razon_social": "CARMEL FOOD",
-"localidad": "P PATRICIOS",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "455033",
-"razon_social": "GALANDRIN SA",
-"localidad": "P PATRICIOS",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "474550",
-"razon_social": "JIANG MENGTING",
-"localidad": "CAPITAL FEDER",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568468",
-"razon_social": "LIN MEIYUN",
-"localidad": "CAPITAL FEDER",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "382428",
-"razon_social": "SCORSETTI ANDRE",
-"localidad": "P PATRICIOS",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "429137",
-"razon_social": "WANG MEIWANG ME",
-"localidad": "P PATRICIOS",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "531904",
-"razon_social": "YAN ANTONIO",
-"localidad": "CAPITAL FEDER",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "472135",
-"razon_social": "YAO PENGQIANG",
-"localidad": "CAPITAL FEDER",
-"reparto": "64180",
-"planilla": "607266821",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "407817",
 "razon_social": "CHENG YUNFENG",
 "localidad": "CAPITAL FEDER",
@@ -4517,6 +4409,15 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "567798",
+"razon_social": "JOSIMAR SA",
+"localidad": "VILLA DOMINIC",
+"reparto": "63256",
+"planilla": "607266650",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
 "cliente_cod": "376647",
 "razon_social": "INC",
 "localidad": "LOMAS DE ZAMO",
@@ -4562,13 +4463,22 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "416232",
+"razon_social": "CENCOSUD",
+"localidad": "CAPITAL FEDER",
+"reparto": "63262",
+"planilla": "607266636",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
 "cliente_cod": "901554",
 "razon_social": "COTO",
 "localidad": "CAPITAL FEDER",
 "reparto": "63267",
 "planilla": "607266637",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901570",
@@ -4613,7 +4523,7 @@
 "reparto": "63303",
 "planilla": "607266653",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901610",
@@ -4838,7 +4748,7 @@
 "reparto": "63390",
 "planilla": "607266615",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901525",
@@ -4847,7 +4757,7 @@
 "reparto": "63390",
 "planilla": "607266615",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "130676",
@@ -4874,7 +4784,7 @@
 "reparto": "63396",
 "planilla": "607266617",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901547",
@@ -4883,7 +4793,7 @@
 "reparto": "63396",
 "planilla": "607266617",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568286",
@@ -7874,6 +7784,15 @@
 "estado": "Regresó"
 },
 {
+"cliente_cod": "423214",
+"razon_social": "LA BOCA",
+"localidad": "MONSERRAT",
+"reparto": "64128",
+"planilla": "607266779",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
 "cliente_cod": "568705",
 "razon_social": "ACUNA MAURICIO",
 "localidad": "CAPITAL FEDER",
@@ -9485,6 +9404,15 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "434098",
+"razon_social": "CERODOSONCE S.R",
+"localidad": "VILLA LUGANO",
+"reparto": "64153",
+"planilla": "607266796",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
 "cliente_cod": "552400",
 "razon_social": "DESPACHO DE BEB",
 "localidad": "CAPITAL FEDER",
@@ -10691,6 +10619,78 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "423728",
+"razon_social": "CARMEL FOOD",
+"localidad": "P PATRICIOS",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "455033",
+"razon_social": "GALANDRIN SA",
+"localidad": "P PATRICIOS",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "474550",
+"razon_social": "JIANG MENGTING",
+"localidad": "CAPITAL FEDER",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568468",
+"razon_social": "LIN MEIYUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "382428",
+"razon_social": "SCORSETTI ANDRE",
+"localidad": "P PATRICIOS",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "429137",
+"razon_social": "WANG MEIWANG ME",
+"localidad": "P PATRICIOS",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "531904",
+"razon_social": "YAN ANTONIO",
+"localidad": "CAPITAL FEDER",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "472135",
+"razon_social": "YAO PENGQIANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "64180",
+"planilla": "607266821",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
 "cliente_cod": "465001",
 "razon_social": "AMBROGETTI WALT",
 "localidad": "CAPITAL FEDER",
@@ -11129,7 +11129,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "466757",
@@ -11138,7 +11138,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "506078",
@@ -11147,7 +11147,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "562041",
@@ -11156,7 +11156,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "475011",
@@ -11165,7 +11165,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "445879",
@@ -11174,7 +11174,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458913",
@@ -11183,7 +11183,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "467808",
@@ -11192,7 +11192,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570470",
@@ -11201,7 +11201,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "460141",
@@ -11210,7 +11210,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "115777",
@@ -11219,7 +11219,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "423066",
@@ -11228,7 +11228,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "406531",
@@ -11237,7 +11237,7 @@
 "reparto": "64193",
 "planilla": "607266767",
 "ol": "TRANSP LEVON",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "467545",
