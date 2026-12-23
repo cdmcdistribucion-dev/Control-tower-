@@ -1,12 +1,12 @@
 {
-"leido": "23/12/2026 09:26",
+"leido": "23/12/2026 09:55",
 "dia": "2026-12-23",
 "kpis": {
-"salidos": 86,
-"en_curso": 75,
-"regresaron": 11,
-"pendientes": 75,
-"clientes_pendientes": 297
+"salidos": 89,
+"en_curso": 77,
+"regresaron": 12,
+"pendientes": 72,
+"clientes_pendientes": 295
 },
 "viajes": [
 {
@@ -234,13 +234,13 @@
 "reparto": "63269",
 "planilla": "607266639",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "GZB742",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:40",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -512,8 +512,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:21",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:39",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -536,10 +536,10 @@
 "patente": "AF678DF",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:37",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -728,13 +728,13 @@
 "reparto": "63404",
 "planilla": "607266651",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AH350PO",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:46",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -2168,15 +2168,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "901553",
-"razon_social": "COTO",
-"localidad": "BELGRANO",
-"reparto": "63269",
-"planilla": "607266639",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "416274",
 "razon_social": "CENCOSUD",
 "localidad": "LLAVALLOL",
@@ -2263,24 +2254,6 @@
 "localidad": "EZEIZA",
 "reparto": "63364",
 "planilla": "607266571",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "704155",
-"razon_social": "NINI",
-"localidad": "LA PLATA",
-"reparto": "63383",
-"planilla": "607266574",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "567798",
-"razon_social": "JOSIMAR SA",
-"localidad": "VILLA DOMINIC",
-"reparto": "63404",
-"planilla": "607266651",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -4958,6 +4931,15 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "901553",
+"razon_social": "COTO",
+"localidad": "BELGRANO",
+"reparto": "63269",
+"planilla": "607266639",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
 "cliente_cod": "500933",
 "razon_social": "DIA",
 "localidad": "VICENTE LOPEZ",
@@ -5081,7 +5063,7 @@
 "reparto": "63381",
 "planilla": "607266572",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568286",
@@ -5091,6 +5073,15 @@
 "planilla": "607266573",
 "ol": "RIO DL VUELTAS",
 "estado": "Regresó"
+},
+{
+"cliente_cod": "704155",
+"razon_social": "NINI",
+"localidad": "LA PLATA",
+"reparto": "63383",
+"planilla": "607266574",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
 },
 {
 "cliente_cod": "416486",
@@ -5279,6 +5270,15 @@
 "reparto": "63403",
 "planilla": "607266580",
 "ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "567798",
+"razon_social": "JOSIMAR SA",
+"localidad": "VILLA DOMINIC",
+"reparto": "63404",
+"planilla": "607266651",
+"ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
 {
