@@ -1,12 +1,12 @@
 {
-"leido": "23/12/2026 10:18",
+"leido": "23/12/2026 10:31",
 "dia": "2026-12-23",
 "kpis": {
-"salidos": 92,
-"en_curso": 79,
-"regresaron": 13,
-"pendientes": 69,
-"clientes_pendientes": 282
+"salidos": 94,
+"en_curso": 80,
+"regresaron": 14,
+"pendientes": 67,
+"clientes_pendientes": 280
 },
 "viajes": [
 {
@@ -96,8 +96,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "06:01",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:19",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -130,13 +130,13 @@
 "reparto": "63257",
 "planilla": "607266631",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "FUU676",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:24",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -182,13 +182,13 @@
 "reparto": "63261",
 "planilla": "607266635",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "FUU680",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:22",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -2123,29 +2123,11 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "376647",
-"razon_social": "INC",
-"localidad": "LOMAS DE ZAMO",
-"reparto": "63257",
-"planilla": "607266631",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "901614",
 "razon_social": "INC",
 "localidad": "LOMAS DE ZAMO",
 "reparto": "63258",
 "planilla": "607266632",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "164797",
-"razon_social": "DORINKA SRL",
-"localidad": "QUILMES",
-"reparto": "63261",
-"planilla": "607266635",
 "ol": "S TRUCK SRL",
 "estado": "Pendiente"
 },
@@ -4748,7 +4730,7 @@
 "reparto": "63254",
 "planilla": "607266648",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "164798",
@@ -4757,6 +4739,15 @@
 "reparto": "63255",
 "planilla": "607266649",
 "ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "376647",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "63257",
+"planilla": "607266631",
+"ol": "S TRUCK SRL",
 "estado": "En curso"
 },
 {
@@ -4774,6 +4765,15 @@
 "localidad": "LANUS",
 "reparto": "63260",
 "planilla": "607266634",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "164797",
+"razon_social": "DORINKA SRL",
+"localidad": "QUILMES",
+"reparto": "63261",
+"planilla": "607266635",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
