@@ -1,11 +1,11 @@
 {
-"leido": "23/12/2026 09:55",
+"leido": "23/12/2026 09:58",
 "dia": "2026-12-23",
 "kpis": {
-"salidos": 89,
-"en_curso": 77,
+"salidos": 90,
+"en_curso": 78,
 "regresaron": 12,
-"pendientes": 72,
+"pendientes": 71,
 "clientes_pendientes": 295
 },
 "viajes": [
@@ -497,10 +497,10 @@
 "patente": "AF047VE",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:56",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -2245,15 +2245,6 @@
 "localidad": "EZEIZA",
 "reparto": "63359",
 "planilla": "607266566",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "63364",
-"planilla": "607266571",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -5053,6 +5044,15 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "63363",
 "planilla": "607266570",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "63364",
+"planilla": "607266571",
 "ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
