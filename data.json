@@ -1,11 +1,11 @@
 {
-"leido": "24/12/2026 10:05",
+"leido": "24/12/2026 10:13",
 "dia": "2026-12-24",
 "kpis": {
-"salidos": 98,
+"salidos": 99,
 "en_curso": 77,
-"regresaron": 21,
-"pendientes": 23,
+"regresaron": 22,
+"pendientes": 22,
 "clientes_pendientes": 0
 },
 "viajes": [
@@ -208,7 +208,7 @@
 "reparto": "66365",
 "planilla": "607267183",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AH155AK",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
 "ok": false,
@@ -1071,8 +1071,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:36",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:10",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -1313,13 +1313,13 @@
 "reparto": "67295",
 "planilla": "607267259",
 "cam": "690",
-"patente": "AC986UC",
+"patente": "PMB327",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:08",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
