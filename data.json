@@ -1,11 +1,11 @@
 {
-"leido": "24/12/2026 10:28",
+"leido": "24/12/2026 10:43",
 "dia": "2026-12-24",
 "kpis": {
-"salidos": 99,
-"en_curso": 76,
-"regresaron": 23,
-"pendientes": 22,
+"salidos": 101,
+"en_curso": 74,
+"regresaron": 27,
+"pendientes": 20,
 "clientes_pendientes": 0
 },
 "viajes": [
@@ -39,26 +39,26 @@
 "reparto": "66352",
 "planilla": "607267188",
 "cam": "155",
-"patente": "HRC319",
+"patente": "MME506",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:37",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
 "reparto": "66353",
 "planilla": "607267189",
 "cam": "155",
-"patente": "HRC319",
+"patente": "MHU842",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:32",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
@@ -122,8 +122,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "06:19",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:38",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -208,7 +208,7 @@
 "reparto": "66365",
 "planilla": "607267183",
 "cam": "130",
-"patente": "AH155AK",
+"patente": "VAC015",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
 "ok": false,
@@ -265,8 +265,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "09:37",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:38",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -395,8 +395,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "08:34",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:33",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -447,8 +447,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "08:49",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:30",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
