@@ -1,11 +1,11 @@
 {
-"leido": "24/12/2026 09:18",
+"leido": "24/12/2026 10:00",
 "dia": "2026-12-24",
 "kpis": {
-"salidos": 95,
-"en_curso": 79,
-"regresaron": 16,
-"pendientes": 26,
+"salidos": 97,
+"en_curso": 77,
+"regresaron": 20,
+"pendientes": 24,
 "clientes_pendientes": 0
 },
 "viajes": [
@@ -65,13 +65,13 @@
 "reparto": "66354",
 "planilla": "607267190",
 "cam": "155",
-"patente": "HRC319",
+"patente": "OYV768",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:30",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
@@ -96,8 +96,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "07:59",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:23",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -263,10 +263,10 @@
 "patente": "AF604LD",
 "ol": "TRANSP LEVON",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:37",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
@@ -278,8 +278,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:23",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:48",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -1370,8 +1370,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:02",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:47",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -1500,8 +1500,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:30",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:53",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
