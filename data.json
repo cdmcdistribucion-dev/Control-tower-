@@ -1,10 +1,10 @@
 {
-"leido": "24/12/2026 10:43",
+"leido": "24/12/2026 10:51",
 "dia": "2026-12-24",
 "kpis": {
 "salidos": 101,
-"en_curso": 74,
-"regresaron": 27,
+"en_curso": 68,
+"regresaron": 33,
 "pendientes": 20,
 "clientes_pendientes": 0
 },
@@ -208,7 +208,7 @@
 "reparto": "66365",
 "planilla": "607267183",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AH155AK",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
 "ok": false,
@@ -252,8 +252,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "07:49",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:51",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -525,8 +525,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:36",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:45",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -642,8 +642,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:03",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:40",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -1097,8 +1097,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:34",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:43",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -1357,8 +1357,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "05:43",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:43",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -1461,8 +1461,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:04",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:44",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
