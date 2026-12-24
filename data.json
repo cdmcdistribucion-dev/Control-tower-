@@ -1,10 +1,10 @@
 {
-"leido": "24/12/2026 10:13",
+"leido": "24/12/2026 10:28",
 "dia": "2026-12-24",
 "kpis": {
 "salidos": 99,
-"en_curso": 77,
-"regresaron": 22,
+"en_curso": 76,
+"regresaron": 23,
 "pendientes": 22,
 "clientes_pendientes": 0
 },
@@ -408,8 +408,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:11",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:25",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
