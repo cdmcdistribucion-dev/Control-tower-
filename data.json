@@ -1,11 +1,11 @@
 {
-"leido": "24/12/2026 09:08",
+"leido": "24/12/2026 09:18",
 "dia": "2026-12-24",
 "kpis": {
-"salidos": 93,
-"en_curso": 78,
-"regresaron": 15,
-"pendientes": 28,
+"salidos": 95,
+"en_curso": 79,
+"regresaron": 16,
+"pendientes": 26,
 "clientes_pendientes": 0
 },
 "viajes": [
@@ -78,13 +78,13 @@
 "reparto": "66355",
 "planilla": "607267191",
 "cam": "155",
-"patente": "HRC319",
+"patente": "OTT419",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:14",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
@@ -143,13 +143,13 @@
 "reparto": "66360",
 "planilla": "607267178",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "FUU680",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:16",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 0
 },
 {
@@ -382,8 +382,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:09",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:12",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
