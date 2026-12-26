@@ -1,12 +1,12 @@
 {
-"leido": "26/12/2026 08:24",
+"leido": "26/12/2026 08:49",
 "dia": "2026-12-26",
 "kpis": {
-"salidos": 67,
-"en_curso": 62,
-"regresaron": 5,
-"pendientes": 32,
-"clientes_pendientes": 50
+"salidos": 69,
+"en_curso": 63,
+"regresaron": 6,
+"pendientes": 30,
+"clientes_pendientes": 42
 },
 "viajes": [
 {
@@ -52,13 +52,13 @@
 "reparto": "68180",
 "planilla": "607267612",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AH350PO",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "08:46",
 "hora_regreso": "08:05",
-"estado": "Pendiente",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -926,10 +926,10 @@
 "patente": "PMB332",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "08:45",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 8
 },
 {
@@ -1317,15 +1317,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "376647",
-"razon_social": "INC",
-"localidad": "LOMAS DE ZAMO",
-"reparto": "68180",
-"planilla": "607267612",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "901500",
 "razon_social": "VITAL",
 "localidad": "BURZACO",
@@ -1686,78 +1677,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "560373",
-"razon_social": "AUTER S.R.L.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "156469",
-"razon_social": "CAIROLI C J",
-"localidad": "SAN TELMO",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "412942",
-"razon_social": "LIN XIAO LING",
-"localidad": "SAN TELMO",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569151",
-"razon_social": "MARINADA S.A.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "474938",
-"razon_social": "MARTELLI ENZO B",
-"localidad": "CAPITAL FEDER",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "446939",
-"razon_social": "PINTO ELIO ARSE",
-"localidad": "SAN TELMO",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "567279",
-"razon_social": "ROMERO AZNAREZ",
-"localidad": "CAPITAL FEDER",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "548632",
-"razon_social": "ZHU YOUZHI",
-"localidad": "CAPITAL FEDER",
-"reparto": "68704",
-"planilla": "607267651",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "569153",
 "razon_social": "MARINADA S.A.",
 "localidad": "CAPITAL FEDER",
@@ -1835,6 +1754,15 @@
 "localidad": "VILLA LUZURIA",
 "reparto": "68178",
 "planilla": "607267610",
+"ol": "RIO DL VUELTAS",
+"estado": "Regresó"
+},
+{
+"cliente_cod": "376647",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "68180",
+"planilla": "607267612",
 "ol": "RIO DL VUELTAS",
 "estado": "Regresó"
 },
@@ -3446,6 +3374,78 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "68700",
 "planilla": "607267650",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "560373",
+"razon_social": "AUTER S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "156469",
+"razon_social": "CAIROLI C J",
+"localidad": "SAN TELMO",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "412942",
+"razon_social": "LIN XIAO LING",
+"localidad": "SAN TELMO",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569151",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "474938",
+"razon_social": "MARTELLI ENZO B",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "446939",
+"razon_social": "PINTO ELIO ARSE",
+"localidad": "SAN TELMO",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "567279",
+"razon_social": "ROMERO AZNAREZ",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "548632",
+"razon_social": "ZHU YOUZHI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
