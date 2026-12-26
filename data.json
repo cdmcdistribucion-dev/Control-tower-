@@ -1,12 +1,12 @@
 {
-"leido": "26/12/2026 07:22",
+"leido": "26/12/2026 08:24",
 "dia": "2026-12-26",
 "kpis": {
-"salidos": 65,
+"salidos": 67,
 "en_curso": 62,
-"regresaron": 3,
-"pendientes": 34,
-"clientes_pendientes": 68
+"regresaron": 5,
+"pendientes": 32,
+"clientes_pendientes": 50
 },
 "viajes": [
 {
@@ -57,7 +57,7 @@
 "vuelta": "Segunda Vuelta",
 "ok": false,
 "hora_salida": "",
-"hora_regreso": "",
+"hora_regreso": "08:05",
 "estado": "Pendiente",
 "n_clientes": 1
 },
@@ -330,8 +330,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:24",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:12",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -382,8 +382,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:55",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "08:02",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -871,13 +871,13 @@
 "reparto": "68697",
 "planilla": "607267634",
 "cam": "H44",
-"patente": "VAC001",
+"patente": "AE321PL",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:44",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1001,13 +1001,13 @@
 "reparto": "68710",
 "planilla": "607267660",
 "cam": "672",
-"patente": "AC986UE",
+"patente": "AC904DY",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:31",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 17
 },
 {
@@ -1533,15 +1533,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "424685",
-"razon_social": "LAZCANO VISCARR",
-"localidad": "CAPITAL FEDER",
-"reparto": "68697",
-"planilla": "607267634",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "536721",
 "razon_social": "CARRIZO ORIANA",
 "localidad": "CAPITAL FEDER",
@@ -1776,159 +1767,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "457827",
-"razon_social": "ABRAHAM Y ECHEV",
-"localidad": "MATADEROS",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "371840",
-"razon_social": "CONDORI CEJAS E",
-"localidad": "LINIERS",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "19451",
-"razon_social": "DOTTI",
-"localidad": "LINIERS",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "513634",
-"razon_social": "ERREBROSS S.A.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "519202",
-"razon_social": "HUANG YIMING",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "515075",
-"razon_social": "LIN HONG",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "396930",
-"razon_social": "LIN LINGJIAO",
-"localidad": "LINIERS",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "445336",
-"razon_social": "PALOMINO DE LA",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "464320",
-"razon_social": "PIRLI S.R.L.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "463737",
-"razon_social": "RD CITY S.R.L.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "359149",
-"razon_social": "ROCHA PADILLA J",
-"localidad": "LINIERS",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "454575",
-"razon_social": "SUSHI ALBERDI S",
-"localidad": "MATADEROS",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "454542",
-"razon_social": "WANG FENGLONG",
-"localidad": "MATADEROS",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "535941",
-"razon_social": "YAN MEIHUA",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "444046",
-"razon_social": "YAN PINGXIN",
-"localidad": "VILLA LURO",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "561204",
-"razon_social": "YE XIN",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "571634",
-"razon_social": "ZHUANG GUI",
-"localidad": "CAPITAL FEDER",
-"reparto": "68710",
-"planilla": "607267660",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "464671",
 "razon_social": "CHEN YONGLONG",
 "localidad": "CAPITAL FEDER",
@@ -2061,7 +1899,7 @@
 "reparto": "68202",
 "planilla": "607267552",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147080",
@@ -2097,7 +1935,7 @@
 "reparto": "68206",
 "planilla": "607267556",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "416458",
@@ -3423,6 +3261,15 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "424685",
+"razon_social": "LAZCANO VISCARR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68697",
+"planilla": "607267634",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
 "cliente_cod": "563834",
 "razon_social": "4K",
 "localidad": "CAPITAL FEDER",
@@ -3941,6 +3788,159 @@
 "localidad": "ALMAGRO",
 "reparto": "68709",
 "planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "457827",
+"razon_social": "ABRAHAM Y ECHEV",
+"localidad": "MATADEROS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "371840",
+"razon_social": "CONDORI CEJAS E",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "19451",
+"razon_social": "DOTTI",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "513634",
+"razon_social": "ERREBROSS S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "519202",
+"razon_social": "HUANG YIMING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "515075",
+"razon_social": "LIN HONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "396930",
+"razon_social": "LIN LINGJIAO",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "445336",
+"razon_social": "PALOMINO DE LA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "464320",
+"razon_social": "PIRLI S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "463737",
+"razon_social": "RD CITY S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "359149",
+"razon_social": "ROCHA PADILLA J",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "454575",
+"razon_social": "SUSHI ALBERDI S",
+"localidad": "MATADEROS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "454542",
+"razon_social": "WANG FENGLONG",
+"localidad": "MATADEROS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "535941",
+"razon_social": "YAN MEIHUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "444046",
+"razon_social": "YAN PINGXIN",
+"localidad": "VILLA LURO",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "561204",
+"razon_social": "YE XIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "571634",
+"razon_social": "ZHUANG GUI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
