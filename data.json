@@ -1,11 +1,11 @@
 {
-"leido": "26/12/2026 08:49",
+"leido": "26/12/2026 09:17",
 "dia": "2026-12-26",
 "kpis": {
-"salidos": 69,
-"en_curso": 63,
+"salidos": 70,
+"en_curso": 64,
 "regresaron": 6,
-"pendientes": 30,
+"pendientes": 29,
 "clientes_pendientes": 42
 },
 "viajes": [
@@ -208,13 +208,13 @@
 "reparto": "68193",
 "planilla": "607267608",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "GZB742",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "08:53",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1389,15 +1389,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "147086",
-"razon_social": "INC",
-"localidad": "VILLA LUZURIA",
-"reparto": "68193",
-"planilla": "607267608",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "376647",
 "razon_social": "INC",
 "localidad": "LOMAS DE ZAMO",
@@ -1790,6 +1781,15 @@
 "localidad": "CABALLITO",
 "reparto": "68192",
 "planilla": "607267607",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "147086",
+"razon_social": "INC",
+"localidad": "VILLA LUZURIA",
+"reparto": "68193",
+"planilla": "607267608",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
