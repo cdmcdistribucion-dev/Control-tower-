@@ -1,25 +1,25 @@
 {
-"leido": "26/12/2026 09:54",
+"leido": "26/12/2026 10:39",
 "dia": "2026-12-26",
 "kpis": {
-"salidos": 74,
-"en_curso": 68,
+"salidos": 80,
+"en_curso": 74,
 "regresaron": 6,
-"pendientes": 25,
-"clientes_pendientes": 24
+"pendientes": 19,
+"clientes_pendientes": 20
 },
 "viajes": [
 {
 "reparto": "68177",
 "planilla": "607267609",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF047VE",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:54",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -78,13 +78,13 @@
 "reparto": "68182",
 "planilla": "607267614",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AB951JX",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:03",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -156,13 +156,13 @@
 "reparto": "68188",
 "planilla": "607267604",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "FUU676",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:07",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -182,13 +182,13 @@
 "reparto": "68190",
 "planilla": "607267606",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "IJY163",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:08",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -650,26 +650,26 @@
 "reparto": "68341",
 "planilla": "607267620",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF678DF",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:36",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "68343",
 "planilla": "607267621",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF678DF",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:37",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1299,15 +1299,6 @@
 ],
 "clientes": [
 {
-"cliente_cod": "147086",
-"razon_social": "INC",
-"localidad": "VILLA LUZURIA",
-"reparto": "68177",
-"planilla": "607267609",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "381864",
 "razon_social": "DIARCO",
 "localidad": "MERCADO CENTR",
@@ -1322,15 +1313,6 @@
 "localidad": "BURZACO",
 "reparto": "68181",
 "planilla": "607267613",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "416281",
-"razon_social": "CENCOSUD",
-"localidad": "QUILMES",
-"reparto": "68182",
-"planilla": "607267614",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -1359,24 +1341,6 @@
 "reparto": "68186",
 "planilla": "607267618",
 "ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "147098",
-"razon_social": "INC",
-"localidad": "PATERNAL",
-"reparto": "68188",
-"planilla": "607267604",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "901605",
-"razon_social": "INC",
-"localidad": "CABALLITO",
-"reparto": "68190",
-"planilla": "607267606",
-"ol": "S TRUCK SRL",
 "estado": "Pendiente"
 },
 {
@@ -1457,24 +1421,6 @@
 "localidad": "EZEIZA",
 "reparto": "68339",
 "planilla": "607267619",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "68341",
-"planilla": "607267620",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "68343",
-"planilla": "607267621",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -1563,6 +1509,15 @@
 "cliente_cod": "147086",
 "razon_social": "INC",
 "localidad": "VILLA LUZURIA",
+"reparto": "68177",
+"planilla": "607267609",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "147086",
+"razon_social": "INC",
+"localidad": "VILLA LUZURIA",
 "reparto": "68178",
 "planilla": "607267610",
 "ol": "RIO DL VUELTAS",
@@ -1576,6 +1531,15 @@
 "planilla": "607267612",
 "ol": "RIO DL VUELTAS",
 "estado": "Regresó"
+},
+{
+"cliente_cod": "416281",
+"razon_social": "CENCOSUD",
+"localidad": "QUILMES",
+"reparto": "68182",
+"planilla": "607267614",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
 },
 {
 "cliente_cod": "901610",
@@ -1599,8 +1563,26 @@
 "cliente_cod": "147098",
 "razon_social": "INC",
 "localidad": "PATERNAL",
+"reparto": "68188",
+"planilla": "607267604",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "147098",
+"razon_social": "INC",
+"localidad": "PATERNAL",
 "reparto": "68189",
 "planilla": "607267605",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "901605",
+"razon_social": "INC",
+"localidad": "CABALLITO",
+"reparto": "68190",
+"planilla": "607267606",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
@@ -1890,6 +1872,24 @@
 "reparto": "68225",
 "planilla": "607267563",
 "ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68341",
+"planilla": "607267620",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68343",
+"planilla": "607267621",
+"ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
 {
