@@ -1,13 +1,5928 @@
 {
-"leido": "25/12/2026 20:27",
-"dia": "2026-12-25",
+"leido": "26/12/2026 00:15",
+"dia": "2026-12-26",
 "kpis": {
 "salidos": 0,
 "en_curso": 0,
 "regresaron": 0,
-"pendientes": 0,
-"clientes_pendientes": 0
+"pendientes": 99,
+"clientes_pendientes": 489
 },
-"viajes": [],
-"clientes": []
+"viajes": [
+{
+"reparto": "68177",
+"planilla": "607267609",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68178",
+"planilla": "607267610",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68179",
+"planilla": "607267611",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68180",
+"planilla": "607267612",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68181",
+"planilla": "607267613",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68182",
+"planilla": "607267614",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68183",
+"planilla": "607267615",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68184",
+"planilla": "607267616",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68185",
+"planilla": "607267617",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68186",
+"planilla": "607267618",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68187",
+"planilla": "607267603",
+"cam": "ST7",
+"patente": "KVQ000",
+"ol": "S TRUCK SRL",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68188",
+"planilla": "607267604",
+"cam": "ST7",
+"patente": "KVQ000",
+"ol": "S TRUCK SRL",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68189",
+"planilla": "607267605",
+"cam": "ST7",
+"patente": "KVQ000",
+"ol": "S TRUCK SRL",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68190",
+"planilla": "607267606",
+"cam": "ST7",
+"patente": "KVQ000",
+"ol": "S TRUCK SRL",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68192",
+"planilla": "607267607",
+"cam": "ST7",
+"patente": "KVQ000",
+"ol": "S TRUCK SRL",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68193",
+"planilla": "607267608",
+"cam": "ST7",
+"patente": "KVQ000",
+"ol": "S TRUCK SRL",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68194",
+"planilla": "607267623",
+"cam": "155",
+"patente": "HRC319",
+"ol": "TRANSP LEVON",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68195",
+"planilla": "607267624",
+"cam": "155",
+"patente": "HRC319",
+"ol": "TRANSP LEVON",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68196",
+"planilla": "607267625",
+"cam": "155",
+"patente": "HRC319",
+"ol": "TRANSP LEVON",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68197",
+"planilla": "607267626",
+"cam": "155",
+"patente": "HRC319",
+"ol": "TRANSP LEVON",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68198",
+"planilla": "607267627",
+"cam": "155",
+"patente": "HRC319",
+"ol": "TRANSP LEVON",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68199",
+"planilla": "607267628",
+"cam": "155",
+"patente": "HRC319",
+"ol": "TRANSP LEVON",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68200",
+"planilla": "607267590",
+"cam": "145",
+"patente": "AH155AI",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68201",
+"planilla": "607267551",
+"cam": "H54",
+"patente": "AH350PO",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68202",
+"planilla": "607267552",
+"cam": "H57",
+"patente": "AB951JX",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68203",
+"planilla": "607267553",
+"cam": "H59",
+"patente": "AF047UT",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68204",
+"planilla": "607267554",
+"cam": "H63",
+"patente": "AF047UV",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68205",
+"planilla": "607267555",
+"cam": "H65",
+"patente": "AF047VA",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68206",
+"planilla": "607267556",
+"cam": "H66",
+"patente": "AF047VE",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68207",
+"planilla": "607267557",
+"cam": "H68",
+"patente": "AH155AH",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68208",
+"planilla": "607267558",
+"cam": "H70",
+"patente": "AF678DF",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68209",
+"planilla": "607267600",
+"cam": "601",
+"patente": "HLW409",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68210",
+"planilla": "607267601",
+"cam": "617",
+"patente": "MRH350",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68211",
+"planilla": "607267602",
+"cam": "785",
+"patente": "HOR642",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68212",
+"planilla": "607267566",
+"cam": "ST1",
+"patente": "GZB742",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68213",
+"planilla": "607267567",
+"cam": "ST2",
+"patente": "FUU680",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68214",
+"planilla": "607267568",
+"cam": "ST3",
+"patente": "IJY161",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68215",
+"planilla": "607267569",
+"cam": "ST5",
+"patente": "FUU676",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68216",
+"planilla": "607267597",
+"cam": "312",
+"patente": "MME506",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68217",
+"planilla": "607267598",
+"cam": "313",
+"patente": "AF604LD",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68218",
+"planilla": "607267599",
+"cam": "316",
+"patente": "MGA879",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68219",
+"planilla": "607267559",
+"cam": "L70",
+"patente": "MME504",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68220",
+"planilla": "607267560",
+"cam": "L77",
+"patente": "OYV768",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68221",
+"planilla": "607267561",
+"cam": "L78",
+"patente": "OTT419",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68222",
+"planilla": "607267564",
+"cam": "O11",
+"patente": "AG526SH",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68223",
+"planilla": "607267562",
+"cam": "OM4",
+"patente": "AF338ZC",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68225",
+"planilla": "607267563",
+"cam": "OM5",
+"patente": "AE627ET",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68226",
+"planilla": "607267565",
+"cam": "RM3",
+"patente": "AA706BM",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68339",
+"planilla": "607267619",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68341",
+"planilla": "607267620",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68343",
+"planilla": "607267621",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68344",
+"planilla": "607267622",
+"cam": "130",
+"patente": "VAC015",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Segunda Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68678",
+"planilla": "607267644",
+"cam": "124",
+"patente": "AE321PH",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 11
+},
+{
+"reparto": "68679",
+"planilla": "607267664",
+"cam": "853",
+"patente": "AC904DZ",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 11
+},
+{
+"reparto": "68680",
+"planilla": "607267662",
+"cam": "800",
+"patente": "AB636QA",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 9
+},
+{
+"reparto": "68681",
+"planilla": "607267640",
+"cam": "106",
+"patente": "AB951JY",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "08:36",
+"estado": "Pendiente",
+"n_clientes": 11
+},
+{
+"reparto": "68682",
+"planilla": "607267641",
+"cam": "107",
+"patente": "AE321PX",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 16
+},
+{
+"reparto": "68683",
+"planilla": "607267642",
+"cam": "109",
+"patente": "AE321PP",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 11
+},
+{
+"reparto": "68684",
+"planilla": "607267643",
+"cam": "115",
+"patente": "AE321PD",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 6
+},
+{
+"reparto": "68685",
+"planilla": "607267645",
+"cam": "125",
+"patente": "AE321PU",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 17
+},
+{
+"reparto": "68686",
+"planilla": "607267646",
+"cam": "144",
+"patente": "AE321PF",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 17
+},
+{
+"reparto": "68687",
+"planilla": "607267629",
+"cam": "H44",
+"patente": "VAC001",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 4
+},
+{
+"reparto": "68688",
+"planilla": "607267630",
+"cam": "H44",
+"patente": "VAC001",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68694",
+"planilla": "607267631",
+"cam": "H44",
+"patente": "VAC001",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68695",
+"planilla": "607267632",
+"cam": "H44",
+"patente": "VAC001",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 9
+},
+{
+"reparto": "68696",
+"planilla": "607267633",
+"cam": "H44",
+"patente": "VAC001",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68697",
+"planilla": "607267634",
+"cam": "H44",
+"patente": "VAC001",
+"ol": "RIO DL VUELTAS",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68698",
+"planilla": "607267639",
+"cam": "72",
+"patente": "AC904DW",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 19
+},
+{
+"reparto": "68699",
+"planilla": "607267649",
+"cam": "376",
+"patente": "PMB328",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 17
+},
+{
+"reparto": "68700",
+"planilla": "607267650",
+"cam": "607",
+"patente": "AF182KG",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68704",
+"planilla": "607267651",
+"cam": "608",
+"patente": "PMB332",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 8
+},
+{
+"reparto": "68705",
+"planilla": "607267652",
+"cam": "619",
+"patente": "AE003KW",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 13
+},
+{
+"reparto": "68706",
+"planilla": "607267653",
+"cam": "620",
+"patente": "AC932BA",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 9
+},
+{
+"reparto": "68707",
+"planilla": "607267654",
+"cam": "620",
+"patente": "AC932BA",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 2
+},
+{
+"reparto": "68708",
+"planilla": "607267655",
+"cam": "620",
+"patente": "AC932BA",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68709",
+"planilla": "607267656",
+"cam": "622",
+"patente": "AC986UB",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 14
+},
+{
+"reparto": "68710",
+"planilla": "607267660",
+"cam": "672",
+"patente": "AC986UE",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 17
+},
+{
+"reparto": "68711",
+"planilla": "607267661",
+"cam": "690",
+"patente": "AC986UC",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 12
+},
+{
+"reparto": "68712",
+"planilla": "607267663",
+"cam": "844",
+"patente": "AE003KX",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 7
+},
+{
+"reparto": "68713",
+"planilla": "607267665",
+"cam": "868",
+"patente": "AC986UA",
+"ol": "S TRUCK SRL",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 8
+},
+{
+"reparto": "68714",
+"planilla": "607267647",
+"cam": "311",
+"patente": "PIY817",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 19
+},
+{
+"reparto": "68715",
+"planilla": "607267648",
+"cam": "314",
+"patente": "AG781HD",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 14
+},
+{
+"reparto": "68716",
+"planilla": "607267666",
+"cam": "880",
+"patente": "PGS013",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 8
+},
+{
+"reparto": "68717",
+"planilla": "607267635",
+"cam": "L72",
+"patente": "AB982KT",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 19
+},
+{
+"reparto": "68718",
+"planilla": "607267667",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 16
+},
+{
+"reparto": "68719",
+"planilla": "607267668",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 14
+},
+{
+"reparto": "68720",
+"planilla": "607267669",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 14
+},
+{
+"reparto": "68721",
+"planilla": "607267670",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 11
+},
+{
+"reparto": "68722",
+"planilla": "607267671",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 14
+},
+{
+"reparto": "68723",
+"planilla": "607267672",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 10
+},
+{
+"reparto": "68724",
+"planilla": "607267673",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 9
+},
+{
+"reparto": "68725",
+"planilla": "607267674",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 5
+},
+{
+"reparto": "68726",
+"planilla": "607267675",
+"cam": "890",
+"patente": "VAC019",
+"ol": "TRANSP LEVON",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68727",
+"planilla": "607267636",
+"cam": "OM3",
+"patente": "AC787NX",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 5
+},
+{
+"reparto": "68728",
+"planilla": "607267638",
+"cam": "OM8",
+"patente": "AD886NV",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 13
+},
+{
+"reparto": "68729",
+"planilla": "607267657",
+"cam": "667",
+"patente": "VAC020",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "16:05",
+"estado": "Pendiente",
+"n_clientes": 8
+},
+{
+"reparto": "68730",
+"planilla": "607267658",
+"cam": "667",
+"patente": "VAC020",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 8
+},
+{
+"reparto": "68734",
+"planilla": "607267659",
+"cam": "667",
+"patente": "VAC020",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 1
+},
+{
+"reparto": "68735",
+"planilla": "607267637",
+"cam": "OM6",
+"patente": "AC806NE",
+"ol": "ON LINE",
+"vuelta": "Primera Vuelta",
+"ok": false,
+"hora_salida": "",
+"hora_regreso": "",
+"estado": "Pendiente",
+"n_clientes": 11
+}
+],
+"clientes": [
+{
+"cliente_cod": "147086",
+"razon_social": "INC",
+"localidad": "VILLA LUZURIA",
+"reparto": "68177",
+"planilla": "607267609",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147086",
+"razon_social": "INC",
+"localidad": "VILLA LUZURIA",
+"reparto": "68178",
+"planilla": "607267610",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "381864",
+"razon_social": "DIARCO",
+"localidad": "MERCADO CENTR",
+"reparto": "68179",
+"planilla": "607267611",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "376647",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "68180",
+"planilla": "607267612",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901500",
+"razon_social": "VITAL",
+"localidad": "BURZACO",
+"reparto": "68181",
+"planilla": "607267613",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416281",
+"razon_social": "CENCOSUD",
+"localidad": "QUILMES",
+"reparto": "68182",
+"planilla": "607267614",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901614",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "68183",
+"planilla": "607267615",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "97099",
+"razon_social": "VITAL",
+"localidad": "AVELLANEDA",
+"reparto": "68184",
+"planilla": "607267616",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901610",
+"razon_social": "INC",
+"localidad": "BERNAL",
+"reparto": "68185",
+"planilla": "607267617",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901505",
+"razon_social": "VITAL",
+"localidad": "LAFERRERE",
+"reparto": "68186",
+"planilla": "607267618",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "902612",
+"razon_social": "INC",
+"localidad": "BELGRANO",
+"reparto": "68187",
+"planilla": "607267603",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147098",
+"razon_social": "INC",
+"localidad": "PATERNAL",
+"reparto": "68188",
+"planilla": "607267604",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147098",
+"razon_social": "INC",
+"localidad": "PATERNAL",
+"reparto": "68189",
+"planilla": "607267605",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901605",
+"razon_social": "INC",
+"localidad": "CABALLITO",
+"reparto": "68190",
+"planilla": "607267606",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901605",
+"razon_social": "INC",
+"localidad": "CABALLITO",
+"reparto": "68192",
+"planilla": "607267607",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147086",
+"razon_social": "INC",
+"localidad": "VILLA LUZURIA",
+"reparto": "68193",
+"planilla": "607267608",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "376647",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "68194",
+"planilla": "607267623",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416281",
+"razon_social": "CENCOSUD",
+"localidad": "QUILMES",
+"reparto": "68195",
+"planilla": "607267624",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147092",
+"razon_social": "INC",
+"localidad": "LUIS GUILLON",
+"reparto": "68196",
+"planilla": "607267625",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901610",
+"razon_social": "INC",
+"localidad": "BERNAL",
+"reparto": "68197",
+"planilla": "607267626",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147095",
+"razon_social": "INC",
+"localidad": "ALMIRANTE BRO",
+"reparto": "68198",
+"planilla": "607267627",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "332181",
+"razon_social": "INC",
+"localidad": "GLEW",
+"reparto": "68199",
+"planilla": "607267628",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "324528",
+"razon_social": "INC",
+"localidad": "LAFERRERE",
+"reparto": "68200",
+"planilla": "607267590",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "532101",
+"razon_social": "VITAL",
+"localidad": "SAN JUSTO",
+"reparto": "68200",
+"planilla": "607267590",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "704155",
+"razon_social": "NINI",
+"localidad": "LA PLATA",
+"reparto": "68201",
+"planilla": "607267551",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68202",
+"planilla": "607267552",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147080",
+"razon_social": "INC",
+"localidad": "LA PLATA",
+"reparto": "68203",
+"planilla": "607267553",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68204",
+"planilla": "607267554",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "704202",
+"razon_social": "VITAL",
+"localidad": "LA PLATA",
+"reparto": "68205",
+"planilla": "607267555",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68206",
+"planilla": "607267556",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416458",
+"razon_social": "CENCOSUD",
+"localidad": "LA PLATA",
+"reparto": "68207",
+"planilla": "607267557",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "910022",
+"razon_social": "INC",
+"localidad": "LA PLATA",
+"reparto": "68207",
+"planilla": "607267557",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "704155",
+"razon_social": "NINI",
+"localidad": "LA PLATA",
+"reparto": "68208",
+"planilla": "607267558",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "311932",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "68209",
+"planilla": "607267600",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147093",
+"razon_social": "INC",
+"localidad": "AVELLANEDA",
+"reparto": "68210",
+"planilla": "607267601",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147083",
+"razon_social": "INC",
+"localidad": "QUILMES",
+"reparto": "68211",
+"planilla": "607267602",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68212",
+"planilla": "607267566",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416366",
+"razon_social": "CENCOSUD",
+"localidad": "CABALLITO",
+"reparto": "68213",
+"planilla": "607267567",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "330111",
+"razon_social": "INC",
+"localidad": "BALVANERA",
+"reparto": "68213",
+"planilla": "607267567",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416553",
+"razon_social": "CENCOSUD",
+"localidad": "QUILMES",
+"reparto": "68214",
+"planilla": "607267568",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "551441",
+"razon_social": "LA GENOVESA SA",
+"localidad": "LANUS",
+"reparto": "68214",
+"planilla": "607267568",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68215",
+"planilla": "607267569",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901608",
+"razon_social": "INC",
+"localidad": "CAPITAL FEDER",
+"reparto": "68216",
+"planilla": "607267597",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147084",
+"razon_social": "INC",
+"localidad": "PALERMO",
+"reparto": "68217",
+"planilla": "607267598",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "901503",
+"razon_social": "VITAL",
+"localidad": "QUILMES",
+"reparto": "68218",
+"planilla": "607267599",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "500933",
+"razon_social": "DIA",
+"localidad": "VICENTE LOPEZ",
+"reparto": "68219",
+"planilla": "607267559",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "168750",
+"razon_social": "INC",
+"localidad": "VILLA URQUIZA",
+"reparto": "68220",
+"planilla": "607267560",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416473",
+"razon_social": "CENCOSUD",
+"localidad": "TAPIALES",
+"reparto": "68221",
+"planilla": "607267561",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416450",
+"razon_social": "CENCOSUD",
+"localidad": "ADROGUE",
+"reparto": "68221",
+"planilla": "607267561",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "147095",
+"razon_social": "INC",
+"localidad": "ALMIRANTE BRO",
+"reparto": "68222",
+"planilla": "607267564",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "177989",
+"razon_social": "INC",
+"localidad": "FLORES",
+"reparto": "68223",
+"planilla": "607267562",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "330079",
+"razon_social": "INC",
+"localidad": "CAPITAL FEDER",
+"reparto": "68225",
+"planilla": "607267563",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "911027",
+"razon_social": "VITAL",
+"localidad": "ALMAGRO",
+"reparto": "68225",
+"planilla": "607267563",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "171204",
+"razon_social": "INC",
+"localidad": "F VARELA",
+"reparto": "68226",
+"planilla": "607267565",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68339",
+"planilla": "607267619",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68341",
+"planilla": "607267620",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68343",
+"planilla": "607267621",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68344",
+"planilla": "607267622",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "468883",
+"razon_social": "A LA LENA S. R.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "363391",
+"razon_social": "ALVAPROLLACO S.",
+"localidad": "PUERTO MADERO",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "124668",
+"razon_social": "BLAMI SRL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568511",
+"razon_social": "CONFITERIA MADE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "458942",
+"razon_social": "ERD GASTRO S.A.",
+"localidad": "PUERTO MADERO",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "507879",
+"razon_social": "HONOLULU S.R.L",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569138",
+"razon_social": "HUATAI SRL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "335153",
+"razon_social": "NAVIERA H.M.S.R",
+"localidad": "RETIRO",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "146053",
+"razon_social": "PUERTO MADERO T",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571187",
+"razon_social": "SOUTH WEST OLIV",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571193",
+"razon_social": "SOUTH WEST OLIV",
+"localidad": "CAPITAL FEDER",
+"reparto": "68678",
+"planilla": "607267644",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "458420",
+"razon_social": "AV. CORRIENTES",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "385412",
+"razon_social": "CASTILLO LUCIA",
+"localidad": "RETIRO",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568307",
+"razon_social": "CASTRO NIEVA JU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "431034",
+"razon_social": "CUZZANI ALCIRA",
+"localidad": "RECOLETA",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "448463",
+"razon_social": "MERCADO GOURMET",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "64050",
+"razon_social": "MILION PRODUCC.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569135",
+"razon_social": "NIHAO DELI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "103495",
+"razon_social": "ROMARIO SRL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569103",
+"razon_social": "ROVETTA MARIA V",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "464204",
+"razon_social": "VANIER MANUEL M",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "563381",
+"razon_social": "WANG QIUYU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68679",
+"planilla": "607267664",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "490739",
+"razon_social": "CLUB DE AMIGOS",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569156",
+"razon_social": "DLA AHMAD",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "324450",
+"razon_social": "ENERO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459566",
+"razon_social": "GASTRO MANAGEME",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "405094",
+"razon_social": "GURYN CAROLINA",
+"localidad": "PALERMO",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "457121",
+"razon_social": "HORADON",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "431847",
+"razon_social": "HOYO UNO DE PAL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569677",
+"razon_social": "XECA SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "429815",
+"razon_social": "YAN FENGYING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68680",
+"planilla": "607267662",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570552",
+"razon_social": "AMBUSAN S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "460617",
+"razon_social": "CARRANZA MARCEL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "461424",
+"razon_social": "CIDBEL S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "472382",
+"razon_social": "LIN ZHIQIANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "350253",
+"razon_social": "MARCAKIS A.S.",
+"localidad": "CABALLITO",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "388931",
+"razon_social": "MONTENEGRO VALE",
+"localidad": "CABALLITO",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570861",
+"razon_social": "NUNEZ MIGUEL AL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "53917",
+"razon_social": "RETAMOZO MARTIN",
+"localidad": "CABALLITO",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "337318",
+"razon_social": "VERIANSKI MARIE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "70446",
+"razon_social": "YE LING FENG",
+"localidad": "CABALLITO",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "517138",
+"razon_social": "ZHENG YIMAO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68681",
+"planilla": "607267640",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "405912",
+"razon_social": "AO ZHANGQING",
+"localidad": "VILLA LUGANO",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "477220",
+"razon_social": "CAUTERUCCIO YAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "452004",
+"razon_social": "CHEN XUEHONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "345909",
+"razon_social": "DE GREGORIO C.",
+"localidad": "VILLA LUGANO",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570273",
+"razon_social": "DING JINQIANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570637",
+"razon_social": "FIGUERA RAMOS A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "321323",
+"razon_social": "FREGONESE GABRI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "409326",
+"razon_social": "GALLARDO JULIO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "432615",
+"razon_social": "GARCIA CAMILA A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "476043",
+"razon_social": "GIORGETTI LILIA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "447377",
+"razon_social": "GUAN QIANG",
+"localidad": "VILLA LUGANO",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "407572",
+"razon_social": "HE HUAQI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "146001",
+"razon_social": "KOVACH ROSA GRA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "452931",
+"razon_social": "LOPEZ CHAVEZ GO",
+"localidad": "VILLA RIACHUE",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "345757",
+"razon_social": "PONZO GRACIELA",
+"localidad": "VILLA RIACHUE",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "306784",
+"razon_social": "ZHENG XIAOFENG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68682",
+"planilla": "607267641",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567437",
+"razon_social": "4K",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "389516",
+"razon_social": "4K S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "427964",
+"razon_social": "CANAZA QUECANO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "444647",
+"razon_social": "CANDAMOS S.A.S.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "553093",
+"razon_social": "CASTILLO FACUND",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "398483",
+"razon_social": "DIAZ RAMON",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "372700",
+"razon_social": "HUANCA QUIROGA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "399284",
+"razon_social": "M-BARRIENTOS",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "900086",
+"razon_social": "RESTAURANTE OVI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567811",
+"razon_social": "TALLO REIDTLER",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "559025",
+"razon_social": "WU ROSA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68683",
+"planilla": "607267642",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "524575",
+"razon_social": "CHAPARRO MARIA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68684",
+"planilla": "607267643",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "441463",
+"razon_social": "CHEN GANG",
+"localidad": "PALERMO",
+"reparto": "68684",
+"planilla": "607267643",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459176",
+"razon_social": "COOPERATIVA DE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68684",
+"planilla": "607267643",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "458280",
+"razon_social": "DU CAIXING",
+"localidad": "PALERMO",
+"reparto": "68684",
+"planilla": "607267643",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "424668",
+"razon_social": "SHU XUEMEI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68684",
+"planilla": "607267643",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "411465",
+"razon_social": "ZHOU WEI XIONG",
+"localidad": "PALERMO",
+"reparto": "68684",
+"planilla": "607267643",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570613",
+"razon_social": "BORRELLO LUCIAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416749",
+"razon_social": "CABERTA PABLO G",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459926",
+"razon_social": "CHEN LINGZHI",
+"localidad": "CABALLITO",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "466757",
+"razon_social": "CHEN LIYUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568419",
+"razon_social": "EL OTERO S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "456185",
+"razon_social": "EL RINCON DE LU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423466",
+"razon_social": "FRATELLI GINO S",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "475278",
+"razon_social": "GUO SHANGBAO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568700",
+"razon_social": "HE MEIYU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "364929",
+"razon_social": "LIN HUAXIA",
+"localidad": "CABALLITO",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "544488",
+"razon_social": "LIN KAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "552791",
+"razon_social": "LIU ZHENFENG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "474102",
+"razon_social": "NOVILLO NEGRO S",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459967",
+"razon_social": "NP TENNIS CLUB",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "381004",
+"razon_social": "XUE KUNJIN",
+"localidad": "CABALLITO",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569743",
+"razon_social": "ZHANG GANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "537910",
+"razon_social": "ZHOU LUCLUCHAO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68685",
+"planilla": "607267645",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "558222",
+"razon_social": "BHO CAFE S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569977",
+"razon_social": "BUBU KALESA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "69226",
+"razon_social": "CABALLERO CARDO",
+"localidad": "VILLA CRESPO",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "524568",
+"razon_social": "CHAPARRO MARIA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568664",
+"razon_social": "COMAMOS BIEN S.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "120153",
+"razon_social": "COMERCIO ARGENT",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "557573",
+"razon_social": "CUITINO RODRIGO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "474492",
+"razon_social": "EL ARTE DEL BUE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "516864",
+"razon_social": "FLORES LUANA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "547831",
+"razon_social": "GELEN S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "453827",
+"razon_social": "LIN SHUJUAN",
+"localidad": "VILLA CRESPO",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571936",
+"razon_social": "LOPEZ PERAZA LU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "474198",
+"razon_social": "O SOLE MIO S.R.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459113",
+"razon_social": "PALERMOROY S.R.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423074",
+"razon_social": "PAN AMERICAN",
+"localidad": "PALERMO",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "557083",
+"razon_social": "RAMOS PAULA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "450493",
+"razon_social": "SMUD JULIAN MAR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68686",
+"planilla": "607267646",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569440",
+"razon_social": "LA ESQUINA DE Y",
+"localidad": "CAPITAL FEDER",
+"reparto": "68687",
+"planilla": "607267629",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "419861",
+"razon_social": "ON FIT FLORES",
+"localidad": "FLORES",
+"reparto": "68687",
+"planilla": "607267629",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "424323",
+"razon_social": "PABROC S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68687",
+"planilla": "607267629",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567832",
+"razon_social": "VOLPINI FRATELL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68687",
+"planilla": "607267629",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569151",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68688",
+"planilla": "607267630",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "399016",
+"razon_social": "TISERA MARCELA",
+"localidad": "VILLA LUGANO",
+"reparto": "68694",
+"planilla": "607267631",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "398946",
+"razon_social": "TISERA PATRICIA",
+"localidad": "VILLA LUGANO",
+"reparto": "68694",
+"planilla": "607267631",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "433788",
+"razon_social": "CHEN CHUNGUO",
+"localidad": "BALVANERA",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "409467",
+"razon_social": "CHEN RUIYU",
+"localidad": "SAN CRISTOBAL",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "549452",
+"razon_social": "DAI LIPING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "457141",
+"razon_social": "DURAN PUMA BERN",
+"localidad": "SAN CRISTOBAL",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "441125",
+"razon_social": "LIN FANG",
+"localidad": "SAN CRISTOBAL",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "308929",
+"razon_social": "PRADA CARLOS",
+"localidad": "SAN CRISTOBAL",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "433787",
+"razon_social": "QIU GUOWEI",
+"localidad": "BALVANERA",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "393385",
+"razon_social": "SOLANO SEBASTI",
+"localidad": "BALVANERA",
+"reparto": "68695",
+"planilla": "607267632",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "560504",
+"razon_social": "FS FOOD S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68696",
+"planilla": "607267633",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68696",
+"planilla": "607267633",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "424685",
+"razon_social": "LAZCANO VISCARR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68697",
+"planilla": "607267634",
+"ol": "RIO DL VUELTAS",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "563834",
+"razon_social": "4K",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "425762",
+"razon_social": "4K S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "394769",
+"razon_social": "ADP",
+"localidad": "PALERMO",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "554586",
+"razon_social": "AVAGYAN ALBERT",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "429910",
+"razon_social": "CACHUTT MEDINA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "513025",
+"razon_social": "CALDERON GONZAL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "409282",
+"razon_social": "CHEN RUIYU",
+"localidad": "PALERMO",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "532966",
+"razon_social": "COLANGELO DANIE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "563320",
+"razon_social": "DE LA TORRE TAR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "425731",
+"razon_social": "EL PREFERIDO SR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "447073",
+"razon_social": "EL SECRETO DE O",
+"localidad": "PALERMO",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "67308",
+"razon_social": "ELGUERA LUIS A.",
+"localidad": "PALERMO",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423837",
+"razon_social": "FRESCOLLI Y",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "505800",
+"razon_social": "HAVANNA S A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "536367",
+"razon_social": "HUANG XIANYAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "455333",
+"razon_social": "MACHADO GUZMAN",
+"localidad": "PALERMO",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "472767",
+"razon_social": "MOE KUS",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "462484",
+"razon_social": "PIZZERIA OLIVOS",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "556022",
+"razon_social": "VILLARREAL MARI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68698",
+"planilla": "607267639",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "536721",
+"razon_social": "CARRIZO ORIANA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "560498",
+"razon_social": "CHAVEZ IRIS GLO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "465162",
+"razon_social": "CHEN DUNREN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "430640",
+"razon_social": "CHEN JINWEN",
+"localidad": "VILLA LURO",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "93990",
+"razon_social": "EVANGELISTA E H",
+"localidad": "P AVELLANEDA",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "566554",
+"razon_social": "FERNANDEZ CLAUD",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "300318",
+"razon_social": "JAIME D M",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "464271",
+"razon_social": "KALF OFF",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "453745",
+"razon_social": "KE XINHUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "562758",
+"razon_social": "LIN FENG JUAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "308743",
+"razon_social": "LIN HUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "440907",
+"razon_social": "LIN XING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "562631",
+"razon_social": "LIN YUERONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "426390",
+"razon_social": "LOPEZ CANAVIRIL",
+"localidad": "P AVELLANEDA",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "398923",
+"razon_social": "MEI XIE",
+"localidad": "FLORESTA",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569272",
+"razon_social": "MISUPERCHINO S.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "404399",
+"razon_social": "XUE CHAOYONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68699",
+"planilla": "607267649",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569151",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68700",
+"planilla": "607267650",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "560373",
+"razon_social": "AUTER S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "156469",
+"razon_social": "CAIROLI C J",
+"localidad": "SAN TELMO",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "412942",
+"razon_social": "LIN XIAO LING",
+"localidad": "SAN TELMO",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569151",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "474938",
+"razon_social": "MARTELLI ENZO B",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "446939",
+"razon_social": "PINTO ELIO ARSE",
+"localidad": "SAN TELMO",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567279",
+"razon_social": "ROMERO AZNAREZ",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "548632",
+"razon_social": "ZHU YOUZHI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68704",
+"planilla": "607267651",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "419884",
+"razon_social": "ALCAT EMILIO CA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "359624",
+"razon_social": "COOPERATIVA DE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "417004",
+"razon_social": "GOLONOR S.A.",
+"localidad": "PALERMO",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "374223",
+"razon_social": "GONZALES JORGE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "462866",
+"razon_social": "GRIS-GRIS S.R.L",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "367655",
+"razon_social": "LA PALERMITANA",
+"localidad": "PALERMO",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "565132",
+"razon_social": "LUNA POSITIVA S",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "411002",
+"razon_social": "PALOKO S R L",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "304206",
+"razon_social": "WEI YUWEN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "469463",
+"razon_social": "YU XIAOMEI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "553079",
+"razon_social": "ZHENG BIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "424070",
+"razon_social": "ZHONG HAO",
+"localidad": "PALERMO",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "445766",
+"razon_social": "ZHUANG RUIGUI",
+"localidad": "COLEGIALES",
+"reparto": "68705",
+"planilla": "607267652",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "525911",
+"razon_social": "CHEN LI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567449",
+"razon_social": "GONZALEZ INOCEN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "525334",
+"razon_social": "HO EMILIANO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571439",
+"razon_social": "HUANG HENGZHEN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "442164",
+"razon_social": "LIU YONGSHENG",
+"localidad": "SAN CRISTOBAL",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "533890",
+"razon_social": "MELENDEZ PALACI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "313262",
+"razon_social": "PLUS SRL",
+"localidad": "CONSTITUCION",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "473517",
+"razon_social": "PORTILLO PAREDE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "528021",
+"razon_social": "VANIER MANUEL M",
+"localidad": "CAPITAL FEDER",
+"reparto": "68706",
+"planilla": "607267653",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "307229",
+"razon_social": "CLUB MONSERRAT",
+"localidad": "BALVANERA",
+"reparto": "68707",
+"planilla": "607267654",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68707",
+"planilla": "607267654",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68708",
+"planilla": "607267655",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568705",
+"razon_social": "ACUNA MAURICIO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "465992",
+"razon_social": "ASTURIANA DE LO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459713",
+"razon_social": "CHEN LILI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "182244",
+"razon_social": "ESPINOZA C",
+"localidad": "ALMAGRO",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "378828",
+"razon_social": "GONZALEZ MARIAN",
+"localidad": "ALMAGRO",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "465239",
+"razon_social": "HOLNDOM S.R.L",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "474531",
+"razon_social": "PUA MIRTA PATRI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570252",
+"razon_social": "WEI GANQIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "342810",
+"razon_social": "YU FZHU",
+"localidad": "ALMAGRO",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "464107",
+"razon_social": "YU YUQIANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "385162",
+"razon_social": "ZHANG XIAOGANG",
+"localidad": "BALVANERA",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "419727",
+"razon_social": "ZHANG ZAIQIANG",
+"localidad": "BALVANERA",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "379823",
+"razon_social": "ZHENG LIXIANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "315700",
+"razon_social": "ZHENG YUHUA",
+"localidad": "ALMAGRO",
+"reparto": "68709",
+"planilla": "607267656",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "457827",
+"razon_social": "ABRAHAM Y ECHEV",
+"localidad": "MATADEROS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "371840",
+"razon_social": "CONDORI CEJAS E",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "19451",
+"razon_social": "DOTTI",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "513634",
+"razon_social": "ERREBROSS S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "519202",
+"razon_social": "HUANG YIMING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "515075",
+"razon_social": "LIN HONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "396930",
+"razon_social": "LIN LINGJIAO",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "445336",
+"razon_social": "PALOMINO DE LA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "464320",
+"razon_social": "PIRLI S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "463737",
+"razon_social": "RD CITY S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "359149",
+"razon_social": "ROCHA PADILLA J",
+"localidad": "LINIERS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "454575",
+"razon_social": "SUSHI ALBERDI S",
+"localidad": "MATADEROS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "454542",
+"razon_social": "WANG FENGLONG",
+"localidad": "MATADEROS",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "535941",
+"razon_social": "YAN MEIHUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "444046",
+"razon_social": "YAN PINGXIN",
+"localidad": "VILLA LURO",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "561204",
+"razon_social": "YE XIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571634",
+"razon_social": "ZHUANG GUI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68710",
+"planilla": "607267660",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "419790",
+"razon_social": "BUENOS AIRES",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "419789",
+"razon_social": "BUENOS AIRES RE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569334",
+"razon_social": "CHAVEZ SANTOS R",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "185879",
+"razon_social": "GONZALEZ CLAUDI",
+"localidad": "BARRACAS",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459154",
+"razon_social": "LUNA CRISTIAN G",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "134515",
+"razon_social": "MARTINEZ LAURA",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "331851",
+"razon_social": "MONTENEGRO HORA",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "375633",
+"razon_social": "PAMPA FOOD SRL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "360558",
+"razon_social": "TALAZAC ALAN AL",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "544197",
+"razon_social": "VERON AGUIRRE A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "447085",
+"razon_social": "ZHENG XUNHUA",
+"localidad": "BARRACAS",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "312755",
+"razon_social": "ZUZUNAGA MONTOY",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571893",
+"razon_social": "CAIRO DUARTE SE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68712",
+"planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "426590",
+"razon_social": "CHEN XIAMEI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68712",
+"planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "560156",
+"razon_social": "DURREES S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68712",
+"planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "122899",
+"razon_social": "LARRECHEA DIEGO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68712",
+"planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "317072",
+"razon_social": "LIN LIHOMP",
+"localidad": "VILLA SOLDATI",
+"reparto": "68712",
+"planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "558424",
+"razon_social": "YU JINTIAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68712",
+"planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "561639",
+"razon_social": "ZHENG XIAOHONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68712",
+"planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569916",
+"razon_social": "CHEN CUNLONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568617",
+"razon_social": "CHEN ZHIBIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567754",
+"razon_social": "CLAMA-LAC S.R.L",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "379318",
+"razon_social": "GAREA LAVALLE F",
+"localidad": "FLORESTA",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "527000",
+"razon_social": "LI ZONGCAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "408261",
+"razon_social": "LIN XIAOWU",
+"localidad": "FLORESTA",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "432113",
+"razon_social": "PABROC SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "76641",
+"razon_social": "SALDAR SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "81017",
+"razon_social": "ARGANARAZ M",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "444676",
+"razon_social": "ASTUDILLO ISMAR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "452187",
+"razon_social": "CHIALVA GUSTAVO",
+"localidad": "MONSERRAT",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "467297",
+"razon_social": "CHISPANGA SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "499369",
+"razon_social": "ENTRECORTES COM",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "377795",
+"razon_social": "GODOY PABLO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "442503",
+"razon_social": "GRUPO MOLIERE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "562677",
+"razon_social": "HABIB JONATHAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "505789",
+"razon_social": "HAVANNA S A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "383537",
+"razon_social": "HUANG JIAN HUA",
+"localidad": "SAN TELMO",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "520887",
+"razon_social": "IRIARTE RICARDO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "425074",
+"razon_social": "LA JUNTA SRL",
+"localidad": "SAN NICOLÁS",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568301",
+"razon_social": "MADURANDO CARNE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "561784",
+"razon_social": "MEDINA EDUARDO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "431068",
+"razon_social": "MR. SANDWICH S.",
+"localidad": "MONSERRAT",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423486",
+"razon_social": "MUNOZ ALICIA",
+"localidad": "SAN TELMO",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568411",
+"razon_social": "PUERTO 576 S.R.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "554149",
+"razon_social": "TORO DE TUNJA S",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570534",
+"razon_social": "WANG WENQING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68714",
+"planilla": "607267647",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "476135",
+"razon_social": "CATTANEO FLAVIA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "505772",
+"razon_social": "HAVANNA S A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "582000",
+"razon_social": "LAS CUARTETAS S",
+"localidad": "SAN NICOLÁS",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "463384",
+"razon_social": "LD WINERY S. CA",
+"localidad": "SAN NICOLÁS",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568020",
+"razon_social": "LOS INFERNALES",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "550821",
+"razon_social": "MITAD DE CUADRA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "458763",
+"razon_social": "NORPROX S.A.",
+"localidad": "RETIRO",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "468845",
+"razon_social": "OKMARKET SRL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "460543",
+"razon_social": "PAZ VARGAS ABRA",
+"localidad": "RETIRO",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "431499",
+"razon_social": "POLINKOVSKY CAR",
+"localidad": "RETIRO",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "472593",
+"razon_social": "SAFARI MARKET G",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "336930",
+"razon_social": "TIMOLA SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "458565",
+"razon_social": "WENG HUAZHU",
+"localidad": "RETIRO",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "565384",
+"razon_social": "ZHUANG BIHUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68715",
+"planilla": "607267648",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "421286",
+"razon_social": "CHEN JUAN",
+"localidad": "CONSTITUCION",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "461037",
+"razon_social": "CHEN LINWANG",
+"localidad": "BARRACAS",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567669",
+"razon_social": "FERNANDEZ MORIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "466941",
+"razon_social": "HE DAIQING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "548633",
+"razon_social": "LIN CHEN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "373180",
+"razon_social": "LIN MEIYING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "544992",
+"razon_social": "MUNOZ REINOSO N",
+"localidad": "CAPITAL FEDER",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "398420",
+"razon_social": "QUIRINO CARLOS",
+"localidad": "CAPITAL FEDER",
+"reparto": "68716",
+"planilla": "607267666",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459312",
+"razon_social": "ACADEMIA PIZZA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "508218",
+"razon_social": "ALFACAF S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570562",
+"razon_social": "CHEN YAN YUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "449064",
+"razon_social": "COOP DE TRABAJO",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "412558",
+"razon_social": "COOPERATIVA DE",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "555000",
+"razon_social": "GAO LILING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "534122",
+"razon_social": "GELEN S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "62282",
+"razon_social": "INES AZAGRA",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "536729",
+"razon_social": "KALF OFF",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "463807",
+"razon_social": "LA CALLE BAR SR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423169",
+"razon_social": "LIN JUNDA",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "411469",
+"razon_social": "LIN RUIYING",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "436981",
+"razon_social": "MARTIROSYAN GEG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "324840",
+"razon_social": "NORIEGA WALTER",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "180090",
+"razon_social": "PIZZERIA NAPOLE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "103877",
+"razon_social": "RACOGAR SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "462917",
+"razon_social": "TORO MANSO S.R.",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "545796",
+"razon_social": "XUE XIONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "388735",
+"razon_social": "YU YUCUN",
+"localidad": "VILLA CRESPO",
+"reparto": "68717",
+"planilla": "607267635",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "441497",
+"razon_social": "ABUT DIEGO SEBA",
+"localidad": "FLORES",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "528905",
+"razon_social": "CASA LUIS TAPER",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "470353",
+"razon_social": "CATROFE SOSA JO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423651",
+"razon_social": "CHEN LIJUAN",
+"localidad": "CABALLITO",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "474456",
+"razon_social": "CHEN YEHUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "333204",
+"razon_social": "CHUNG CHIN LUNG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "317110",
+"razon_social": "GUO WENJUAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "459868",
+"razon_social": "LIN HAIJIE",
+"localidad": "CABALLITO",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "550699",
+"razon_social": "LIN LONGHUI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "449980",
+"razon_social": "LIN YI",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "461096",
+"razon_social": "PUGLIESO MAXIMI",
+"localidad": "FLORES",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "56855",
+"razon_social": "TAURELL SUSANA",
+"localidad": "CABALLITO",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "316650",
+"razon_social": "WANG QINGYUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "548855",
+"razon_social": "WU MEIFANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "410393",
+"razon_social": "XUE HUAQING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "466200",
+"razon_social": "XUE YAO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68718",
+"planilla": "607267667",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "407526",
+"razon_social": "CASTRILLON GARZ",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "460336",
+"razon_social": "DUARTE MIRIAN",
+"localidad": "PALERMO",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "431363",
+"razon_social": "EL FATAY ORIENT",
+"localidad": "PALERMO",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "409526",
+"razon_social": "ESPINAL CUEVA A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "513017",
+"razon_social": "FERNANDEZ MARIA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "505449",
+"razon_social": "HAVANNA S A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "315798",
+"razon_social": "HUANG JUNMOU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "447092",
+"razon_social": "ILQUOTIDIANO S.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "442857",
+"razon_social": "LAS TRES PRIMAS",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "407472",
+"razon_social": "MARIA GABRIELA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "59845",
+"razon_social": "MOLINA ADOLFO G",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "507207",
+"razon_social": "USINA LACTEA EL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "309228",
+"razon_social": "WENG CAIXIONG",
+"localidad": "PALERMO",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "408435",
+"razon_social": "YU QIAOLING",
+"localidad": "PALERMO",
+"reparto": "68719",
+"planilla": "607267668",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "318066",
+"razon_social": "BATALLAN MARIA",
+"localidad": "BALVANERA",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "367047",
+"razon_social": "BOIJOR SA",
+"localidad": "ALMAGRO",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416158",
+"razon_social": "HUANG MINGSHUN",
+"localidad": "ALMAGRO",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "365507",
+"razon_social": "HUANG ZHIYONG",
+"localidad": "ALMAGRO",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "526359",
+"razon_social": "KARTU 724 S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568246",
+"razon_social": "LIN BIYUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "553078",
+"razon_social": "QUINONES LAURA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "435102",
+"razon_social": "ROMA DEL ABASTO",
+"localidad": "BALVANERA",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568486",
+"razon_social": "SANCHEZ MICHELL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571413",
+"razon_social": "UNI MAMIAN RUTH",
+"localidad": "CAPITAL FEDER",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "325031",
+"razon_social": "VIGNOLA RUBEN M",
+"localidad": "BALVANERA",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "418256",
+"razon_social": "XU JIAZHONG",
+"localidad": "ALMAGRO",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "374464",
+"razon_social": "XUE SHUTONG",
+"localidad": "ALMAGRO",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "543503",
+"razon_social": "YRUM HIDALGO LU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68720",
+"planilla": "607267669",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "368069",
+"razon_social": "ANTHOLOGY S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "422395",
+"razon_social": "COLTAB",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "546127",
+"razon_social": "DEPOSITO SEPTIE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "554004",
+"razon_social": "DEPOSITO SEPTIE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "309150",
+"razon_social": "EL CUARTITO SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "418429",
+"razon_social": "GREEN EAT SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "554435",
+"razon_social": "HUANG LINGLING",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "409933",
+"razon_social": "LIN WUYING",
+"localidad": "RECOLETA",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571526",
+"razon_social": "LIN ZHIHUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569592",
+"razon_social": "LUXURY SUITES S",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571212",
+"razon_social": "STORES DEVELOPM",
+"localidad": "CAPITAL FEDER",
+"reparto": "68721",
+"planilla": "607267670",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "410712",
+"razon_social": "ALBARELLOS",
+"localidad": "BALVANERA",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "536963",
+"razon_social": "BODEGON HISPANO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "518748",
+"razon_social": "CHEN BILAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "472859",
+"razon_social": "CHEN XUNSONGCHE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "390240",
+"razon_social": "DAIJIE ZHANG",
+"localidad": "MONSERRAT",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570503",
+"razon_social": "EFEMES S. R. L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "507865",
+"razon_social": "GUO LIANJUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "470796",
+"razon_social": "LI ANDRES",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "421967",
+"razon_social": "MIGLIARDI EZEQU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "369482",
+"razon_social": "PALE BLACK S.R.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "470163",
+"razon_social": "PEPITO BODEGON",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570622",
+"razon_social": "SANCHEZ LARROSA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "455986",
+"razon_social": "SOTIELLO S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569594",
+"razon_social": "ZHUANG BIYUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68722",
+"planilla": "607267671",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "464328",
+"razon_social": "CIDBEL S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "483118",
+"razon_social": "CIDBEL S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569242",
+"razon_social": "DE LA SERNA IGN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "171438",
+"razon_social": "EL CARDO RUSO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567617",
+"razon_social": "ELALFA S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "552309",
+"razon_social": "ENCA GROUP SRL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "458468",
+"razon_social": "KICARDI SA",
+"localidad": "RECOLETA",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567381",
+"razon_social": "MAMANI ROMINA A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "435246",
+"razon_social": "TRES LENOS S.R.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "561452",
+"razon_social": "TYL MALL S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68723",
+"planilla": "607267672",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "419737",
+"razon_social": "CABRERA",
+"localidad": "BALVANERA",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "462566",
+"razon_social": "COMPANIA OPEN S",
+"localidad": "RECOLETA",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "437996",
+"razon_social": "JIMENEZ ZUTA DE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "406675",
+"razon_social": "LESCANO NESTOR",
+"localidad": "BALVANERA",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "378161",
+"razon_social": "LIN HUAHONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "355401",
+"razon_social": "OPEN 25",
+"localidad": "BALVANERA",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "431272",
+"razon_social": "RATNA RATNA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "398958",
+"razon_social": "SARAVIA VICTOR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "322000",
+"razon_social": "WANG QIAOFANG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68724",
+"planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "464671",
+"razon_social": "CHEN YONGLONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568646",
+"razon_social": "GUO LONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "170233",
+"razon_social": "SUSHI RECOLETA",
+"localidad": "RETIRO",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "179012",
+"razon_social": "ZEITER SRL",
+"localidad": "RETIRO",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68726",
+"planilla": "607267675",
+"ol": "TRANSP LEVON",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "434098",
+"razon_social": "CERODOSONCE S.R",
+"localidad": "VILLA LUGANO",
+"reparto": "68727",
+"planilla": "607267636",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "567321",
+"razon_social": "LABOIA BRISA MA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68727",
+"planilla": "607267636",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423511",
+"razon_social": "LIN MENGYI",
+"localidad": "MATADEROS",
+"reparto": "68727",
+"planilla": "607267636",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "148713",
+"razon_social": "MARTINEZ DARIO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68727",
+"planilla": "607267636",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "467351",
+"razon_social": "WANG CHUNHUA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68727",
+"planilla": "607267636",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "571208",
+"razon_social": "BARREIRO MAZA B",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "410922",
+"razon_social": "DXALESIO JUAN",
+"localidad": "P PATRICIOS",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "366127",
+"razon_social": "LIN BING",
+"localidad": "BOEDO",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "443750",
+"razon_social": "LIN HAIYUN",
+"localidad": "SAN CRISTOBAL",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "469982",
+"razon_social": "LIN LIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "465969",
+"razon_social": "MARTELETTI GIUL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "568492",
+"razon_social": "SANCHEZ RODRIGU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "545281",
+"razon_social": "VADACCHINO SANT",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416909",
+"razon_social": "WANG TINGGUI",
+"localidad": "P PATRICIOS",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "563205",
+"razon_social": "WENG HUABIAO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "474096",
+"razon_social": "YAN CAIYUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "178648",
+"razon_social": "ZHENG HUITING",
+"localidad": "P PATRICIOS",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "458730",
+"razon_social": "ZHENG MINGYUN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68728",
+"planilla": "607267638",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "423255",
+"razon_social": "ALMACEN PARQUE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "416656",
+"razon_social": "CHEN YUFANG",
+"localidad": "CABALLITO",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "528731",
+"razon_social": "DOLCE CATA SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "566561",
+"razon_social": "GRUPO MAS CABAL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "553084",
+"razon_social": "IBADI S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "549463",
+"razon_social": "LIN WANSHOU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "532123",
+"razon_social": "YU WEN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "412492",
+"razon_social": "ZHANG RUIKUN",
+"localidad": "CABALLITO",
+"reparto": "68729",
+"planilla": "607267657",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "408354",
+"razon_social": "ALMASAJO SRL",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "549351",
+"razon_social": "BRAVISIMO CABAL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "372829",
+"razon_social": "DONG DONGXIN",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "439855",
+"razon_social": "LIN MEIYUN",
+"localidad": "FLORES",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "513300",
+"razon_social": "MONJA ATOCHE MO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "445242",
+"razon_social": "NAPULE",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "569210",
+"razon_social": "SHI YOUDENG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "421120",
+"razon_social": "YU YUZHEN",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "560504",
+"razon_social": "FS FOOD S.R.L.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68734",
+"planilla": "607267659",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "570345",
+"razon_social": "ACOSTA HAYDEE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "414543",
+"razon_social": "AGUILERA VICTOR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "525927",
+"razon_social": "BRETON FAMILIA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "407817",
+"razon_social": "CHENG YUNFENG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "376556",
+"razon_social": "CRUZ LUCIA GLOR",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "441823",
+"razon_social": "FRAGA LILIANA R",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "384645",
+"razon_social": "LI JUAN",
+"localidad": "FLORES",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "566040",
+"razon_social": "LI KUAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "446770",
+"razon_social": "TORINO RUBEN AT",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "536368",
+"razon_social": "YU XIUZHU",
+"localidad": "CAPITAL FEDER",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+},
+{
+"cliente_cod": "183232",
+"razon_social": "ZHENG BI HONG",
+"localidad": "FLORES",
+"reparto": "68735",
+"planilla": "607267637",
+"ol": "ON LINE",
+"estado": "Pendiente"
+}
+]
 }
