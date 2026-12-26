@@ -1,12 +1,12 @@
 {
-"leido": "26/12/2026 07:04",
+"leido": "26/12/2026 07:22",
 "dia": "2026-12-26",
 "kpis": {
-"salidos": 59,
-"en_curso": 57,
-"regresaron": 2,
-"pendientes": 40,
-"clientes_pendientes": 98
+"salidos": 65,
+"en_curso": 62,
+"regresaron": 3,
+"pendientes": 34,
+"clientes_pendientes": 68
 },
 "viajes": [
 {
@@ -31,8 +31,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "04:50",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "07:15",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -143,13 +143,13 @@
 "reparto": "68187",
 "planilla": "607267603",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "AF451ES",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:15",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -497,10 +497,10 @@
 "patente": "FUU676",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:18",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -962,13 +962,13 @@
 "reparto": "68707",
 "planilla": "607267654",
 "cam": "620",
-"patente": "AC932BA",
+"patente": "AC986UE",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:17",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 2
 },
 {
@@ -1017,10 +1017,10 @@
 "patente": "AC986UC",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:14",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 12
 },
 {
@@ -1043,10 +1043,10 @@
 "patente": "AC986UA",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:09",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 8
 },
 {
@@ -1261,13 +1261,13 @@
 "reparto": "68730",
 "planilla": "607267658",
 "cam": "667",
-"patente": "VAC020",
+"patente": "AC787NX",
 "ol": "ON LINE",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "07:11",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 8
 },
 {
@@ -1380,15 +1380,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "902612",
-"razon_social": "INC",
-"localidad": "BELGRANO",
-"reparto": "68187",
-"planilla": "607267603",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "147098",
 "razon_social": "INC",
 "localidad": "PATERNAL",
@@ -1475,15 +1466,6 @@
 "localidad": "QUILMES",
 "reparto": "68211",
 "planilla": "607267602",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "68215",
-"planilla": "607267569",
 "ol": "S TRUCK SRL",
 "estado": "Pendiente"
 },
@@ -1785,24 +1767,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "307229",
-"razon_social": "CLUB MONSERRAT",
-"localidad": "BALVANERA",
-"reparto": "68707",
-"planilla": "607267654",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569153",
-"razon_social": "MARINADA S.A.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68707",
-"planilla": "607267654",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "569153",
 "razon_social": "MARINADA S.A.",
 "localidad": "CAPITAL FEDER",
@@ -1965,186 +1929,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "419790",
-"razon_social": "BUENOS AIRES",
-"localidad": "BOCA",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "419789",
-"razon_social": "BUENOS AIRES RE",
-"localidad": "CAPITAL FEDER",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569334",
-"razon_social": "CHAVEZ SANTOS R",
-"localidad": "CAPITAL FEDER",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "185879",
-"razon_social": "GONZALEZ CLAUDI",
-"localidad": "BARRACAS",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "459154",
-"razon_social": "LUNA CRISTIAN G",
-"localidad": "BOCA",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "134515",
-"razon_social": "MARTINEZ LAURA",
-"localidad": "BOCA",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "331851",
-"razon_social": "MONTENEGRO HORA",
-"localidad": "BOCA",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "375633",
-"razon_social": "PAMPA FOOD SRL",
-"localidad": "CAPITAL FEDER",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "360558",
-"razon_social": "TALAZAC ALAN AL",
-"localidad": "BOCA",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "544197",
-"razon_social": "VERON AGUIRRE A",
-"localidad": "CAPITAL FEDER",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "447085",
-"razon_social": "ZHENG XUNHUA",
-"localidad": "BARRACAS",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "312755",
-"razon_social": "ZUZUNAGA MONTOY",
-"localidad": "BOCA",
-"reparto": "68711",
-"planilla": "607267661",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569916",
-"razon_social": "CHEN CUNLONG",
-"localidad": "CAPITAL FEDER",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568617",
-"razon_social": "CHEN ZHIBIN",
-"localidad": "CAPITAL FEDER",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "567754",
-"razon_social": "CLAMA-LAC S.R.L",
-"localidad": "CAPITAL FEDER",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "379318",
-"razon_social": "GAREA LAVALLE F",
-"localidad": "FLORESTA",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "527000",
-"razon_social": "LI ZONGCAN",
-"localidad": "CAPITAL FEDER",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "408261",
-"razon_social": "LIN XIAOWU",
-"localidad": "FLORESTA",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "432113",
-"razon_social": "PABROC SA",
-"localidad": "CAPITAL FEDER",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "76641",
-"razon_social": "SALDAR SA",
-"localidad": "CAPITAL FEDER",
-"reparto": "68713",
-"planilla": "607267665",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "464671",
 "razon_social": "CHEN YONGLONG",
 "localidad": "CAPITAL FEDER",
@@ -2199,78 +1983,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "408354",
-"razon_social": "ALMASAJO SRL",
-"localidad": "CABALLITO",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "549351",
-"razon_social": "BRAVISIMO CABAL",
-"localidad": "CAPITAL FEDER",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "372829",
-"razon_social": "DONG DONGXIN",
-"localidad": "CABALLITO",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "439855",
-"razon_social": "LIN MEIYUN",
-"localidad": "FLORES",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "513300",
-"razon_social": "MONJA ATOCHE MO",
-"localidad": "CAPITAL FEDER",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "445242",
-"razon_social": "NAPULE",
-"localidad": "CABALLITO",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569210",
-"razon_social": "SHI YOUDENG",
-"localidad": "CAPITAL FEDER",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "421120",
-"razon_social": "YU YUZHEN",
-"localidad": "CABALLITO",
-"reparto": "68730",
-"planilla": "607267658",
-"ol": "ON LINE",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "560504",
 "razon_social": "FS FOOD S.R.L.",
 "localidad": "CAPITAL FEDER",
@@ -2286,6 +1998,15 @@
 "reparto": "68178",
 "planilla": "607267610",
 "ol": "RIO DL VUELTAS",
+"estado": "Regresó"
+},
+{
+"cliente_cod": "902612",
+"razon_social": "INC",
+"localidad": "BELGRANO",
+"reparto": "68187",
+"planilla": "607267603",
+"ol": "S TRUCK SRL",
 "estado": "En curso"
 },
 {
@@ -2465,6 +2186,15 @@
 "localidad": "LANUS",
 "reparto": "68214",
 "planilla": "607267568",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68215",
+"planilla": "607267569",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
@@ -4071,6 +3801,24 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "307229",
+"razon_social": "CLUB MONSERRAT",
+"localidad": "BALVANERA",
+"reparto": "68707",
+"planilla": "607267654",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68707",
+"planilla": "607267654",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
 "cliente_cod": "568705",
 "razon_social": "ACUNA MAURICIO",
 "localidad": "CAPITAL FEDER",
@@ -4197,6 +3945,114 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "419790",
+"razon_social": "BUENOS AIRES",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "419789",
+"razon_social": "BUENOS AIRES RE",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569334",
+"razon_social": "CHAVEZ SANTOS R",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "185879",
+"razon_social": "GONZALEZ CLAUDI",
+"localidad": "BARRACAS",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "459154",
+"razon_social": "LUNA CRISTIAN G",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "134515",
+"razon_social": "MARTINEZ LAURA",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "331851",
+"razon_social": "MONTENEGRO HORA",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "375633",
+"razon_social": "PAMPA FOOD SRL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "360558",
+"razon_social": "TALAZAC ALAN AL",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "544197",
+"razon_social": "VERON AGUIRRE A",
+"localidad": "CAPITAL FEDER",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "447085",
+"razon_social": "ZHENG XUNHUA",
+"localidad": "BARRACAS",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "312755",
+"razon_social": "ZUZUNAGA MONTOY",
+"localidad": "BOCA",
+"reparto": "68711",
+"planilla": "607267661",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
 "cliente_cod": "571893",
 "razon_social": "CAIRO DUARTE SE",
 "localidad": "CAPITAL FEDER",
@@ -4256,6 +4112,78 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "68712",
 "planilla": "607267663",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569916",
+"razon_social": "CHEN CUNLONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568617",
+"razon_social": "CHEN ZHIBIN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "567754",
+"razon_social": "CLAMA-LAC S.R.L",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "379318",
+"razon_social": "GAREA LAVALLE F",
+"localidad": "FLORESTA",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "527000",
+"razon_social": "LI ZONGCAN",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "408261",
+"razon_social": "LIN XIAOWU",
+"localidad": "FLORESTA",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "432113",
+"razon_social": "PABROC SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "76641",
+"razon_social": "SALDAR SA",
+"localidad": "CAPITAL FEDER",
+"reparto": "68713",
+"planilla": "607267665",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
@@ -5824,6 +5752,78 @@
 "planilla": "607267657",
 "ol": "ON LINE",
 "estado": "Regresó"
+},
+{
+"cliente_cod": "408354",
+"razon_social": "ALMASAJO SRL",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "549351",
+"razon_social": "BRAVISIMO CABAL",
+"localidad": "CAPITAL FEDER",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "372829",
+"razon_social": "DONG DONGXIN",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "439855",
+"razon_social": "LIN MEIYUN",
+"localidad": "FLORES",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "513300",
+"razon_social": "MONJA ATOCHE MO",
+"localidad": "CAPITAL FEDER",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "445242",
+"razon_social": "NAPULE",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569210",
+"razon_social": "SHI YOUDENG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
+},
+{
+"cliente_cod": "421120",
+"razon_social": "YU YUZHEN",
+"localidad": "CABALLITO",
+"reparto": "68730",
+"planilla": "607267658",
+"ol": "ON LINE",
+"estado": "En curso"
 },
 {
 "cliente_cod": "570345",
