@@ -1,12 +1,12 @@
 {
-"leido": "26/12/2026 10:39",
+"leido": "26/12/2026 12:02",
 "dia": "2026-12-26",
 "kpis": {
-"salidos": 80,
-"en_curso": 74,
-"regresaron": 6,
-"pendientes": 19,
-"clientes_pendientes": 20
+"salidos": 89,
+"en_curso": 82,
+"regresaron": 7,
+"pendientes": 10,
+"clientes_pendientes": 10
 },
 "viajes": [
 {
@@ -18,8 +18,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "09:54",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:37",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -39,13 +39,13 @@
 "reparto": "68179",
 "planilla": "607267611",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF047UT",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:59",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -221,13 +221,13 @@
 "reparto": "68194",
 "planilla": "607267623",
 "cam": "155",
-"patente": "HRC319",
+"patente": "MME504",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:54",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -247,13 +247,13 @@
 "reparto": "68196",
 "planilla": "607267625",
 "cam": "155",
-"patente": "HRC319",
+"patente": "MME506",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "11:13",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -273,13 +273,13 @@
 "reparto": "68198",
 "planilla": "607267627",
 "cam": "155",
-"patente": "HRC319",
+"patente": "AF604LD",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:56",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -637,13 +637,13 @@
 "reparto": "68339",
 "planilla": "607267619",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF047VA",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "11:47",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -676,13 +676,13 @@
 "reparto": "68344",
 "planilla": "607267622",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AH350PO",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "11:22",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -975,13 +975,13 @@
 "reparto": "68708",
 "planilla": "607267655",
 "cam": "620",
-"patente": "AC932BA",
+"patente": "PMB327",
 "ol": "S TRUCK SRL",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "11:46",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1196,26 +1196,26 @@
 "reparto": "68725",
 "planilla": "607267674",
 "cam": "890",
-"patente": "VAC019",
+"patente": "AG781HD",
 "ol": "TRANSP LEVON",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "11:13",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 5
 },
 {
 "reparto": "68726",
 "planilla": "607267675",
 "cam": "890",
-"patente": "VAC019",
+"patente": "PEZ036",
 "ol": "TRANSP LEVON",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "11:34",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -1299,15 +1299,6 @@
 ],
 "clientes": [
 {
-"cliente_cod": "381864",
-"razon_social": "DIARCO",
-"localidad": "MERCADO CENTR",
-"reparto": "68179",
-"planilla": "607267611",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "901500",
 "razon_social": "VITAL",
 "localidad": "BURZACO",
@@ -1344,38 +1335,11 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "376647",
-"razon_social": "INC",
-"localidad": "LOMAS DE ZAMO",
-"reparto": "68194",
-"planilla": "607267623",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "147092",
-"razon_social": "INC",
-"localidad": "LUIS GUILLON",
-"reparto": "68196",
-"planilla": "607267625",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "901610",
 "razon_social": "INC",
 "localidad": "BERNAL",
 "reparto": "68197",
 "planilla": "607267626",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "147095",
-"razon_social": "INC",
-"localidad": "ALMIRANTE BRO",
-"reparto": "68198",
-"planilla": "607267627",
 "ol": "TRANSP LEVON",
 "estado": "Pendiente"
 },
@@ -1416,87 +1380,6 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "68339",
-"planilla": "607267619",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568286",
-"razon_social": "DELIVERY HERO",
-"localidad": "EZEIZA",
-"reparto": "68344",
-"planilla": "607267622",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569153",
-"razon_social": "MARINADA S.A.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68708",
-"planilla": "607267655",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "464671",
-"razon_social": "CHEN YONGLONG",
-"localidad": "CAPITAL FEDER",
-"reparto": "68725",
-"planilla": "607267674",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "568646",
-"razon_social": "GUO LONG",
-"localidad": "CAPITAL FEDER",
-"reparto": "68725",
-"planilla": "607267674",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569153",
-"razon_social": "MARINADA S.A.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68725",
-"planilla": "607267674",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "170233",
-"razon_social": "SUSHI RECOLETA",
-"localidad": "RETIRO",
-"reparto": "68725",
-"planilla": "607267674",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "179012",
-"razon_social": "ZEITER SRL",
-"localidad": "RETIRO",
-"reparto": "68725",
-"planilla": "607267674",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "569153",
-"razon_social": "MARINADA S.A.",
-"localidad": "CAPITAL FEDER",
-"reparto": "68726",
-"planilla": "607267675",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "560504",
 "razon_social": "FS FOOD S.R.L.",
 "localidad": "CAPITAL FEDER",
@@ -1512,7 +1395,7 @@
 "reparto": "68177",
 "planilla": "607267609",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147086",
@@ -1522,6 +1405,15 @@
 "planilla": "607267610",
 "ol": "RIO DL VUELTAS",
 "estado": "Regresó"
+},
+{
+"cliente_cod": "381864",
+"razon_social": "DIARCO",
+"localidad": "MERCADO CENTR",
+"reparto": "68179",
+"planilla": "607267611",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
 },
 {
 "cliente_cod": "376647",
@@ -1605,11 +1497,38 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "376647",
+"razon_social": "INC",
+"localidad": "LOMAS DE ZAMO",
+"reparto": "68194",
+"planilla": "607267623",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
 "cliente_cod": "416281",
 "razon_social": "CENCOSUD",
 "localidad": "QUILMES",
 "reparto": "68195",
 "planilla": "607267624",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "147092",
+"razon_social": "INC",
+"localidad": "LUIS GUILLON",
+"reparto": "68196",
+"planilla": "607267625",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "147095",
+"razon_social": "INC",
+"localidad": "ALMIRANTE BRO",
+"reparto": "68198",
+"planilla": "607267627",
 "ol": "TRANSP LEVON",
 "estado": "En curso"
 },
@@ -1878,6 +1797,15 @@
 "cliente_cod": "568286",
 "razon_social": "DELIVERY HERO",
 "localidad": "EZEIZA",
+"reparto": "68339",
+"planilla": "607267619",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
 "reparto": "68341",
 "planilla": "607267620",
 "ol": "RIO DL VUELTAS",
@@ -1889,6 +1817,15 @@
 "localidad": "EZEIZA",
 "reparto": "68343",
 "planilla": "607267621",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568286",
+"razon_social": "DELIVERY HERO",
+"localidad": "EZEIZA",
+"reparto": "68344",
+"planilla": "607267622",
 "ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
@@ -3662,6 +3599,15 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "68707",
 "planilla": "607267654",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68708",
+"planilla": "607267655",
 "ol": "S TRUCK SRL",
 "estado": "En curso"
 },
@@ -5516,6 +5462,60 @@
 "localidad": "CAPITAL FEDER",
 "reparto": "68724",
 "planilla": "607267673",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "464671",
+"razon_social": "CHEN YONGLONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "568646",
+"razon_social": "GUO LONG",
+"localidad": "CAPITAL FEDER",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "170233",
+"razon_social": "SUSHI RECOLETA",
+"localidad": "RETIRO",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "179012",
+"razon_social": "ZEITER SRL",
+"localidad": "RETIRO",
+"reparto": "68725",
+"planilla": "607267674",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "569153",
+"razon_social": "MARINADA S.A.",
+"localidad": "CAPITAL FEDER",
+"reparto": "68726",
+"planilla": "607267675",
 "ol": "TRANSP LEVON",
 "estado": "En curso"
 },
