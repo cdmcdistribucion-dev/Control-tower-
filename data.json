@@ -1,12 +1,12 @@
 {
-"leido": "29/12/2026 09:35",
+"leido": "29/12/2026 10:20",
 "dia": "2026-12-29",
 "kpis": {
-"salidos": 89,
-"en_curso": 79,
-"regresaron": 10,
-"pendientes": 50,
-"clientes_pendientes": 100
+"salidos": 95,
+"en_curso": 78,
+"regresaron": 17,
+"pendientes": 44,
+"clientes_pendientes": 97
 },
 "viajes": [
 {
@@ -26,13 +26,13 @@
 "reparto": "72036",
 "planilla": "607268633",
 "cam": "155",
-"patente": "HRC319",
+"patente": "OYV768",
 "ol": "TRANSP LEVON",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:49",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -200,8 +200,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "03:48",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:00",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -213,8 +213,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "04:40",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:07",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -252,34 +252,34 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "03:52",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:42",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
 "reparto": "72093",
 "planilla": "607268627",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF047UT",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:18",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
 "reparto": "72094",
 "planilla": "607268628",
 "cam": "130",
-"patente": "VAC015",
+"patente": "AF047VA",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:16",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -312,13 +312,13 @@
 "reparto": "72127",
 "planilla": "607268619",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "GZB742",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:14",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -364,13 +364,13 @@
 "reparto": "72131",
 "planilla": "607268621",
 "cam": "ST7",
-"patente": "KVQ000",
+"patente": "FUU676",
 "ol": "S TRUCK SRL",
 "vuelta": "Segunda Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:13",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -421,8 +421,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:35",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:37",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -512,8 +512,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:44",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:42",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -624,13 +624,13 @@
 "reparto": "72152",
 "planilla": "607268557",
 "cam": "L70",
-"patente": "MME504",
+"patente": "AF604LD",
 "ol": "TRANSP LEVON",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "09:58",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -668,8 +668,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:51",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "09:40",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -720,8 +720,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:46",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:06",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1819,15 +1819,6 @@
 ],
 "clientes": [
 {
-"cliente_cod": "901578",
-"razon_social": "COTO",
-"localidad": "BALVANERA",
-"reparto": "72036",
-"planilla": "607268633",
-"ol": "TRANSP LEVON",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "390363",
 "razon_social": "COTO",
 "localidad": "BARRACAS",
@@ -1909,47 +1900,11 @@
 "estado": "Pendiente"
 },
 {
-"cliente_cod": "418176",
-"razon_social": "DIARCO",
-"localidad": "MERCADO CENTR",
-"reparto": "72093",
-"planilla": "607268627",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "418176",
-"razon_social": "DIARCO",
-"localidad": "MERCADO CENTR",
-"reparto": "72094",
-"planilla": "607268628",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "910941",
-"razon_social": "COTO",
-"localidad": "TEMPERLEY",
-"reparto": "72127",
-"planilla": "607268619",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
 "cliente_cod": "901558",
 "razon_social": "COTO",
 "localidad": "BALVANERA",
 "reparto": "72130",
 "planilla": "607268620",
-"ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "901570",
-"razon_social": "COTO",
-"localidad": "CAPITAL FEDER",
-"reparto": "72131",
-"planilla": "607268621",
 "ol": "S TRUCK SRL",
 "estado": "Pendiente"
 },
@@ -1969,15 +1924,6 @@
 "reparto": "72136",
 "planilla": "607268564",
 "ol": "S TRUCK SRL",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "901556",
-"razon_social": "COTO",
-"localidad": "MONTE GRANDE",
-"reparto": "72152",
-"planilla": "607268557",
-"ol": "TRANSP LEVON",
 "estado": "Pendiente"
 },
 {
@@ -2791,6 +2737,15 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "901578",
+"razon_social": "COTO",
+"localidad": "BALVANERA",
+"reparto": "72036",
+"planilla": "607268633",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
 "cliente_cod": "910907",
 "razon_social": "COTO",
 "localidad": "CAPITAL FEDER",
@@ -2842,7 +2797,7 @@
 "reparto": "72088",
 "planilla": "607268618",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "704155",
@@ -2851,7 +2806,7 @@
 "reparto": "72089",
 "planilla": "607268626",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "418176",
@@ -2860,6 +2815,24 @@
 "reparto": "72092",
 "planilla": "607268638",
 "ol": "TRANSP LEVON",
+"estado": "Regresó"
+},
+{
+"cliente_cod": "418176",
+"razon_social": "DIARCO",
+"localidad": "MERCADO CENTR",
+"reparto": "72093",
+"planilla": "607268627",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "418176",
+"razon_social": "DIARCO",
+"localidad": "MERCADO CENTR",
+"reparto": "72094",
+"planilla": "607268628",
+"ol": "RIO DL VUELTAS",
 "estado": "En curso"
 },
 {
@@ -2881,6 +2854,15 @@
 "estado": "En curso"
 },
 {
+"cliente_cod": "910941",
+"razon_social": "COTO",
+"localidad": "TEMPERLEY",
+"reparto": "72127",
+"planilla": "607268619",
+"ol": "S TRUCK SRL",
+"estado": "En curso"
+},
+{
 "cliente_cod": "416274",
 "razon_social": "CENCOSUD",
 "localidad": "LLAVALLOL",
@@ -2896,6 +2878,15 @@
 "reparto": "72129",
 "planilla": "607268631",
 "ol": "RIO DL VUELTAS",
+"estado": "En curso"
+},
+{
+"cliente_cod": "901570",
+"razon_social": "COTO",
+"localidad": "CAPITAL FEDER",
+"reparto": "72131",
+"planilla": "607268621",
+"ol": "S TRUCK SRL",
 "estado": "En curso"
 },
 {
@@ -2923,7 +2914,7 @@
 "reparto": "72135",
 "planilla": "607268562",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568286",
@@ -2977,7 +2968,7 @@
 "reparto": "72142",
 "planilla": "607268551",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "147092",
@@ -2986,7 +2977,7 @@
 "reparto": "72142",
 "planilla": "607268551",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "924105",
@@ -3082,6 +3073,15 @@
 "cliente_cod": "901556",
 "razon_social": "COTO",
 "localidad": "MONTE GRANDE",
+"reparto": "72152",
+"planilla": "607268557",
+"ol": "TRANSP LEVON",
+"estado": "En curso"
+},
+{
+"cliente_cod": "901556",
+"razon_social": "COTO",
+"localidad": "MONTE GRANDE",
 "reparto": "72154",
 "planilla": "607268599",
 "ol": "TRANSP LEVON",
@@ -3103,7 +3103,7 @@
 "reparto": "72156",
 "planilla": "607268553",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901500",
@@ -3157,7 +3157,7 @@
 "reparto": "72207",
 "planilla": "607268556",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "108204",
