@@ -1,11 +1,11 @@
 {
-"leido": "30/12/2026 10:18",
+"leido": "30/12/2026 10:32",
 "dia": "2026-12-30",
 "kpis": {
-"salidos": 93,
-"en_curso": 83,
-"regresaron": 10,
-"pendientes": 58,
+"salidos": 94,
+"en_curso": 81,
+"regresaron": 13,
+"pendientes": 57,
 "clientes_pendientes": 152
 },
 "viajes": [
@@ -460,8 +460,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "03:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:28",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -564,8 +564,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:48",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:27",
+"estado": "Regresó",
 "n_clientes": 2
 },
 {
@@ -731,10 +731,10 @@
 "patente": "AF047VD",
 "ol": "RIO DL VUELTAS",
 "vuelta": "Primera Vuelta",
-"ok": false,
-"hora_salida": "",
+"ok": true,
+"hora_salida": "10:18",
 "hora_regreso": "",
-"estado": "Pendiente",
+"estado": "En curso",
 "n_clientes": 1
 },
 {
@@ -811,8 +811,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:08",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "10:24",
+"estado": "Regresó",
 "n_clientes": 16
 },
 {
@@ -2178,15 +2178,6 @@
 "localidad": "LA MATANZA",
 "reparto": "76672",
 "planilla": "607269019",
-"ol": "RIO DL VUELTAS",
-"estado": "Pendiente"
-},
-{
-"cliente_cod": "438510",
-"razon_social": "FIRST LABEL SRL",
-"localidad": "LA MATANZA",
-"reparto": "76792",
-"planilla": "607269020",
 "ol": "RIO DL VUELTAS",
 "estado": "Pendiente"
 },
@@ -3682,7 +3673,7 @@
 "reparto": "75502",
 "planilla": "607269056",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "901576",
@@ -3790,7 +3781,7 @@
 "reparto": "75573",
 "planilla": "607269069",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "164799",
@@ -3799,7 +3790,7 @@
 "reparto": "75573",
 "planilla": "607269069",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "125003",
@@ -3908,6 +3899,15 @@
 "planilla": "607269066",
 "ol": "ON LINE",
 "estado": "Regresó"
+},
+{
+"cliente_cod": "438510",
+"razon_social": "FIRST LABEL SRL",
+"localidad": "LA MATANZA",
+"reparto": "76792",
+"planilla": "607269020",
+"ol": "RIO DL VUELTAS",
+"estado": "En curso"
 },
 {
 "cliente_cod": "501608",
@@ -4069,7 +4069,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "527856",
@@ -4078,7 +4078,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "404048",
@@ -4087,7 +4087,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "570649",
@@ -4096,7 +4096,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568511",
@@ -4105,7 +4105,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "462667",
@@ -4114,7 +4114,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "569411",
@@ -4123,7 +4123,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "468492",
@@ -4132,7 +4132,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "467330",
@@ -4141,7 +4141,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "415718",
@@ -4150,7 +4150,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "475773",
@@ -4159,7 +4159,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "146053",
@@ -4168,7 +4168,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "452249",
@@ -4177,7 +4177,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571187",
@@ -4186,7 +4186,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "571193",
@@ -4195,7 +4195,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "530018",
@@ -4204,7 +4204,7 @@
 "reparto": "77395",
 "planilla": "607269246",
 "ol": "RIO DL VUELTAS",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "458420",
