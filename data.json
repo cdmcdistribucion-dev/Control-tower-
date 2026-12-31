@@ -1,11 +1,11 @@
 {
-"leido": "31/12/2026 10:47",
+"leido": "31/12/2026 17:42",
 "dia": "2026-12-31",
 "kpis": {
-"salidos": 71,
-"en_curso": 46,
-"regresaron": 25,
-"pendientes": 1,
+"salidos": 72,
+"en_curso": 0,
+"regresaron": 72,
+"pendientes": 0,
 "clientes_pendientes": 0
 },
 "viajes": [
@@ -265,8 +265,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:11",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -278,8 +278,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:11",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:31",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -291,8 +291,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:31",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:31",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -304,8 +304,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:29",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:15",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -330,8 +330,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:55",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:02",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -343,8 +343,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:56",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:37",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -408,8 +408,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:30",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -421,8 +421,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:10",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:38",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -434,8 +434,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:16",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:53",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -447,8 +447,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:18",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:42",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -460,8 +460,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:38",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:17",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -473,8 +473,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:30",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:26",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -486,8 +486,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:14",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:40",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -499,8 +499,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:52",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:50",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -512,8 +512,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:25",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:20",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -525,8 +525,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:11",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:48",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -538,8 +538,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:33",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:52",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -551,8 +551,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:32",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:35",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -564,8 +564,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:23",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:56",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -577,8 +577,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:35",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:00",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -590,8 +590,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:05",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:53",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -603,8 +603,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:45",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:22",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -616,8 +616,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:24",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:54",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -642,8 +642,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "07:03",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:54",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -655,8 +655,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "08:02",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "13:01",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -668,8 +668,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:43",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:38",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -681,8 +681,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:53",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:10",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -694,8 +694,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:57",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:55",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -707,8 +707,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:36",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:29",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -720,8 +720,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:53",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:10",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -733,8 +733,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:34",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:26",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -746,8 +746,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:33",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:36",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -759,8 +759,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:28",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:53",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -772,8 +772,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:04",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:49",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -785,8 +785,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:27",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:39",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -798,8 +798,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:50",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:24",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -811,8 +811,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:31",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:00",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -824,8 +824,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:37",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:18",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -837,8 +837,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:52",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:35",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -850,8 +850,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "04:41",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:55",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -863,8 +863,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "05:42",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:02",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -876,8 +876,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:37",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "11:53",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -889,8 +889,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:23",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:47",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -902,8 +902,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:06",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:30",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -915,8 +915,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:03",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:03",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -928,8 +928,8 @@
 "vuelta": "Primera Vuelta",
 "ok": true,
 "hora_salida": "06:13",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "12:12",
+"estado": "Regresó",
 "n_clientes": 0
 },
 {
@@ -939,10 +939,10 @@
 "patente": "AI409ZL",
 "ol": "TRANSP LEVON",
 "vuelta": "Vta En Deposito",
-"ok": false,
-"hora_salida": "",
-"hora_regreso": "",
-"estado": "Pendiente",
+"ok": true,
+"hora_salida": "11:02",
+"hora_regreso": "12:53",
+"estado": "Regresó",
 "n_clientes": 0
 }
 ],
