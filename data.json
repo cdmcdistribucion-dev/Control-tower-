@@ -1,10 +1,10 @@
 {
-"leido": "30/12/2026 19:49",
+"leido": "30/12/2026 22:12",
 "dia": "2026-12-30",
 "kpis": {
 "salidos": 145,
-"en_curso": 11,
-"regresaron": 134,
+"en_curso": 8,
+"regresaron": 137,
 "pendientes": 7,
 "clientes_pendientes": 21
 },
@@ -317,8 +317,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "12:05",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "19:53",
+"estado": "Regresó",
 "n_clientes": 1
 },
 {
@@ -1136,8 +1136,8 @@
 "vuelta": "Segunda Vuelta",
 "ok": true,
 "hora_salida": "15:55",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "20:15",
+"estado": "Regresó",
 "n_clientes": 8
 },
 {
@@ -1981,8 +1981,8 @@
 "vuelta": "Recarga",
 "ok": true,
 "hora_salida": "15:58",
-"hora_regreso": "",
-"estado": "En curso",
+"hora_regreso": "20:13",
+"estado": "Regresó",
 "n_clientes": 0
 }
 ],
@@ -2363,7 +2363,7 @@
 "reparto": "75443",
 "planilla": "607269103",
 "ol": "ON LINE",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "76379",
@@ -4613,7 +4613,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "370906",
@@ -4622,7 +4622,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "428512",
@@ -4631,7 +4631,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "385893",
@@ -4640,7 +4640,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "388846",
@@ -4649,7 +4649,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "549463",
@@ -4658,7 +4658,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "451132",
@@ -4667,7 +4667,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "322000",
@@ -4676,7 +4676,7 @@
 "reparto": "77430",
 "planilla": "607269328",
 "ol": "S TRUCK SRL",
-"estado": "En curso"
+"estado": "Regresó"
 },
 {
 "cliente_cod": "568705",
